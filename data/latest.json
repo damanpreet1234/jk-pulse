@@ -1,145 +1,152 @@
 {
-  "generated_at": "2026-12-01T14:02:12.064129+00:00",
-  "date": "2026-12-01",
+  "generated_at": "2026-12-02T13:30:15.329871+00:00",
+  "date": "2026-12-02",
   "region": "Jammu & Kashmir",
   "area_label": "district",
   "collection_window": "6hours",
   "overall_mood": {
-    "score": 0.051,
+    "score": -0.017,
     "label": "mixed / neutral",
-    "positive_pct": 39.7,
-    "neutral_pct": 37.0,
-    "negative_pct": 23.3,
-    "sample_size": 257
+    "positive_pct": 26.3,
+    "neutral_pct": 46.9,
+    "negative_pct": 26.8,
+    "sample_size": 224
   },
   "india_tone": null,
   "top_keywords": [
     {
-      "term": "December",
-      "mentions": 6,
-      "sentiment": 0.13
-    },
-    {
-      "term": "Statehood",
-      "mentions": 5,
-      "sentiment": 0.196
-    },
-    {
-      "term": "Shah",
-      "mentions": 5,
-      "sentiment": 0.3
-    },
-    {
-      "term": "Rain",
-      "mentions": 4,
-      "sentiment": 0.11
-    },
-    {
-      "term": "Delimitation",
-      "mentions": 4,
-      "sentiment": 0.153
-    },
-    {
-      "term": "Amit Shah",
-      "mentions": 4,
-      "sentiment": -0.053
-    },
-    {
-      "term": "India",
-      "mentions": 4,
-      "sentiment": 0.264
-    },
-    {
-      "term": "Centre",
-      "mentions": 3,
-      "sentiment": 0.279
-    },
-    {
-      "term": "November",
-      "mentions": 3,
-      "sentiment": -0.251
-    },
-    {
-      "term": "NCORD",
-      "mentions": 3,
+      "term": "World AIDS Day",
+      "mentions": 7,
       "sentiment": 0.0
     },
     {
-      "term": "Government",
-      "mentions": 2,
-      "sentiment": -0.406
+      "term": "December",
+      "mentions": 4,
+      "sentiment": -0.055
     },
     {
-      "term": "National Law University",
-      "mentions": 2,
-      "sentiment": 0.238
+      "term": "Women",
+      "mentions": 3,
+      "sentiment": 0.191
     },
     {
-      "term": "MW Solar",
-      "mentions": 2,
-      "sentiment": 0.137
-    },
-    {
-      "term": "Projects",
-      "mentions": 2,
-      "sentiment": 0.201
+      "term": "Higher Reaches",
+      "mentions": 3,
+      "sentiment": 0.052
     },
     {
       "term": "Jammu Kashmir",
+      "mentions": 3,
+      "sentiment": 0.017
+    },
+    {
+      "term": "Mehbooba Mufti",
+      "mentions": 3,
+      "sentiment": -0.247
+    },
+    {
+      "term": "Ladakh",
+      "mentions": 3,
+      "sentiment": 0.134
+    },
+    {
+      "term": "CM Omar",
+      "mentions": 3,
+      "sentiment": -0.396
+    },
+    {
+      "term": "CM Omar Abdullah",
+      "mentions": 3,
+      "sentiment": 0.258
+    },
+    {
+      "term": "Future",
+      "mentions": 3,
+      "sentiment": 0.0
+    },
+    {
+      "term": "GMC Doda",
+      "mentions": 3,
+      "sentiment": -0.183
+    },
+    {
+      "term": "Statehood",
+      "mentions": 3,
+      "sentiment": 0.259
+    },
+    {
+      "term": "DC Pulwama",
+      "mentions": 3,
+      "sentiment": 0.224
+    },
+    {
+      "term": "Guwahati",
       "mentions": 2,
       "sentiment": 0.0
     },
     {
-      "term": "Video",
+      "term": "One Day Trophy Elite",
       "mentions": 2,
       "sentiment": 0.0
     },
     {
-      "term": "Cabinet",
+      "term": "Cooch Behar Trophy Elite",
       "mentions": 2,
       "sentiment": 0.0
     },
     {
-      "term": "Lok Sabha",
+      "term": "Bihar",
       "mentions": 2,
-      "sentiment": 0.286
+      "sentiment": 0.0
     },
     {
-      "term": "Valley",
+      "term": "Jammu Kashmir High Court",
       "mentions": 2,
-      "sentiment": -0.201
+      "sentiment": 0.159
     },
     {
-      "term": "Charge",
+      "term": "Ministers",
       "mentions": 2,
-      "sentiment": 0.101
+      "sentiment": 0.0
+    },
+    {
+      "term": "Wetlands Fail Bathing Water",
+      "mentions": 2,
+      "sentiment": -0.542
     }
   ],
   "emerging": [
     {
-      "term": "Shah",
-      "mentions_now": 5,
-      "baseline_avg": 1,
-      "zscore": 8.0,
-      "reason": "spike"
-    },
-    {
-      "term": "Rain",
-      "mentions_now": 4,
-      "baseline_avg": 1.4,
+      "term": "Women",
+      "mentions_now": 3,
+      "baseline_avg": 1.14,
       "zscore": 5.31,
       "reason": "spike"
     },
     {
-      "term": "December",
-      "mentions_now": 6,
-      "baseline_avg": 1.83,
-      "zscore": 3.43,
+      "term": "CM Omar Abdullah",
+      "mentions_now": 3,
+      "baseline_avg": 1.14,
+      "zscore": 5.31,
       "reason": "spike"
     },
     {
-      "term": "Statehood",
-      "mentions_now": 5,
+      "term": "DC Pulwama",
+      "mentions_now": 3,
+      "baseline_avg": 1.22,
+      "zscore": 4.28,
+      "reason": "spike"
+    },
+    {
+      "term": "Future",
+      "mentions_now": 3,
+      "baseline_avg": 1,
+      "zscore": 4.0,
+      "reason": "spike"
+    },
+    {
+      "term": "World AIDS Day",
+      "mentions_now": 7,
       "baseline_avg": 0.0,
       "zscore": null,
       "reason": "new_topic"
@@ -147,232 +154,230 @@
   ],
   "areas": {
     "Anantnag": {
-      "mentions": 6,
-      "sentiment": -0.355,
+      "mentions": 4,
+      "sentiment": -0.213,
       "top_terms": [
-        "Drug Peddlers Held",
-        "Around",
-        "Kg Contraband Destroyed",
-        "Anantnag Since January",
-        "Police Arrest"
+        "Nowgam",
+        "FIRs Registered",
+        "Arrested",
+        "Illegal Mining Crackdown",
+        "Police"
       ]
     },
     "Bandipora": {
       "mentions": 5,
-      "sentiment": -0.137,
+      "sentiment": -0.08,
       "top_terms": [
-        "Raj Mahal",
-        "Naidkhai",
-        "Hidden Gem Kashmir",
-        "Four",
-        "Hindustan Times"
+        "Gamblers Arrested Bandipora",
+        "Cash",
+        "Playing Cards Seized",
+        "Nine",
+        "CEO Bandipora"
       ]
     },
     "Baramulla": {
       "mentions": 6,
-      "sentiment": 0.134,
+      "sentiment": -0.177,
       "top_terms": [
-        "Young",
-        "Delhi",
-        "GMC Baramulla",
-        "Vehicles Seized",
-        "Driving Licences Suspended"
+        "Gamblers Arrested Bandipora",
+        "Cash",
+        "Playing Cards Seized",
+        "Nine",
+        "Baramulla MP Engineer Rashid"
       ]
     },
     "Budgam": {
-      "mentions": 4,
-      "sentiment": -0.252,
-      "top_terms": [
-        "Government",
-        "National Law University",
-        "Establish National Law",
-        "University Campuses",
-        "Arath"
-      ]
-    },
-    "Ganderbal": {
       "mentions": 2,
       "sentiment": 0.0,
       "top_terms": [
-        "DDC Ganderbal",
-        "RDD Schemes",
-        "ADC Ganderbal",
-        "Traffic Regulation",
-        "District"
+        "Government",
+        "National Law University",
+        "Kashmir Advocates Association Defends",
+        "NLU Headquarters"
+      ]
+    },
+    "Ganderbal": {
+      "mentions": 3,
+      "sentiment": -0.258,
+      "top_terms": [
+        "Dangerous Driving",
+        "Sonamarg",
+        "MVD Ganderbal Issues Rs",
+        "Challan",
+        "Recommends Vehicle Blacklisting"
       ]
     },
     "Kulgam": {
-      "mentions": 5,
-      "sentiment": 0.011,
+      "mentions": 3,
+      "sentiment": -0.134,
       "top_terms": [
-        "Qazigund",
-        "Kulgam Youth Dies",
-        "Being Hit",
-        "Vehicle",
-        "Indian"
+        "DC Kulgam",
+        "AYUSH Hospital",
+        "Chawalgam",
+        "World AIDS Day",
+        "District Hospital Kulgam"
       ]
     },
     "Kupwara": {
-      "mentions": 5,
-      "sentiment": -0.044,
+      "mentions": 3,
+      "sentiment": 0.021,
       "top_terms": [
-        "Mir Saifullah",
-        "Nasir Aslam Wani",
-        "Joint Search Operation Leads",
-        "Arms",
-        "Explosives Recovery"
+        "Vehicle Carrying Illegal Timber",
+        "Seized",
+        "Driver Escapes",
+        "Safe Food Mission School",
+        "Programme Promotes Healthy Eating"
       ]
     },
     "Pulwama": {
-      "mentions": 4,
-      "sentiment": 0.311,
+      "mentions": 8,
+      "sentiment": 0.016,
       "top_terms": [
-        "Authorities",
-        "Pulwama District Badminton Championship",
-        "Concludes",
-        "Pampore",
-        "Pulwama Admin Orders Strict"
+        "DC Pulwama",
+        "Pulwama Admin Issues Winter",
+        "Road Safety Advisory",
+        "One Killed",
+        "Two Injured"
       ]
     },
     "Shopian": {
-      "mentions": 7,
-      "sentiment": 0.126,
+      "mentions": 3,
+      "sentiment": 0.038,
       "top_terms": [
-        "Shopian Coldest",
-        "Zero Conditions Persist Across",
-        "Valley",
-        "DDC Shopian",
-        "District CAPEX"
+        "Ranga Kadal",
+        "SWM Rules",
+        "DC Shopian",
+        "Critical Care Hospital"
       ]
     },
     "Srinagar": {
-      "mentions": 28,
-      "sentiment": 0.044,
+      "mentions": 22,
+      "sentiment": -0.032,
       "top_terms": [
-        "Three Jammu",
-        "Srinagar Highway Projects",
-        "Open",
-        "December",
-        "Srinagar Airport"
+        "Jammu Kashmir Govt Announces",
+        "December Roster",
+        "Ministers",
+        "Advisor",
+        "Srinagar Secretariat"
       ]
     },
     "Doda": {
-      "mentions": 4,
-      "sentiment": 0.115,
+      "mentions": 9,
+      "sentiment": -0.132,
       "top_terms": [
-        "Gold Rate Today",
-        "Live",
-        "Gold Prices",
-        "DM Doda",
-        "NCORD"
+        "GMC Doda",
+        "World AIDS Day",
+        "MFA GMC Srinagar",
+        "Doda MLA",
+        "GMC Doda Doctors Suspend"
       ]
     },
     "Jammu": {
-      "mentions": 56,
-      "sentiment": 0.07,
+      "mentions": 35,
+      "sentiment": -0.076,
       "top_terms": [
-        "December",
-        "Projects",
         "Jammu Kashmir",
-        "Lok Sabha",
-        "November"
+        "Cooch Behar Trophy Elite",
+        "Bihar",
+        "Jammu Kashmir High Court",
+        "Two Killed"
       ]
     },
     "Kathua": {
-      "mentions": 4,
-      "sentiment": 0.129,
+      "mentions": 1,
+      "sentiment": 0.0,
       "top_terms": [
-        "Jitendra Singh",
-        "Punjab",
         "DC Kathua",
-        "PMEGP",
-        "ADC Kathua"
+        "SETU"
       ]
     },
     "Kishtwar": {
       "mentions": 3,
-      "sentiment": -0.274,
+      "sentiment": 0.377,
       "top_terms": [
-        "DC Kishtwar",
-        "DLRC",
-        "DLRAC",
-        "Nachlana",
-        "Kishtwari Pather"
+        "Firdoos Ahmed Bhawani",
+        "Executive Officer",
+        "Waqf Board Unit Kishtwars",
+        "Visionary Initiative Lauded",
+        "Islamia Faridia Principal Mehboob"
       ]
     },
     "Poonch": {
-      "mentions": 5,
-      "sentiment": 0.284,
+      "mentions": 4,
+      "sentiment": 0.019,
       "top_terms": [
-        "White Knight Corps GOC",
-        "Raman Bhalla",
-        "National Law University",
-        "PoJK",
-        "Brigadier HS Burn Visits"
+        "DC Poonch",
+        "Quiz",
+        "Essay Competition",
+        "JPPF"
       ]
     },
     "Rajouri": {
-      "mentions": 2,
-      "sentiment": 0.363,
+      "mentions": 7,
+      "sentiment": 0.213,
       "top_terms": [
-        "White Knight Corps GOC",
-        "Raman Bhalla",
-        "National Law University",
-        "PoJK"
+        "CM Omar Abdullah",
+        "Visit Rajouri Today",
+        "Review Development Works Worth",
+        "Crore",
+        "Omar Abdullah"
       ]
     },
     "Ramban": {
-      "mentions": 1,
-      "sentiment": 0.0,
+      "mentions": 5,
+      "sentiment": -0.015,
       "top_terms": [
-        "NCORD Committee"
+        "DC Ramban",
+        "Court",
+        "JPPF",
+        "Awareness",
+        "Mission Food Safe"
       ]
     },
     "Reasi": {
-      "mentions": 2,
-      "sentiment": 0.0,
+      "mentions": 3,
+      "sentiment": -0.3,
       "top_terms": [
-        "DM Reasi",
-        "NCORD",
-        "DC Reasi"
+        "Rusted",
+        "DC Reasi",
+        "SSP Reasi",
+        "Ati Maha Vishnu Yagya",
+        "Pawan Puri"
       ]
     },
     "Samba": {
       "mentions": 1,
-      "sentiment": 0.691,
+      "sentiment": 0.0,
       "top_terms": [
-        "Javid Dar",
-        "Pashudhan Mela"
+        "SAMBA POLICE ORGANIZED CRICKET",
+        "TOURNAMENT UNDER CIVIC ACTION",
+        "PROGRAMME AT RAMGARH"
       ]
     },
     "Udhampur": {
-      "mentions": 4,
-      "sentiment": 0.185,
+      "mentions": 2,
+      "sentiment": -0.379,
       "top_terms": [
-        "Women",
-        "Disabilities Face Multiple Barriers",
-        "Study Finds",
-        "Nasha Mukt Bharat Abhiyan",
-        "DC Udhampur"
+        "Four",
+        "Chrysanthemum"
       ]
     }
   },
   "sources_used": [
-    "gdelt",
     "google_news"
   ],
   "source_breakdown": [
     {
       "domain": "Kashmir Life",
-      "count": 33
+      "count": 24
     },
     {
       "domain": "Greater Kashmir",
-      "count": 25
+      "count": 24
     },
     {
       "domain": "Daily Excelsior",
-      "count": 22
+      "count": 20
     },
     {
       "domain": "Jammu Links News",
@@ -380,72 +385,72 @@
     },
     {
       "domain": "Rising Kashmir",
-      "count": 13
-    },
-    {
-      "domain": "Kashmir Observer",
-      "count": 11
-    },
-    {
-      "domain": "Kashmir News Observer",
-      "count": 11
-    },
-    {
-      "domain": "Kashmir News Service",
-      "count": 8
-    },
-    {
-      "domain": "Brighter Kashmir",
-      "count": 8
-    },
-    {
-      "domain": "News On AIR",
-      "count": 7
-    },
-    {
-      "domain": "Kashmir Convener",
-      "count": 5
-    },
-    {
-      "domain": "Kashmir Indepth",
-      "count": 4
-    },
-    {
-      "domain": "Free Press Kashmir",
-      "count": 4
-    },
-    {
-      "domain": "5 Dariya News",
-      "count": 4
-    },
-    {
-      "domain": "ETV Bharat",
-      "count": 4
+      "count": 10
     },
     {
       "domain": "BCCI",
+      "count": 9
+    },
+    {
+      "domain": "Kashmir Observer",
+      "count": 8
+    },
+    {
+      "domain": "Kashmir News Service",
+      "count": 7
+    },
+    {
+      "domain": "Brighter Kashmir",
+      "count": 6
+    },
+    {
+      "domain": "News On AIR",
+      "count": 5
+    },
+    {
+      "domain": "Only Kashmir",
+      "count": 5
+    },
+    {
+      "domain": "The Kashmir Horizon",
+      "count": 5
+    },
+    {
+      "domain": "thekashmirimages.com",
+      "count": 5
+    },
+    {
+      "domain": "Kashmir Independent Media Service",
+      "count": 4
+    },
+    {
+      "domain": "The Hindu",
       "count": 3
     },
     {
-      "domain": "Construction World",
+      "domain": "ThePrint",
       "count": 3
     },
     {
-      "domain": "The Chenab Times",
+      "domain": "ETV Bharat",
       "count": 3
     },
     {
-      "domain": "Kashmir Age",
+      "domain": "Kashmir News Observer",
       "count": 3
     },
     {
-      "domain": "DD News",
+      "domain": "Kashmir Convener",
+      "count": 3
+    },
+    {
+      "domain": "Morning Kashmir",
       "count": 3
     }
   ],
   "run_stats": {
-    "articles_fetched": 257,
-    "raw_articles_before_dedup": 351,
+    "articles_fetched": 224,
+    "raw_articles_before_dedup": 358,
     "errors": []
   },
   "methodology_note": "Article tone (not necessarily public mood) is scored automatically from headlines using a lexicon-based model tuned for this region's news idiom. District-level figures depend on district names appearing in coverage and are best-effort, not exhaustive. Near-duplicate coverage of the same story (many outlets running one wire story near-verbatim) is merged into a single entry before mood/mention figures are computed, so one heavily republished story doesn't count as if that many separate things happened - the Search/By-area drilldowns note how many outlets carried a merged story. A headline reporting security forces killing/eliminating terrorists or militants is scored as a successful operation (neutral-to-positive), not automatically negative just because those words appear - unless the same headline also reports a security-personnel or civilian casualty, which stays negative. Sources: GDELT + Google News (always-on, no key needed), Reddit (best-effort, may be unavailable), YouTube (only if a free API key is configured). X/Twitter and Instagram/Facebook are not included - neither offers a free public search API as of 2026."

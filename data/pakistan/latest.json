@@ -1,276 +1,231 @@
 {
-  "generated_at": "2026-12-01T14:03:22.653008+00:00",
-  "date": "2026-12-01",
+  "generated_at": "2026-12-02T13:31:23.983841+00:00",
+  "date": "2026-12-02",
   "region": "Pakistan",
   "area_label": "province",
   "collection_window": "6hours",
   "overall_mood": {
-    "score": -0.037,
+    "score": 0.021,
     "label": "mixed / neutral",
-    "positive_pct": 27.9,
-    "neutral_pct": 42.7,
-    "negative_pct": 29.4,
-    "sample_size": 377
+    "positive_pct": 39.1,
+    "neutral_pct": 35.8,
+    "negative_pct": 25.1,
+    "sample_size": 335
   },
   "india_tone": {
-    "score": -0.336,
-    "label": "negative",
-    "positive_pct": 0.0,
-    "neutral_pct": 30.0,
-    "negative_pct": 70.0,
-    "sample_size": 10
+    "score": 0.104,
+    "label": "positive",
+    "positive_pct": 61.1,
+    "neutral_pct": 22.2,
+    "negative_pct": 16.7,
+    "sample_size": 18
   },
   "top_keywords": [
     {
+      "term": "Russia",
+      "mentions": 11,
+      "sentiment": 0.069
+    },
+    {
       "term": "Karachi",
       "mentions": 9,
-      "sentiment": -0.285
+      "sentiment": -0.101
     },
     {
       "term": "India",
-      "mentions": 6,
-      "sentiment": -0.302
-    },
-    {
-      "term": "Iran",
-      "mentions": 6,
-      "sentiment": 0.006
+      "mentions": 9,
+      "sentiment": 0.226
     },
     {
       "term": "December",
       "mentions": 6,
-      "sentiment": -0.036
-    },
-    {
-      "term": "Pakistani",
-      "mentions": 6,
-      "sentiment": -0.079
-    },
-    {
-      "term": "Saudi Arabia",
-      "mentions": 6,
-      "sentiment": -0.043
-    },
-    {
-      "term": "China",
-      "mentions": 5,
-      "sentiment": 0.241
-    },
-    {
-      "term": "Netflix",
-      "mentions": 4,
-      "sentiment": -0.287
-    },
-    {
-      "term": "November",
-      "mentions": 4,
-      "sentiment": -0.341
+      "sentiment": 0.034
     },
     {
       "term": "Lahore",
-      "mentions": 4,
-      "sentiment": 0.038
+      "mentions": 6,
+      "sentiment": 0.193
     },
     {
-      "term": "Peshawar",
-      "mentions": 4,
+      "term": "Saudi Arabia",
+      "mentions": 5,
+      "sentiment": 0.286
+    },
+    {
+      "term": "Moscow",
+      "mentions": 5,
+      "sentiment": 0.04
+    },
+    {
+      "term": "Iran",
+      "mentions": 3,
+      "sentiment": -0.195
+    },
+    {
+      "term": "China",
+      "mentions": 3,
+      "sentiment": 0.053
+    },
+    {
+      "term": "ISPR",
+      "mentions": 3,
+      "sentiment": 0.186
+    },
+    {
+      "term": "January",
+      "mentions": 2,
+      "sentiment": -0.137
+    },
+    {
+      "term": "Country",
+      "mentions": 2,
+      "sentiment": -0.181
+    },
+    {
+      "term": "Gunmen",
+      "mentions": 2,
+      "sentiment": -0.725
+    },
+    {
+      "term": "AICWA",
+      "mentions": 2,
+      "sentiment": -0.078
+    },
+    {
+      "term": "England",
+      "mentions": 2,
       "sentiment": 0.0
     },
     {
-      "term": "Afghanistan",
-      "mentions": 4,
-      "sentiment": -0.478
+      "term": "Attack",
+      "mentions": 2,
+      "sentiment": -0.625
     },
     {
-      "term": "Gilgit",
-      "mentions": 4,
-      "sentiment": -0.159
+      "term": "Netflix",
+      "mentions": 2,
+      "sentiment": -0.242
     },
     {
-      "term": "Russia",
-      "mentions": 3,
-      "sentiment": 0.076
+      "term": "Chief Justice",
+      "mentions": 2,
+      "sentiment": 0.93
     },
     {
-      "term": "Khyber",
-      "mentions": 3,
-      "sentiment": -0.06
+      "term": "Balochistan Operations",
+      "mentions": 2,
+      "sentiment": -0.04
     },
     {
-      "term": "Rawalpindi",
-      "mentions": 3,
-      "sentiment": 0.015
-    },
-    {
-      "term": "Shenzhou",
-      "mentions": 3,
-      "sentiment": 0.009
-    },
-    {
-      "term": "Maryam",
-      "mentions": 3,
-      "sentiment": 0.088
-    },
-    {
-      "term": "Maryam Nawaz",
-      "mentions": 3,
-      "sentiment": 0.227
-    },
-    {
-      "term": "Azam",
-      "mentions": 3,
-      "sentiment": 0.016
+      "term": "Russia Agree",
+      "mentions": 2,
+      "sentiment": 0.361
     }
   ],
   "emerging": [
     {
-      "term": "Iran",
-      "mentions_now": 6,
-      "baseline_avg": 1.8,
-      "zscore": 5.61,
-      "reason": "spike"
-    },
-    {
-      "term": "Afghanistan",
-      "mentions_now": 4,
-      "baseline_avg": 1.67,
-      "zscore": 4.95,
-      "reason": "spike"
-    },
-    {
-      "term": "Azam",
-      "mentions_now": 3,
-      "baseline_avg": 1.17,
-      "zscore": 4.92,
-      "reason": "spike"
-    },
-    {
-      "term": "Murad Ali Shah",
-      "mentions_now": 3,
-      "baseline_avg": 1,
-      "zscore": 4.0,
-      "reason": "spike"
-    },
-    {
-      "term": "Peshawar",
-      "mentions_now": 4,
-      "baseline_avg": 1.62,
-      "zscore": 3.41,
-      "reason": "spike"
-    },
-    {
-      "term": "Khyber",
-      "mentions_now": 3,
-      "baseline_avg": 1.56,
-      "zscore": 2.91,
-      "reason": "spike"
-    },
-    {
-      "term": "Netflix",
-      "mentions_now": 4,
-      "baseline_avg": 1.67,
-      "zscore": 2.86,
-      "reason": "spike"
-    },
-    {
-      "term": "Rawalpindi",
-      "mentions_now": 3,
-      "baseline_avg": 1.64,
-      "zscore": 2.83,
+      "term": "Russia",
+      "mentions_now": 11,
+      "baseline_avg": 3,
+      "zscore": 4.15,
       "reason": "spike"
     },
     {
       "term": "Lahore",
-      "mentions_now": 4,
-      "baseline_avg": 1.92,
-      "zscore": 2.51,
+      "mentions_now": 6,
+      "baseline_avg": 2.15,
+      "zscore": 4.06,
+      "reason": "spike"
+    },
+    {
+      "term": "ISPR",
+      "mentions_now": 3,
+      "baseline_avg": 1.57,
+      "zscore": 2.89,
       "reason": "spike"
     },
     {
       "term": "Karachi",
       "mentions_now": 9,
-      "baseline_avg": 5.64,
-      "zscore": 2.25,
+      "baseline_avg": 5.79,
+      "zscore": 1.89,
       "reason": "spike"
     },
     {
-      "term": "Maryam",
-      "mentions_now": 3,
-      "baseline_avg": 1.62,
-      "zscore": 1.98,
-      "reason": "spike"
+      "term": "Moscow",
+      "mentions_now": 5,
+      "baseline_avg": 0.0,
+      "zscore": null,
+      "reason": "new_topic"
     }
   ],
   "areas": {
     "Punjab": {
-      "mentions": 61,
-      "sentiment": -0.095,
+      "mentions": 42,
+      "sentiment": 0.116,
       "top_terms": [
-        "Punjab Assembly",
         "Lahore",
-        "Maryam Nawaz",
-        "Punjab PA",
-        "Punjab Police"
+        "December",
+        "Punjab Food Authority",
+        "Khanewal",
+        "South Punjab"
       ]
     },
     "Sindh": {
-      "mentions": 32,
-      "sentiment": -0.067,
+      "mentions": 36,
+      "sentiment": -0.046,
       "top_terms": [
         "Karachi",
-        "Bilawal",
-        "Foundation Day",
-        "Jubilant",
-        "How Can Sindhis"
+        "Sindh High Court",
+        "Million",
+        "Sindhu Desh",
+        "Provinces"
       ]
     },
     "Khyber Pakhtunkhwa": {
-      "mentions": 8,
-      "sentiment": 0.033,
+      "mentions": 10,
+      "sentiment": 0.024,
       "top_terms": [
-        "Militants Killed",
-        "Operations",
-        "HIV Cases",
-        "Patients",
-        "Peshawar"
+        "Polio Spreading Khyber",
+        "Pakhtunkhwa",
+        "Emergency",
+        "Tariq Fazal Chaudhry",
+        "Traditional Flavours Disappearing"
       ]
     },
     "Balochistan": {
-      "mentions": 41,
-      "sentiment": -0.071,
+      "mentions": 32,
+      "sentiment": -0.01,
       "top_terms": [
-        "Iran",
-        "Militants Killed",
-        "Operations",
-        "Balochistan Security Operations",
-        "Year"
+        "ISPR",
+        "Balochistan Operations",
+        "Magnificent Balochistan",
+        "PNCA",
+        "Militants Killed"
       ]
     },
     "Gilgit-Baltistan": {
-      "mentions": 4,
-      "sentiment": -0.159,
-      "top_terms": [
-        "Gilgit",
-        "Lok Mela",
-        "Baltistan",
-        "India",
-        "Baltistan Assembly"
-      ]
+      "mentions": 0,
+      "sentiment": null,
+      "top_terms": []
     },
     "Azad Kashmir": {
-      "mentions": 1,
-      "sentiment": -0.727,
-      "top_terms": []
+      "mentions": 2,
+      "sentiment": -0.702,
+      "top_terms": [
+        "Attack",
+        "Demand"
+      ]
     },
     "Islamabad": {
       "mentions": 26,
-      "sentiment": -0.113,
+      "sentiment": 0.007,
       "top_terms": [
-        "December",
+        "Lavrov",
+        "Karachi",
         "Lahore",
-        "Fazl",
-        "Rawalpindi",
-        "Afghanistan"
+        "Pakistan International Airlines Resumes",
+        "Birmingham"
       ]
     }
   },
@@ -280,88 +235,88 @@
   "source_breakdown": [
     {
       "domain": "UrduPoint",
-      "count": 54
+      "count": 53
+    },
+    {
+      "domain": "Times of Islamabad",
+      "count": 29
     },
     {
       "domain": "Dawn",
-      "count": 24
+      "count": 17
     },
     {
       "domain": "| Associated Press Of Pakistan",
-      "count": 18
-    },
-    {
-      "domain": "The Express Tribune",
       "count": 15
-    },
-    {
-      "domain": "Aaj TV",
-      "count": 13
-    },
-    {
-      "domain": "Business Recorder",
-      "count": 13
     },
     {
       "domain": "Arab News PK",
       "count": 12
     },
     {
-      "domain": "Balochistan Pulse",
-      "count": 9
+      "domain": "Business Recorder",
+      "count": 12
     },
     {
-      "domain": "Islamabad Post",
-      "count": 9
+      "domain": "Daily Independent",
+      "count": 11
     },
     {
-      "domain": "The News Pakistan",
-      "count": 8
-    },
-    {
-      "domain": "Times of Islamabad",
+      "domain": "Pakistan Observer",
       "count": 8
     },
     {
       "domain": "ProPakistani",
+      "count": 8
+    },
+    {
+      "domain": "The Express Tribune",
+      "count": 8
+    },
+    {
+      "domain": "Pakistan Today",
+      "count": 8
+    },
+    {
+      "domain": "Minute Mirror",
       "count": 6
     },
     {
-      "domain": "Daily Independent",
+      "domain": "Islamabad Post",
       "count": 6
     },
     {
-      "domain": "Pakistan Observer",
-      "count": 5
+      "domain": "The News Pakistan",
+      "count": 6
     },
     {
-      "domain": "Dunya News",
-      "count": 5
-    },
-    {
-      "domain": "Pakistan Connect",
-      "count": 5
-    },
-    {
-      "domain": "ARYnews.tv",
-      "count": 5
-    },
-    {
-      "domain": "Bloom Pakistan",
-      "count": 5
-    },
-    {
-      "domain": "24NewsHD",
+      "domain": "The Diplomatic Insight",
       "count": 5
     },
     {
       "domain": "Aaj English TV",
       "count": 5
+    },
+    {
+      "domain": "ARYnews.tv",
+      "count": 4
+    },
+    {
+      "domain": "Dialogue Pakistan",
+      "count": 4
+    },
+    {
+      "domain": "Aik News",
+      "count": 4
+    },
+    {
+      "domain": "Bloom Pakistan",
+      "count": 4
     }
   ],
   "run_stats": {
-    "articles_fetched": 377,
-    "raw_articles_before_dedup": 496,
+    "articles_fetched": 335,
+    "raw_articles_before_dedup": 475,
     "errors": []
   },
   "methodology_note": "Article tone (not necessarily public mood) is scored automatically from headlines using a lexicon-based model tuned for this region's news idiom. Province-level figures depend on province names appearing in coverage and are best-effort, not exhaustive. Near-duplicate coverage of the same story (many outlets running one wire story near-verbatim) is merged into a single entry before mood/mention figures are computed, so one heavily republished story doesn't count as if that many separate things happened - the Search/By-area drilldowns note how many outlets carried a merged story. A headline reporting security forces killing/eliminating terrorists or militants is scored as a successful operation (neutral-to-positive), not automatically negative just because those words appear - unless the same headline also reports a security-personnel or civilian casualty, which stays negative. Sources: GDELT + Google News (always-on, no key needed), Reddit (best-effort, may be unavailable), YouTube (only if a free API key is configured). X/Twitter and Instagram/Facebook are not included - neither offers a free public search API as of 2026. Coverage is restricted to Pakistani-based outlets (GDELT sourcecountry filter + Google News' Pakistan edition), so this reflects what is circulating in Pakistani media specifically. \"Tone toward India\" is a separate score computed only from the subset of that coverage which mentions India/Modi/New Delhi/Kashmir - it is not the same number as the region's general tone."
