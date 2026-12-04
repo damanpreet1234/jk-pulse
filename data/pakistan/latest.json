@@ -1,332 +1,335 @@
 {
-  "generated_at": "2026-12-03T17:47:26.794074+00:00",
-  "date": "2026-12-03",
+  "generated_at": "2026-12-04T10:06:29.767374+00:00",
+  "date": "2026-12-04",
   "region": "Pakistan",
   "area_label": "province",
   "collection_window": "6hours",
   "overall_mood": {
-    "score": 0.044,
+    "score": 0.008,
     "label": "mixed / neutral",
-    "positive_pct": 37.8,
-    "neutral_pct": 39.5,
-    "negative_pct": 22.8,
-    "sample_size": 347
+    "positive_pct": 29.8,
+    "neutral_pct": 43.9,
+    "negative_pct": 26.2,
+    "sample_size": 362
   },
   "india_tone": {
-    "score": 0.004,
-    "label": "mixed / neutral",
-    "positive_pct": 37.5,
-    "neutral_pct": 12.5,
-    "negative_pct": 50.0,
-    "sample_size": 8
+    "score": -0.143,
+    "label": "negative",
+    "positive_pct": 10.0,
+    "neutral_pct": 30.0,
+    "negative_pct": 60.0,
+    "sample_size": 10
   },
   "top_keywords": [
     {
-      "term": "China",
-      "mentions": 7,
-      "sentiment": 0.113
+      "term": "Karachi",
+      "mentions": 8,
+      "sentiment": 0.244
     },
     {
       "term": "Iran",
-      "mentions": 6,
-      "sentiment": -0.008
+      "mentions": 7,
+      "sentiment": -0.081
     },
     {
-      "term": "December",
-      "mentions": 6,
-      "sentiment": -0.104
-    },
-    {
-      "term": "Russia",
+      "term": "China",
       "mentions": 5,
-      "sentiment": 0.045
+      "sentiment": 0.234
     },
     {
-      "term": "India",
+      "term": "Rain",
       "mentions": 5,
-      "sentiment": -0.208
+      "sentiment": 0.059
     },
     {
       "term": "Pakistani",
-      "mentions": 5,
-      "sentiment": -0.113
+      "mentions": 4,
+      "sentiment": -0.654
     },
     {
-      "term": "Saudi Arabia",
+      "term": "December",
       "mentions": 4,
-      "sentiment": -0.095
-    },
-    {
-      "term": "Lahore",
-      "mentions": 4,
-      "sentiment": -0.293
+      "sentiment": -0.059
     },
     {
       "term": "Rawalpindi",
-      "mentions": 4,
-      "sentiment": 0.065
+      "mentions": 3,
+      "sentiment": 0.087
     },
     {
-      "term": "Governor",
-      "mentions": 4,
-      "sentiment": 0.141
+      "term": "India",
+      "mentions": 3,
+      "sentiment": 0.135
+    },
+    {
+      "term": "Tehran",
+      "mentions": 3,
+      "sentiment": -0.034
+    },
+    {
+      "term": "PAKISTAN",
+      "mentions": 3,
+      "sentiment": 0.136
+    },
+    {
+      "term": "Lahore",
+      "mentions": 3,
+      "sentiment": -0.011
+    },
+    {
+      "term": "Gwadar",
+      "mentions": 3,
+      "sentiment": 0.119
+    },
+    {
+      "term": "CPEC",
+      "mentions": 3,
+      "sentiment": -0.051
+    },
+    {
+      "term": "Murad Ali Shah",
+      "mentions": 3,
+      "sentiment": 0.461
+    },
+    {
+      "term": "Quetta",
+      "mentions": 3,
+      "sentiment": -0.326
     },
     {
       "term": "Netflix",
-      "mentions": 3,
-      "sentiment": -0.289
+      "mentions": 2,
+      "sentiment": -0.127
     },
     {
       "term": "St. Petersburg",
-      "mentions": 3,
-      "sentiment": 0.12
-    },
-    {
-      "term": "Saudi",
-      "mentions": 3,
-      "sentiment": 0.257
-    },
-    {
-      "term": "Chinese",
-      "mentions": 3,
-      "sentiment": 0.168
-    },
-    {
-      "term": "Karachi",
-      "mentions": 3,
-      "sentiment": -0.423
-    },
-    {
-      "term": "Police",
-      "mentions": 3,
-      "sentiment": -0.202
-    },
-    {
-      "term": "Lok Mela",
-      "mentions": 3,
-      "sentiment": 0.225
-    },
-    {
-      "term": "Gilgit",
-      "mentions": 3,
-      "sentiment": 0.127
-    },
-    {
-      "term": "PM Shehbaz",
-      "mentions": 3,
-      "sentiment": 0.327
-    },
-    {
-      "term": "Sharif",
       "mentions": 2,
       "sentiment": 0.0
+    },
+    {
+      "term": "Russia",
+      "mentions": 2,
+      "sentiment": 0.1
+    },
+    {
+      "term": "Houthi",
+      "mentions": 2,
+      "sentiment": -0.557
+    },
+    {
+      "term": "Pakistan PM",
+      "mentions": 2,
+      "sentiment": -0.089
     }
   ],
   "emerging": [
     {
-      "term": "Governor",
-      "mentions_now": 4,
+      "term": "Rain",
+      "mentions_now": 5,
       "baseline_avg": 1.33,
-      "zscore": 5.66,
+      "zscore": 7.78,
       "reason": "spike"
     },
     {
-      "term": "Police",
+      "term": "Tehran",
       "mentions_now": 3,
-      "baseline_avg": 1.17,
-      "zscore": 4.92,
+      "baseline_avg": 1.14,
+      "zscore": 5.31,
       "reason": "spike"
     },
     {
-      "term": "Chinese",
+      "term": "PAKISTAN",
       "mentions_now": 3,
-      "baseline_avg": 1.25,
-      "zscore": 4.04,
-      "reason": "spike"
-    },
-    {
-      "term": "Rawalpindi",
-      "mentions_now": 4,
-      "baseline_avg": 1.67,
-      "zscore": 3.74,
+      "baseline_avg": 1.5,
+      "zscore": 3.0,
       "reason": "spike"
     },
     {
       "term": "Iran",
-      "mentions_now": 6,
-      "baseline_avg": 2.3,
-      "zscore": 2.49,
+      "mentions_now": 7,
+      "baseline_avg": 2.64,
+      "zscore": 2.46,
       "reason": "spike"
     },
     {
-      "term": "PM Shehbaz",
+      "term": "Murad Ali Shah",
       "mentions_now": 3,
-      "baseline_avg": 1.42,
-      "zscore": 2.47,
+      "baseline_avg": 1.33,
+      "zscore": 2.24,
+      "reason": "spike"
+    },
+    {
+      "term": "Gwadar",
+      "mentions_now": 3,
+      "baseline_avg": 1.5,
+      "zscore": 2.12,
       "reason": "spike"
     }
   ],
   "areas": {
     "Punjab": {
-      "mentions": 40,
-      "sentiment": -0.017,
+      "mentions": 60,
+      "sentiment": -0.036,
       "top_terms": [
-        "Lahore",
-        "Rawalpindi",
-        "Gohar",
-        "Faisalabad",
-        "CM Maryam"
+        "Severe",
+        "Azma",
+        "Punjab CM",
+        "Sheikhupura",
+        "Kasur"
       ]
     },
     "Sindh": {
-      "mentions": 35,
-      "sentiment": -0.054,
+      "mentions": 49,
+      "sentiment": 0.028,
       "top_terms": [
-        "Traffic Fines",
-        "Import Wheat",
-        "Global Prices Rise",
-        "Ghurida Farooqi",
-        "Sindh Governor Highlights Overseas"
+        "Karachi",
+        "Water",
+        "Sindh Chief Minister Syed",
+        "Murad Ali Shah",
+        "Sindh Wheat Import"
       ]
     },
     "Khyber Pakhtunkhwa": {
       "mentions": 6,
-      "sentiment": -0.255,
+      "sentiment": 0.067,
       "top_terms": [
-        "JamaateIslami Khyber Pakhtunkhwa North",
-        "Malakand",
-        "AMRO Pentangular Cup",
-        "Khyber Pakhtunkhwa Cricket Team",
-        "Records"
+        "Khyber Pakhtunkhwa Sets",
+        "Minimum Marriage Age",
+        "Boys",
+        "Girls",
+        "Awami National Party"
       ]
     },
     "Balochistan": {
-      "mentions": 33,
-      "sentiment": 0.062,
+      "mentions": 25,
+      "sentiment": 0.107,
       "top_terms": [
-        "Lok Mela",
-        "Balochistan Musical Night",
-        "Benju",
-        "Ustad Noor Bakhsh",
-        "Bugti Brothers"
+        "June",
+        "Train",
+        "Youth",
+        "Free Balochistan Movement Announces",
+        "Human Rights Day Protest"
       ]
     },
     "Gilgit-Baltistan": {
-      "mentions": 3,
-      "sentiment": 0.127,
+      "mentions": 2,
+      "sentiment": -0.204,
       "top_terms": [
         "Gilgit",
-        "Baltistan",
-        "Earthquakes",
-        "Latest Quakes",
-        "Baltistan Minister Calls"
+        "Mysterious History",
+        "Phander Valley",
+        "Forgotten Story",
+        "Baltistan"
       ]
     },
     "Azad Kashmir": {
-      "mentions": 0,
-      "sentiment": null,
-      "top_terms": []
+      "mentions": 1,
+      "sentiment": 0.0,
+      "top_terms": [
+        "PMDC"
+      ]
     },
     "Islamabad": {
-      "mentions": 29,
-      "sentiment": 0.04,
+      "mentions": 33,
+      "sentiment": -0.023,
       "top_terms": [
-        "Sharif",
-        "Tehran",
-        "Islamabad Declaration",
-        "NCSW",
-        "Islamabad Gender Parity Report"
+        "December",
+        "Islamabad Restaurant",
+        "Delhi",
+        "India",
+        "Lead"
       ]
     }
   },
   "sources_used": [
+    "gdelt",
     "google_news"
   ],
   "source_breakdown": [
     {
       "domain": "UrduPoint",
-      "count": 70
-    },
-    {
-      "domain": "Arab News PK",
-      "count": 14
-    },
-    {
-      "domain": "| Associated Press Of Pakistan",
-      "count": 14
+      "count": 58
     },
     {
       "domain": "Dawn",
-      "count": 14
-    },
-    {
-      "domain": "Times of Islamabad",
-      "count": 13
-    },
-    {
-      "domain": "The News Pakistan",
-      "count": 12
-    },
-    {
-      "domain": "Minute Mirror",
-      "count": 9
-    },
-    {
-      "domain": "Balochistan Pulse",
-      "count": 9
-    },
-    {
-      "domain": "Daily Independent",
-      "count": 8
-    },
-    {
-      "domain": "Pakistan Today",
-      "count": 7
-    },
-    {
-      "domain": "ProPakistani",
-      "count": 7
+      "count": 20
     },
     {
       "domain": "Business Recorder",
+      "count": 13
+    },
+    {
+      "domain": "Arab News PK",
+      "count": 12
+    },
+    {
+      "domain": "The Express Tribune",
+      "count": 12
+    },
+    {
+      "domain": "Pakistan Today",
+      "count": 12
+    },
+    {
+      "domain": "Aaj TV",
+      "count": 11
+    },
+    {
+      "domain": "The News Pakistan",
+      "count": 11
+    },
+    {
+      "domain": "ProPakistani",
+      "count": 10
+    },
+    {
+      "domain": "Daily Independent",
+      "count": 10
+    },
+    {
+      "domain": "| Associated Press Of Pakistan",
+      "count": 9
+    },
+    {
+      "domain": "Pakistan Observer",
       "count": 7
     },
     {
       "domain": "Aaj English TV",
+      "count": 7
+    },
+    {
+      "domain": "tribune.com.pk",
       "count": 6
     },
     {
-      "domain": "The Friday Times",
-      "count": 5
+      "domain": "Investify",
+      "count": 6
     },
     {
-      "domain": "Daily Pakistan",
-      "count": 5
+      "domain": "Balochwarna News",
+      "count": 6
     },
     {
-      "domain": "Aaj TV",
-      "count": 5
+      "domain": "Times of Islamabad",
+      "count": 6
     },
     {
-      "domain": "Islamabad Post",
+      "domain": "Dunya News",
       "count": 5
-    },
-    {
-      "domain": "sabahnews.net",
-      "count": 4
     },
     {
       "domain": "Daily Times",
-      "count": 4
+      "count": 5
     },
     {
-      "domain": "The Nation (Pakistan )",
-      "count": 4
+      "domain": "Pakistan Connect",
+      "count": 5
     }
   ],
   "run_stats": {
-    "articles_fetched": 347,
-    "raw_articles_before_dedup": 451,
+    "articles_fetched": 362,
+    "raw_articles_before_dedup": 469,
     "errors": []
   },
   "methodology_note": "Article tone (not necessarily public mood) is scored automatically from headlines using a lexicon-based model tuned for this region's news idiom. Province-level figures depend on province names appearing in coverage and are best-effort, not exhaustive. Near-duplicate coverage of the same story (many outlets running one wire story near-verbatim) is merged into a single entry before mood/mention figures are computed, so one heavily republished story doesn't count as if that many separate things happened - the Search/By-area drilldowns note how many outlets carried a merged story. A headline reporting security forces killing/eliminating terrorists or militants is scored as a successful operation (neutral-to-positive), not automatically negative just because those words appear - unless the same headline also reports a security-personnel or civilian casualty, which stays negative. Sources: GDELT + Google News (always-on, no key needed), Reddit (best-effort, may be unavailable), YouTube (only if a free API key is configured). X/Twitter and Instagram/Facebook are not included - neither offers a free public search API as of 2026. Coverage is restricted to Pakistani-based outlets (GDELT sourcecountry filter + Google News' Pakistan edition), so this reflects what is circulating in Pakistani media specifically. \"Tone toward India\" is a separate score computed only from the subset of that coverage which mentions India/Modi/New Delhi/Kashmir - it is not the same number as the region's general tone."
