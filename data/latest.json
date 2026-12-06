@@ -1,329 +1,290 @@
 {
-  "generated_at": "2026-12-06T12:51:13.466153+00:00",
+  "generated_at": "2026-12-06T22:36:45.058613+00:00",
   "date": "2026-12-06",
   "region": "Jammu & Kashmir",
   "area_label": "district",
   "collection_window": "6hours",
   "overall_mood": {
-    "score": 0.027,
+    "score": 0.024,
     "label": "mixed / neutral",
-    "positive_pct": 34.8,
-    "neutral_pct": 40.2,
-    "negative_pct": 25.0,
-    "sample_size": 256
+    "positive_pct": 34.5,
+    "neutral_pct": 40.0,
+    "negative_pct": 25.5,
+    "sample_size": 220
   },
   "india_tone": null,
   "top_keywords": [
     {
-      "term": "Govt",
-      "mentions": 5,
-      "sentiment": 0.346
-    },
-    {
       "term": "Gulmarg",
       "mentions": 4,
-      "sentiment": -0.206
-    },
-    {
-      "term": "Omar Abdullah",
-      "mentions": 4,
-      "sentiment": 0.152
-    },
-    {
-      "term": "Sheikh Abdullah",
-      "mentions": 4,
-      "sentiment": 0.261
-    },
-    {
-      "term": "India",
-      "mentions": 3,
-      "sentiment": 0.142
-    },
-    {
-      "term": "Snow",
-      "mentions": 3,
-      "sentiment": 0.0
-    },
-    {
-      "term": "Statehood",
-      "mentions": 3,
-      "sentiment": 0.063
-    },
-    {
-      "term": "Centre",
-      "mentions": 3,
-      "sentiment": 0.067
-    },
-    {
-      "term": "Congress",
-      "mentions": 3,
-      "sentiment": -0.106
-    },
-    {
-      "term": "Sonamarg",
-      "mentions": 3,
-      "sentiment": -0.021
-    },
-    {
-      "term": "Army",
-      "mentions": 3,
-      "sentiment": -0.704
-    },
-    {
-      "term": "Police",
-      "mentions": 3,
-      "sentiment": 0.022
-    },
-    {
-      "term": "South Kashmir",
-      "mentions": 3,
-      "sentiment": -0.022
-    },
-    {
-      "term": "DC Pulwama",
-      "mentions": 3,
-      "sentiment": -0.034
+      "sentiment": -0.115
     },
     {
       "term": "Jammu Kashmir",
-      "mentions": 2,
-      "sentiment": -0.093
-    },
-    {
-      "term": "Jammu Kashmir High Court",
-      "mentions": 2,
-      "sentiment": -0.201
+      "mentions": 3,
+      "sentiment": -0.046
     },
     {
       "term": "Omar",
-      "mentions": 2,
-      "sentiment": -0.335
+      "mentions": 3,
+      "sentiment": -0.056
     },
     {
-      "term": "Jammu Airport",
+      "term": "Video",
+      "mentions": 3,
+      "sentiment": -0.121
+    },
+    {
+      "term": "Snowfall",
+      "mentions": 3,
+      "sentiment": 0.093
+    },
+    {
+      "term": "Delhi",
+      "mentions": 3,
+      "sentiment": -0.16
+    },
+    {
+      "term": "Classes",
+      "mentions": 2,
+      "sentiment": 0.145
+    },
+    {
+      "term": "Gulmarg Shivers",
       "mentions": 2,
       "sentiment": 0.0
     },
     {
-      "term": "International Buyer",
+      "term": "India",
       "mentions": 2,
-      "sentiment": 0.18
+      "sentiment": 0.472
     },
     {
-      "term": "Seller Meet",
+      "term": "What",
       "mentions": 2,
-      "sentiment": 0.18
+      "sentiment": 0.218
+    },
+    {
+      "term": "Ladakh",
+      "mentions": 2,
+      "sentiment": 0.0
+    },
+    {
+      "term": "Youth",
+      "mentions": 2,
+      "sentiment": 0.0
+    },
+    {
+      "term": "Snow",
+      "mentions": 2,
+      "sentiment": 0.0
+    },
+    {
+      "term": "Centre",
+      "mentions": 2,
+      "sentiment": -0.128
+    },
+    {
+      "term": "Reports",
+      "mentions": 2,
+      "sentiment": -0.211
+    },
+    {
+      "term": "Artists",
+      "mentions": 2,
+      "sentiment": 0.404
+    },
+    {
+      "term": "LG Sinha",
+      "mentions": 2,
+      "sentiment": -0.1
+    },
+    {
+      "term": "Chief Secretary",
+      "mentions": 2,
+      "sentiment": 0.0
+    },
+    {
+      "term": "Congress",
+      "mentions": 2,
+      "sentiment": 0.146
+    },
+    {
+      "term": "Katra Expressway",
+      "mentions": 2,
+      "sentiment": 0.0
     }
   ],
   "emerging": [
     {
-      "term": "South Kashmir",
+      "term": "Omar",
       "mentions_now": 3,
-      "baseline_avg": 1.12,
-      "zscore": 5.67,
+      "baseline_avg": 1.33,
+      "zscore": 3.54,
       "reason": "spike"
     },
     {
-      "term": "Army",
+      "term": "Delhi",
       "mentions_now": 3,
-      "baseline_avg": 1,
-      "zscore": 4.0,
-      "reason": "spike"
-    },
-    {
-      "term": "Omar Abdullah",
-      "mentions_now": 4,
-      "baseline_avg": 1.5,
-      "zscore": 3.27,
-      "reason": "spike"
-    },
-    {
-      "term": "Sonamarg",
-      "mentions_now": 3,
-      "baseline_avg": 1.43,
-      "zscore": 3.18,
-      "reason": "spike"
-    },
-    {
-      "term": "Govt",
-      "mentions_now": 5,
-      "baseline_avg": 2.33,
-      "zscore": 2.6,
-      "reason": "spike"
-    },
-    {
-      "term": "Police",
-      "mentions_now": 3,
-      "baseline_avg": 1.5,
-      "zscore": 1.82,
+      "baseline_avg": 1.56,
+      "zscore": 2.91,
       "reason": "spike"
     }
   ],
   "areas": {
     "Anantnag": {
-      "mentions": 5,
-      "sentiment": -0.002,
+      "mentions": 9,
+      "sentiment": 0.171,
       "top_terms": [
-        "Wish Great Players Like",
-        "Virat Kohli Play",
-        "Made Kashmir",
-        "Bats",
-        "CS Yadav Anantnag"
+        "GMC Anantnag",
+        "Mega Public Darbar",
+        "Mattan",
+        "Beyond Srinagar",
+        "Wish Great Players Like"
       ]
     },
     "Bandipora": {
-      "mentions": 4,
-      "sentiment": -0.13,
-      "top_terms": [
-        "Toilet Block",
-        "SBI Renovates Girls",
-        "GGHSS Bandipora",
-        "DC Bandipora",
-        "NPA Cases"
-      ]
+      "mentions": 0,
+      "sentiment": null,
+      "top_terms": []
     },
     "Baramulla": {
       "mentions": 4,
-      "sentiment": -0.324,
+      "sentiment": -0.364,
       "top_terms": [
-        "Former MC Chairman",
-        "Fresh Snowfall Blankets Gulmarg",
-        "Gallery"
+        "Baramulla Needs Essential Infrastructure",
+        "Not Cosmetic Development",
+        "Former MC Chairman Touseef",
+        "Raina",
+        "ATMs"
       ]
     },
     "Budgam": {
-      "mentions": 1,
-      "sentiment": -0.128,
-      "top_terms": [
-        "CAO Budgam Krishi Udyami",
-        "Agricultural Entrepreneur",
-        "Recruitment",
-        "Apply Offline"
-      ]
+      "mentions": 0,
+      "sentiment": null,
+      "top_terms": []
     },
     "Ganderbal": {
       "mentions": 2,
       "sentiment": -0.032,
       "top_terms": [
+        "DC Ganderbal",
         "People",
         "Sonamarg",
-        "Saturday",
-        "DC Ganderbal"
+        "Saturday"
       ]
     },
     "Kulgam": {
       "mentions": 1,
-      "sentiment": -0.229,
+      "sentiment": 0.0,
       "top_terms": [
-        "KPDCL",
-        "DH Pora"
+        "Police Cracks Down",
+        "Drug Peddlers Kulgam",
+        "Awantipora"
       ]
     },
     "Kupwara": {
       "mentions": 3,
       "sentiment": 0.123,
       "top_terms": [
-        "Fresh Snowfall Covers Machil",
-        "Valley Kupwara",
-        "Videos",
         "Snow",
-        "Bound Kupwara"
+        "Bound Kupwara",
+        "Cops Turn Saviours",
+        "Woman",
+        "Labour"
       ]
     },
     "Pulwama": {
-      "mentions": 5,
-      "sentiment": -0.029,
+      "mentions": 4,
+      "sentiment": -0.374,
       "top_terms": [
+        "Fire",
+        "Jamia Masjid",
         "DC Pulwama",
-        "Fire Breaks Out",
-        "Jamia Masjid Tumlahal",
-        "Firefighters Rush Spot",
-        "Krishi Vigyan Kendra"
+        "Krishi Vigyan Kendra",
+        "Chinar Tree Felling Damages"
       ]
     },
     "Shopian": {
-      "mentions": 5,
-      "sentiment": -0.078,
+      "mentions": 3,
+      "sentiment": -0.133,
       "top_terms": [
-        "DC Shopian",
         "Celsius",
+        "DC Shopian",
         "Peer",
-        "Gali",
-        "SVAMITVA Property Cards"
+        "Gali"
       ]
     },
     "Srinagar": {
-      "mentions": 26,
-      "sentiment": 0.116,
+      "mentions": 25,
+      "sentiment": 0.047,
       "top_terms": [
-        "Srinagar Highway",
-        "NBCC",
-        "Bemina",
         "What",
-        "Srinagar National Highway"
+        "Srinagar National Highway",
+        "Fresh Traffic Advisory Issued",
+        "Weather Warning",
+        "Plumber Dies Falling"
       ]
     },
     "Doda": {
       "mentions": 3,
-      "sentiment": 0.015,
+      "sentiment": -0.208,
       "top_terms": [
         "Two Soldiers Killed",
         "Accident Cremated Full",
         "Military Honours",
         "Ks Doda",
-        "BJP Doda"
+        "Newly"
       ]
     },
     "Jammu": {
-      "mentions": 42,
-      "sentiment": -0.051,
+      "mentions": 52,
+      "sentiment": -0.046,
       "top_terms": [
         "Jammu Kashmir",
-        "Jammu Kashmir High Court",
-        "Jammu Airport",
-        "Digdol",
-        "Srinagar Highway"
+        "Katra Expressway",
+        "November",
+        "Jammu Kashmir Buyer",
+        "Seller Meet Secures Orders"
       ]
     },
     "Kathua": {
-      "mentions": 4,
-      "sentiment": 0.281,
+      "mentions": 2,
+      "sentiment": 0.457,
       "top_terms": [
-        "DC Kathua",
-        "LG Inaugurates Dwarkadhish Hostel",
-        "Bani",
-        "Geography Must Not",
-        "Limit Aspirations"
+        "LG Calls Greater",
+        "Citizen Participation Nation",
+        "Building",
+        "Inaugurates Hostel Kathua",
+        "LG Sinha Inaugurates Dwarkadhish"
       ]
     },
     "Kishtwar": {
       "mentions": 1,
-      "sentiment": 0.0,
+      "sentiment": 0.421,
       "top_terms": [
-        "Hourly Weather Forecast",
-        "Katahwar"
+        "UT Plan",
+        "Kishtwar District"
       ]
     },
     "Poonch": {
       "mentions": 4,
-      "sentiment": 0.098,
+      "sentiment": -0.03,
       "top_terms": [
-        "Door",
         "Rawalakot",
-        "High Alert",
-        "Security Forces",
-        "Crackdown"
+        "Month",
+        "Long",
+        "Poonch Division",
+        "High Alert"
       ]
     },
     "Rajouri": {
-      "mentions": 4,
-      "sentiment": 0.084,
+      "mentions": 2,
+      "sentiment": 0.159,
       "top_terms": [
         "Army",
         "Vayu Garjana Exercise",
-        "Pir Panjal",
-        "Lt Gen Pratik Sharma",
-        "Nowshera"
+        "Pir Panjal"
       ]
     },
     "Ramban": {
@@ -334,34 +295,36 @@
       ]
     },
     "Reasi": {
-      "mentions": 4,
-      "sentiment": 0.08,
+      "mentions": 3,
+      "sentiment": -0.188,
       "top_terms": [
+        "Notorious",
+        "Delhi",
         "Pir Panjal",
         "Alice Vaz",
-        "ARTO",
-        "Uttarakhand CM",
-        "Mata Vaishno Devi Shrine"
+        "ARTO"
       ]
     },
     "Samba": {
-      "mentions": 5,
-      "sentiment": -0.63,
+      "mentions": 2,
+      "sentiment": 0.34,
       "top_terms": [
-        "Army",
-        "LG Sinha",
-        "DC Samba"
+        "Minor Boys Caught",
+        "Ganja",
+        "Heartfelt",
+        "Jiyo Aur Jeene Do",
+        "Bhaderwah"
       ]
     },
     "Udhampur": {
-      "mentions": 4,
-      "sentiment": -0.18,
+      "mentions": 5,
+      "sentiment": -0.262,
       "top_terms": [
+        "Four Injured",
         "SKPA Udhampur",
-        "IFFCO Tokio",
-        "Blood Donation Camps",
-        "Anniversary",
-        "One Dead"
+        "One Killed",
+        "Road Accident",
+        "Jakhed"
       ]
     }
   },
@@ -375,11 +338,11 @@
     },
     {
       "domain": "Daily Excelsior",
-      "count": 26
+      "count": 20
     },
     {
       "domain": "Kashmir Life",
-      "count": 22
+      "count": 19
     },
     {
       "domain": "Rising Kashmir",
@@ -390,12 +353,8 @@
       "count": 8
     },
     {
-      "domain": "Kashmir Convener",
-      "count": 8
-    },
-    {
-      "domain": "Jammu Links News",
-      "count": 8
+      "domain": "Kashmir Observer",
+      "count": 7
     },
     {
       "domain": "Brighter Kashmir",
@@ -406,53 +365,57 @@
       "count": 7
     },
     {
-      "domain": "Kashmir Independent Media Service",
-      "count": 6
-    },
-    {
-      "domain": "Kashmir News Observer",
-      "count": 6
-    },
-    {
-      "domain": "Only Kashmir",
-      "count": 5
-    },
-    {
       "domain": "Cricbuzz",
-      "count": 5
-    },
-    {
-      "domain": "Kashmir Observer",
-      "count": 5
-    },
-    {
-      "domain": "The Hindu",
       "count": 4
     },
     {
-      "domain": "The Week",
+      "domain": "boldnewsonline.com",
       "count": 4
     },
     {
-      "domain": "The Kashmir Horizon",
+      "domain": "JK News Today",
       "count": 4
+    },
+    {
+      "domain": "ThePrint",
+      "count": 4
+    },
+    {
+      "domain": "Jammu Links News",
+      "count": 4
+    },
+    {
+      "domain": "India Today",
+      "count": 3
     },
     {
       "domain": "News On AIR",
       "count": 3
     },
     {
-      "domain": "NDTV",
+      "domain": "The Hindu",
       "count": 3
     },
     {
-      "domain": "Kashmir Indepth",
+      "domain": "Rediff.com",
+      "count": 3
+    },
+    {
+      "domain": "AIMA Media",
+      "count": 3
+    },
+    {
+      "domain": "Kashmir Independent Media Service",
+      "count": 3
+    },
+    {
+      "domain": "Hindusthan Samachar English",
       "count": 3
     }
   ],
   "run_stats": {
-    "articles_fetched": 256,
-    "raw_articles_before_dedup": 359,
+    "articles_fetched": 220,
+    "raw_articles_before_dedup": 341,
     "errors": []
   },
   "methodology_note": "Article tone (not necessarily public mood) is scored automatically from headlines using a lexicon-based model tuned for this region's news idiom. District-level figures depend on district names appearing in coverage and are best-effort, not exhaustive. Near-duplicate coverage of the same story (many outlets running one wire story near-verbatim) is merged into a single entry before mood/mention figures are computed, so one heavily republished story doesn't count as if that many separate things happened - the Search/By-area drilldowns note how many outlets carried a merged story. A headline reporting security forces killing/eliminating terrorists or militants is scored as a successful operation (neutral-to-positive), not automatically negative just because those words appear - unless the same headline also reports a security-personnel or civilian casualty, which stays negative. Sources: GDELT + Google News (always-on, no key needed), Reddit (best-effort, may be unavailable), YouTube (only if a free API key is configured). X/Twitter and Instagram/Facebook are not included - neither offers a free public search API as of 2026."
