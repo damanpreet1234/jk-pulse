@@ -1,179 +1,193 @@
 {
-  "generated_at": "2026-12-07T05:59:35.685248+00:00",
+  "generated_at": "2026-12-07T21:21:57.692225+00:00",
   "date": "2026-12-07",
   "region": "Pakistan",
   "area_label": "province",
   "collection_window": "6hours",
   "overall_mood": {
-    "score": -0.022,
+    "score": -0.088,
     "label": "mixed / neutral",
-    "positive_pct": 33.5,
-    "neutral_pct": 35.9,
-    "negative_pct": 30.6,
-    "sample_size": 245
+    "positive_pct": 28.1,
+    "neutral_pct": 33.6,
+    "negative_pct": 38.4,
+    "sample_size": 292
   },
   "india_tone": {
-    "score": -0.416,
+    "score": -0.356,
     "label": "strongly negative",
     "positive_pct": 16.7,
-    "neutral_pct": 8.3,
-    "negative_pct": 75.0,
-    "sample_size": 12
+    "neutral_pct": 22.2,
+    "negative_pct": 61.1,
+    "sample_size": 18
   },
   "top_keywords": [
     {
-      "term": "India",
+      "term": "Reko Diq",
+      "mentions": 7,
+      "sentiment": -0.443
+    },
+    {
+      "term": "Pakistani",
       "mentions": 6,
-      "sentiment": -0.53
-    },
-    {
-      "term": "Sindhi Culture Day",
-      "mentions": 5,
-      "sentiment": 0.236
-    },
-    {
-      "term": "Sindh Culture Day",
-      "mentions": 5,
-      "sentiment": -0.124
-    },
-    {
-      "term": "Rawalakot",
-      "mentions": 5,
-      "sentiment": 0.157
-    },
-    {
-      "term": "Ajrak",
-      "mentions": 4,
-      "sentiment": 0.196
+      "sentiment": -0.236
     },
     {
       "term": "Karachi",
+      "mentions": 5,
+      "sentiment": -0.051
+    },
+    {
+      "term": "India",
+      "mentions": 5,
+      "sentiment": -0.339
+    },
+    {
+      "term": "OpEd",
+      "mentions": 4,
+      "sentiment": 0.1
+    },
+    {
+      "term": "Rawalakot",
+      "mentions": 4,
+      "sentiment": 0.225
+    },
+    {
+      "term": "China",
       "mentions": 3,
-      "sentiment": -0.231
+      "sentiment": -0.082
+    },
+    {
+      "term": "Indian",
+      "mentions": 3,
+      "sentiment": -0.501
+    },
+    {
+      "term": "Report",
+      "mentions": 3,
+      "sentiment": -0.404
     },
     {
       "term": "December",
       "mentions": 3,
-      "sentiment": 0.076
+      "sentiment": 0.0
     },
     {
       "term": "Murree",
       "mentions": 3,
-      "sentiment": -0.006
+      "sentiment": -0.147
     },
     {
-      "term": "Reko Diq",
+      "term": "Rain",
+      "mentions": 3,
+      "sentiment": -0.036
+    },
+    {
+      "term": "Sindhi Culture Day",
+      "mentions": 3,
+      "sentiment": 0.348
+    },
+    {
+      "term": "Governor",
+      "mentions": 3,
+      "sentiment": 0.0
+    },
+    {
+      "term": "Barrick",
       "mentions": 2,
-      "sentiment": -0.505
+      "sentiment": -0.526
+    },
+    {
+      "term": "Afghan",
+      "mentions": 2,
+      "sentiment": -0.223
+    },
+    {
+      "term": "Farhan",
+      "mentions": 2,
+      "sentiment": 0.375
+    },
+    {
+      "term": "COVID",
+      "mentions": 2,
+      "sentiment": -0.296
     },
     {
       "term": "Iran",
       "mentions": 2,
-      "sentiment": 0.34
-    },
-    {
-      "term": "What",
-      "mentions": 2,
-      "sentiment": -0.357
+      "sentiment": 0.053
     },
     {
       "term": "Australian",
       "mentions": 2,
-      "sentiment": -0.872
-    },
-    {
-      "term": "German",
-      "mentions": 2,
-      "sentiment": 0.227
-    },
-    {
-      "term": "Jamaat",
-      "mentions": 2,
-      "sentiment": 0.0
-    },
-    {
-      "term": "Islami",
-      "mentions": 2,
-      "sentiment": 0.0
-    },
-    {
-      "term": "Sindh Open",
-      "mentions": 2,
-      "sentiment": 0.0
-    },
-    {
-      "term": "Culture Day",
-      "mentions": 2,
-      "sentiment": 0.077
-    },
-    {
-      "term": "Advisor",
-      "mentions": 2,
-      "sentiment": 0.22
-    },
-    {
-      "term": "Snowfall",
-      "mentions": 2,
-      "sentiment": 0.148
-    },
-    {
-      "term": "Lok Mela",
-      "mentions": 2,
-      "sentiment": 0.614
+      "sentiment": -0.845
     }
   ],
   "emerging": [
     {
-      "term": "Rawalakot",
-      "mentions_now": 5,
-      "baseline_avg": 2,
-      "zscore": 2.45,
+      "term": "Report",
+      "mentions_now": 3,
+      "baseline_avg": 1.43,
+      "zscore": 3.18,
+      "reason": "spike"
+    },
+    {
+      "term": "OpEd",
+      "mentions_now": 4,
+      "baseline_avg": 1.89,
+      "zscore": 2.86,
+      "reason": "spike"
+    },
+    {
+      "term": "Indian",
+      "mentions_now": 3,
+      "baseline_avg": 1.5,
+      "zscore": 2.32,
       "reason": "spike"
     }
   ],
   "areas": {
     "Punjab": {
-      "mentions": 30,
-      "sentiment": -0.063,
+      "mentions": 38,
+      "sentiment": -0.047,
       "top_terms": [
-        "Punjab Youth Games",
-        "Jamaat",
-        "Islami",
-        "Actress",
-        "Mumbai"
+        "December",
+        "Punjab LG",
+        "BOP Share Price Today",
+        "Bank",
+        "Jamaat"
       ]
     },
     "Sindh": {
-      "mentions": 46,
-      "sentiment": 0.201,
+      "mentions": 37,
+      "sentiment": 0.065,
       "top_terms": [
         "Sindhi Culture Day",
-        "Sindh Culture Day",
-        "Ajrak",
+        "Karachi",
         "Sindh Open",
-        "Sindh Celebrates Cultural Day"
+        "Sindhu Desh",
+        "Sindh Culture Day"
       ]
     },
     "Khyber Pakhtunkhwa": {
-      "mentions": 3,
-      "sentiment": 0.191,
+      "mentions": 5,
+      "sentiment": -0.108,
       "top_terms": [
-        "Pakistan Deports Up",
-        "Afghan Migrants Daily",
-        "Aimal Wali Congratulates ANP",
-        "Backed Panels",
-        "Khyber Pakhtunkhwa Bar Election"
+        "Hafiz Naeem",
+        "Khyber Pakhtunkhwa Assembly",
+        "Governor Rule",
+        "Political Statement",
+        "Drone Attack Injures Constable"
       ]
     },
     "Balochistan": {
-      "mentions": 4,
-      "sentiment": -0.77,
+      "mentions": 36,
+      "sentiment": -0.291,
       "top_terms": [
+        "Reko Diq",
         "India",
-        "What",
-        "Balochistan Liberation Front",
-        "Australian",
-        "India Rejects Pakistan"
+        "Governor",
+        "Will Balochistan",
+        "China"
       ]
     },
     "Gilgit-Baltistan": {
@@ -183,21 +197,24 @@
     },
     "Azad Kashmir": {
       "mentions": 2,
-      "sentiment": -0.089,
+      "sentiment": 0.205,
       "top_terms": [
-        "Banned Azad Kashmir",
-        "Kashmiris"
+        "Federal",
+        "Rawalakot",
+        "Rawalakot Protest Ends",
+        "Azad Kashmir Latest",
+        "Administration Update"
       ]
     },
     "Islamabad": {
       "mentions": 2,
-      "sentiment": -0.335,
+      "sentiment": 0.0,
       "top_terms": [
-        "Accusation Against",
-        "Delhi",
-        "Taliban",
-        "Defense Minister",
-        "India"
+        "Washington",
+        "PMD Forecasts Rain",
+        "Major Cities",
+        "Including Lahore",
+        "Murree"
       ]
     }
   },
@@ -207,88 +224,88 @@
   "source_breakdown": [
     {
       "domain": "UrduPoint",
-      "count": 37
-    },
-    {
-      "domain": "The Express Tribune",
-      "count": 31
+      "count": 40
     },
     {
       "domain": "Dawn",
+      "count": 17
+    },
+    {
+      "domain": "| Associated Press Of Pakistan",
       "count": 16
     },
     {
+      "domain": "The Express Tribune",
+      "count": 16
+    },
+    {
+      "domain": "Arab News PK",
+      "count": 14
+    },
+    {
       "domain": "Business Recorder",
+      "count": 11
+    },
+    {
+      "domain": "Balochistan Pulse",
+      "count": 9
+    },
+    {
+      "domain": "ProPakistani",
       "count": 8
     },
     {
       "domain": "Tribal News Network",
-      "count": 8
-    },
-    {
-      "domain": "| Associated Press Of Pakistan",
-      "count": 8
-    },
-    {
-      "domain": "The News Pakistan",
       "count": 7
     },
     {
-      "domain": "Investify",
+      "domain": "Pakistan Observer",
       "count": 6
-    },
-    {
-      "domain": "Aaj English TV",
-      "count": 6
-    },
-    {
-      "domain": "Arab News PK",
-      "count": 5
-    },
-    {
-      "domain": "Minute Mirror",
-      "count": 5
-    },
-    {
-      "domain": "ARYnews.tv",
-      "count": 5
-    },
-    {
-      "domain": "Asia News Network",
-      "count": 4
     },
     {
       "domain": "Aaj TV",
+      "count": 5
+    },
+    {
+      "domain": "24 News HD",
+      "count": 5
+    },
+    {
+      "domain": "Eurasia Review",
       "count": 4
+    },
+    {
+      "domain": "Aaj English TV",
+      "count": 4
+    },
+    {
+      "domain": "Minute Mirror",
+      "count": 4
+    },
+    {
+      "domain": "The Nation (Pakistan )",
+      "count": 4
+    },
+    {
+      "domain": "Daily Independent",
+      "count": 4
+    },
+    {
+      "domain": "Reuters",
+      "count": 3
     },
     {
       "domain": "The Times of India",
       "count": 3
     },
     {
-      "domain": "Pakistan Observer",
-      "count": 3
-    },
-    {
-      "domain": "Dialogue Pakistan",
-      "count": 3
-    },
-    {
-      "domain": "Pakistan Connect",
-      "count": 3
-    },
-    {
-      "domain": "24 News HD",
-      "count": 3
-    },
-    {
-      "domain": "sabahnews.net",
+      "domain": "https://quettavoice.com/",
       "count": 3
     }
   ],
   "run_stats": {
-    "articles_fetched": 245,
-    "raw_articles_before_dedup": 337,
+    "articles_fetched": 292,
+    "raw_articles_before_dedup": 390,
     "errors": []
   },
   "methodology_note": "Article tone (not necessarily public mood) is scored automatically from headlines using a lexicon-based model tuned for this region's news idiom. Province-level figures depend on province names appearing in coverage and are best-effort, not exhaustive. Near-duplicate coverage of the same story (many outlets running one wire story near-verbatim) is merged into a single entry before mood/mention figures are computed, so one heavily republished story doesn't count as if that many separate things happened - the Search/By-area drilldowns note how many outlets carried a merged story. A headline reporting security forces killing/eliminating terrorists or militants is scored as a successful operation (neutral-to-positive), not automatically negative just because those words appear - unless the same headline also reports a security-personnel or civilian casualty, which stays negative. Sources: GDELT + Google News (always-on, no key needed), Reddit (best-effort, may be unavailable), YouTube (only if a free API key is configured). X/Twitter and Instagram/Facebook are not included - neither offers a free public search API as of 2026. Coverage is restricted to Pakistani-based outlets (GDELT sourcecountry filter + Google News' Pakistan edition), so this reflects what is circulating in Pakistani media specifically. \"Tone toward India\" is a separate score computed only from the subset of that coverage which mentions India/Modi/New Delhi/Kashmir - it is not the same number as the region's general tone."
