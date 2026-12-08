@@ -1,181 +1,185 @@
 {
-  "generated_at": "2026-12-07T21:20:51.571249+00:00",
-  "date": "2026-12-07",
+  "generated_at": "2026-12-08T09:40:08.233062+00:00",
+  "date": "2026-12-08",
   "region": "Jammu & Kashmir",
   "area_label": "district",
   "collection_window": "6hours",
   "overall_mood": {
-    "score": 0.039,
+    "score": 0.045,
     "label": "mixed / neutral",
-    "positive_pct": 36.3,
-    "neutral_pct": 38.9,
-    "negative_pct": 24.8,
-    "sample_size": 234
+    "positive_pct": 40.7,
+    "neutral_pct": 34.0,
+    "negative_pct": 25.4,
+    "sample_size": 268
   },
   "india_tone": null,
   "top_keywords": [
     {
-      "term": "Harry Potter",
+      "term": "December",
       "mentions": 5,
-      "sentiment": 0.126
+      "sentiment": 0.188
+    },
+    {
+      "term": "Jammu Kashmir High Court",
+      "mentions": 4,
+      "sentiment": -0.263
+    },
+    {
+      "term": "Centre",
+      "mentions": 4,
+      "sentiment": -0.098
+    },
+    {
+      "term": "Armed Forces Flag Day",
+      "mentions": 4,
+      "sentiment": 0.02
+    },
+    {
+      "term": "Delhi",
+      "mentions": 3,
+      "sentiment": 0.544
     },
     {
       "term": "Jammu Kashmir",
-      "mentions": 4,
-      "sentiment": -0.074
-    },
-    {
-      "term": "December",
-      "mentions": 4,
-      "sentiment": 0.075
-    },
-    {
-      "term": "Ladakh",
-      "mentions": 4,
-      "sentiment": -0.147
-    },
-    {
-      "term": "India Today",
       "mentions": 3,
-      "sentiment": -0.019
-    },
-    {
-      "term": "Rahul",
-      "mentions": 3,
-      "sentiment": 0.011
-    },
-    {
-      "term": "India",
-      "mentions": 3,
-      "sentiment": 0.091
-    },
-    {
-      "term": "Govt",
-      "mentions": 3,
-      "sentiment": 0.173
+      "sentiment": 0.0
     },
     {
       "term": "Classes",
       "mentions": 3,
-      "sentiment": 0.134
+      "sentiment": 0.166
     },
     {
-      "term": "Armed Forces Flag Day",
+      "term": "Rahul",
       "mentions": 3,
-      "sentiment": -0.007
+      "sentiment": 0.022
     },
     {
-      "term": "Jammu Kashmir High Court",
-      "mentions": 2,
-      "sentiment": -0.084
+      "term": "Govt",
+      "mentions": 3,
+      "sentiment": 0.359
     },
     {
-      "term": "November",
-      "mentions": 2,
-      "sentiment": 0.17
+      "term": "India",
+      "mentions": 3,
+      "sentiment": 0.565
     },
     {
-      "term": "Rain",
+      "term": "Priyanka Gandhi",
       "mentions": 2,
-      "sentiment": 0.088
+      "sentiment": 0.033
     },
     {
-      "term": "Sunil Sharma",
+      "term": "Army",
       "mentions": 2,
-      "sentiment": -0.088
-    },
-    {
-      "term": "Fresh",
-      "mentions": 2,
-      "sentiment": 0.483
-    },
-    {
-      "term": "Kheer Bhawani",
-      "mentions": 2,
-      "sentiment": 0.016
-    },
-    {
-      "term": "Gulmarg Records Season",
-      "mentions": 2,
-      "sentiment": 0.0
-    },
-    {
-      "term": "Sanskrit",
-      "mentions": 2,
-      "sentiment": 0.038
-    },
-    {
-      "term": "Coldest Night",
-      "mentions": 2,
-      "sentiment": 0.191
+      "sentiment": -0.371
     },
     {
       "term": "Cold",
       "mentions": 2,
+      "sentiment": 0.03
+    },
+    {
+      "term": "GMC Rajouri",
+      "mentions": 2,
+      "sentiment": 0.148
+    },
+    {
+      "term": "Altaf Bukhari",
+      "mentions": 2,
+      "sentiment": -0.229
+    },
+    {
+      "term": "Harry Potter",
+      "mentions": 2,
+      "sentiment": 0.395
+    },
+    {
+      "term": "OTR Tyres",
+      "mentions": 2,
+      "sentiment": 0.389
+    },
+    {
+      "term": "Police Constable Exam",
+      "mentions": 2,
       "sentiment": 0.0
+    },
+    {
+      "term": "JKSSB",
+      "mentions": 2,
+      "sentiment": -0.33
+    },
+    {
+      "term": "National Cricket Championship",
+      "mentions": 2,
+      "sentiment": 0.766
     }
   ],
   "emerging": [
     {
-      "term": "Harry Potter",
-      "mentions_now": 5,
-      "baseline_avg": 1.33,
-      "zscore": 7.78,
+      "term": "Centre",
+      "mentions_now": 4,
+      "baseline_avg": 2,
+      "zscore": 2.58,
       "reason": "spike"
     },
     {
-      "term": "Rahul",
-      "mentions_now": 3,
-      "baseline_avg": 1,
-      "zscore": 4.0,
+      "term": "Armed Forces Flag Day",
+      "mentions_now": 4,
+      "baseline_avg": 1.67,
+      "zscore": 2.47,
       "reason": "spike"
     },
     {
-      "term": "India Today",
-      "mentions_now": 3,
-      "baseline_avg": 1.33,
-      "zscore": 2.24,
+      "term": "Jammu Kashmir High Court",
+      "mentions_now": 4,
+      "baseline_avg": 2.17,
+      "zscore": 2.04,
       "reason": "spike"
     }
   ],
   "areas": {
     "Anantnag": {
-      "mentions": 7,
-      "sentiment": -0.108,
+      "mentions": 6,
+      "sentiment": -0.086,
       "top_terms": [
-        "Injured",
-        "SRTC Bus Crashes",
-        "Boundary Wall",
-        "Anantnag Master Plan",
-        "DC Anantnag"
+        "Srigufwara",
+        "Livelihoods",
+        "Master Plan",
+        "Bijbehara",
+        "Mattan"
       ]
     },
     "Bandipora": {
-      "mentions": 4,
-      "sentiment": 0.0,
+      "mentions": 5,
+      "sentiment": 0.091,
       "top_terms": [
-        "Fire Breaks Out",
-        "Army",
-        "Cook House",
-        "Information Department",
-        "Information"
+        "Students",
+        "Hills",
+        "Hearts Foundation Extends Educational",
+        "Support",
+        "Six Schools"
       ]
     },
     "Baramulla": {
       "mentions": 3,
-      "sentiment": -0.379,
+      "sentiment": 0.272,
       "top_terms": [
-        "Police Baramulla Takes",
-        "Strict Action Against Tourist",
-        "Overcharging Tangmarg",
-        "Case Registered",
-        "Vehicle Seized"
+        "CM Omar Abdullah Inaugurates",
+        "Football Stadium",
+        "Ks Baramulla",
+        "CM Visit Baramulla",
+        "Today"
       ]
     },
     "Budgam": {
-      "mentions": 0,
-      "sentiment": null,
-      "top_terms": []
+      "mentions": 4,
+      "sentiment": -0.126,
+      "top_terms": [
+        "Budgam NLU",
+        "Budgam District Table Tennis",
+        "High Court"
+      ]
     },
     "Ganderbal": {
       "mentions": 0,
@@ -183,32 +187,33 @@
       "top_terms": []
     },
     "Kulgam": {
-      "mentions": 1,
-      "sentiment": 0.421,
+      "mentions": 2,
+      "sentiment": 0.324,
       "top_terms": [
+        "Kulgam Police",
         "DDC Kulgam"
       ]
     },
     "Kupwara": {
-      "mentions": 15,
-      "sentiment": 0.158,
+      "mentions": 13,
+      "sentiment": 0.202,
       "top_terms": [
-        "CMO Kupwara",
         "Jammu Kashmir Govt Relieves",
         "Kupwara Chief Medical Officer",
         "Courts Reject",
-        "Dismiss Bail Pleas"
+        "Dismiss Bail Pleas",
+        "Four Cases"
       ]
     },
     "Pulwama": {
-      "mentions": 4,
-      "sentiment": -0.207,
+      "mentions": 7,
+      "sentiment": -0.255,
       "top_terms": [
         "DC Pulwama",
-        "Mirwaiz Mourns Pulwama Mosque",
-        "Fire",
-        "Appeals",
-        "Reconstruction"
+        "Pulwama Admin Offers Free",
+        "Coaching",
+        "Weaker Students",
+        "Mirwaiz Umar Farooq"
       ]
     },
     "Shopian": {
@@ -216,57 +221,56 @@
       "sentiment": 0.0,
       "top_terms": [
         "DC Shopian",
-        "Peer Ki Gali",
-        "Winter Preparedness"
+        "Peer Ki Gali"
       ]
     },
     "Srinagar": {
-      "mentions": 24,
-      "sentiment": 0.105,
+      "mentions": 27,
+      "sentiment": 0.14,
       "top_terms": [
         "Armed Forces Flag Day",
-        "Jammu Kashmir Govt Orders",
-        "Dy Directors",
-        "Rural Sanitation",
-        "Function"
+        "DC Srinagar",
+        "What",
+        "Srinagar Highway Open",
+        "Way Traffic"
       ]
     },
     "Doda": {
-      "mentions": 10,
-      "sentiment": 0.217,
+      "mentions": 7,
+      "sentiment": 0.143,
       "top_terms": [
+        "GMC Doda",
         "GMC Doda Restricts Media",
         "Entry",
         "Photography Patient Care",
-        "Areas",
-        "Snow Clearance Operations Launched"
+        "Areas"
       ]
     },
     "Jammu": {
-      "mentions": 51,
-      "sentiment": -0.02,
+      "mentions": 56,
+      "sentiment": -0.009,
       "top_terms": [
-        "Jammu Kashmir",
-        "India Today",
         "Jammu Kashmir High Court",
-        "IIT Jammu",
-        "Issues Notice"
+        "Delhi",
+        "Jammu Kashmir",
+        "Classes",
+        "December"
       ]
     },
     "Kathua": {
       "mentions": 5,
-      "sentiment": 0.252,
+      "sentiment": 0.074,
       "top_terms": [
-        "Admin",
-        "Sarthal",
-        "Snowfall",
-        "Fresh Snowfall Draws Tourists",
-        "Kathua Upper Reaches"
+        "Admin Imposes",
+        "Day Restriction Movement",
+        "Towards Snowbound Sarthal Valley",
+        "Drone",
+        "Sarthal"
       ]
     },
     "Kishtwar": {
-      "mentions": 3,
-      "sentiment": 0.036,
+      "mentions": 1,
+      "sentiment": 0.128,
       "top_terms": [
         "Ghosts",
         "Mountains",
@@ -276,33 +280,33 @@
       ]
     },
     "Poonch": {
-      "mentions": 1,
-      "sentiment": 0.0,
+      "mentions": 7,
+      "sentiment": 0.171,
       "top_terms": [
+        "AJK PM",
         "Folk Dance",
-        "Nukkad Natak"
+        "Nukkad Natak",
+        "Altaf Bhat",
+        "Rawalakot"
       ]
     },
     "Rajouri": {
-      "mentions": 4,
-      "sentiment": 0.114,
+      "mentions": 5,
+      "sentiment": 0.058,
       "top_terms": [
-        "Lt Gen Pratik Sharma",
-        "Nowshera",
-        "Rajouri Women Learn Beautician",
-        "Skills Under Central Scheme",
-        "Army"
+        "GMC Rajouri",
+        "MLA Thanamandi",
+        "Gynaecology Ward",
+        "Rajouri GMC",
+        "Strike"
       ]
     },
     "Ramban": {
-      "mentions": 2,
-      "sentiment": 0.188,
+      "mentions": 1,
+      "sentiment": -0.273,
       "top_terms": [
         "Banihal",
-        "Study",
-        "Fresh",
-        "Pir Panjal",
-        "Hindustan Times"
+        "Study"
       ]
     },
     "Reasi": {
@@ -317,24 +321,25 @@
       ]
     },
     "Samba": {
-      "mentions": 4,
-      "sentiment": -0.011,
+      "mentions": 8,
+      "sentiment": -0.185,
       "top_terms": [
-        "Mushroom Farming",
-        "Gallery",
-        "DC Samba",
-        "Poshan Department"
+        "Seven",
+        "Five",
+        "Jammu Samba",
+        "GDC Samba",
+        "Mushroom Farming"
       ]
     },
     "Udhampur": {
-      "mentions": 2,
-      "sentiment": 0.247,
+      "mentions": 3,
+      "sentiment": 0.239,
       "top_terms": [
+        "Recruits Join Indian Army",
+        "Passing Out Parade",
         "Territorial Army Recruits Take",
         "Oath",
-        "JAK LI Passing Out",
-        "Parade",
-        "Udhampur Master Athletes"
+        "JAK LI Passing Out"
       ]
     }
   },
@@ -343,59 +348,67 @@
   ],
   "source_breakdown": [
     {
+      "domain": "Greater Kashmir",
+      "count": 32
+    },
+    {
+      "domain": "Daily Excelsior",
+      "count": 30
+    },
+    {
       "domain": "Kashmir Life",
       "count": 26
     },
     {
-      "domain": "Greater Kashmir",
-      "count": 26
-    },
-    {
-      "domain": "Daily Excelsior",
-      "count": 17
-    },
-    {
       "domain": "Kashmir Observer",
-      "count": 15
-    },
-    {
-      "domain": "Kashmir News Service",
-      "count": 9
+      "count": 16
     },
     {
       "domain": "Rising Kashmir",
-      "count": 8
+      "count": 14
     },
     {
-      "domain": "Kashmir Convener",
-      "count": 8
-    },
-    {
-      "domain": "Kashmir News Observer",
-      "count": 7
-    },
-    {
-      "domain": "News On AIR",
-      "count": 5
-    },
-    {
-      "domain": "Kashmir Indepth",
-      "count": 5
-    },
-    {
-      "domain": "5 Dariya News",
-      "count": 5
+      "domain": "Kashmir News Service",
+      "count": 11
     },
     {
       "domain": "Jammu Links News",
+      "count": 7
+    },
+    {
+      "domain": "Brighter Kashmir",
+      "count": 6
+    },
+    {
+      "domain": "Kashmir News Observer",
+      "count": 6
+    },
+    {
+      "domain": "Live Law",
       "count": 5
     },
     {
-      "domain": "India Today",
+      "domain": "The Hindu",
+      "count": 5
+    },
+    {
+      "domain": "The Times of India",
+      "count": 5
+    },
+    {
+      "domain": "Free Press Kashmir",
+      "count": 5
+    },
+    {
+      "domain": "Kashmir Convener",
+      "count": 5
+    },
+    {
+      "domain": "News On AIR",
       "count": 4
     },
     {
-      "domain": "ThePrint",
+      "domain": "Construction World",
       "count": 4
     },
     {
@@ -403,29 +416,21 @@
       "count": 4
     },
     {
-      "domain": "The Times of India",
+      "domain": "UrduPoint",
+      "count": 4
+    },
+    {
+      "domain": "Jagran Josh",
       "count": 3
     },
     {
-      "domain": "Live Law",
+      "domain": "Only Kashmir",
       "count": 3
-    },
-    {
-      "domain": "Kashmir Age",
-      "count": 3
-    },
-    {
-      "domain": "Deccan Herald",
-      "count": 3
-    },
-    {
-      "domain": "The Hindu",
-      "count": 2
     }
   ],
   "run_stats": {
-    "articles_fetched": 234,
-    "raw_articles_before_dedup": 383,
+    "articles_fetched": 268,
+    "raw_articles_before_dedup": 414,
     "errors": []
   },
   "methodology_note": "Article tone (not necessarily public mood) is scored automatically from headlines using a lexicon-based model tuned for this region's news idiom. District-level figures depend on district names appearing in coverage and are best-effort, not exhaustive. Near-duplicate coverage of the same story (many outlets running one wire story near-verbatim) is merged into a single entry before mood/mention figures are computed, so one heavily republished story doesn't count as if that many separate things happened - the Search/By-area drilldowns note how many outlets carried a merged story. A headline reporting security forces killing/eliminating terrorists or militants is scored as a successful operation (neutral-to-positive), not automatically negative just because those words appear - unless the same headline also reports a security-personnel or civilian casualty, which stays negative. Sources: GDELT + Google News (always-on, no key needed), Reddit (best-effort, may be unavailable), YouTube (only if a free API key is configured). X/Twitter and Instagram/Facebook are not included - neither offers a free public search API as of 2026."
