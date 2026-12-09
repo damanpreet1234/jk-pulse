@@ -1,90 +1,110 @@
 {
-  "generated_at": "2026-12-08T23:02:26.032340+00:00",
-  "date": "2026-12-08",
+  "generated_at": "2026-12-09T09:25:24.743548+00:00",
+  "date": "2026-12-09",
   "region": "Pakistan",
   "area_label": "province",
   "collection_window": "6hours",
   "overall_mood": {
-    "score": -0.053,
+    "score": -0.049,
     "label": "mixed / neutral",
-    "positive_pct": 32.5,
-    "neutral_pct": 32.5,
-    "negative_pct": 35.0,
-    "sample_size": 357
+    "positive_pct": 29.7,
+    "neutral_pct": 38.6,
+    "negative_pct": 31.8,
+    "sample_size": 381
   },
   "india_tone": {
-    "score": -0.287,
-    "label": "negative",
-    "positive_pct": 21.1,
-    "neutral_pct": 21.1,
-    "negative_pct": 57.9,
-    "sample_size": 19
+    "score": -0.4,
+    "label": "strongly negative",
+    "positive_pct": 6.2,
+    "neutral_pct": 25.0,
+    "negative_pct": 68.8,
+    "sample_size": 16
   },
   "top_keywords": [
     {
-      "term": "Afghanistan",
-      "mentions": 7,
-      "sentiment": -0.36
+      "term": "Reko Diq",
+      "mentions": 9,
+      "sentiment": -0.54
     },
     {
       "term": "Karachi",
       "mentions": 7,
-      "sentiment": -0.094
+      "sentiment": -0.173
     },
     {
-      "term": "India",
-      "mentions": 6,
-      "sentiment": -0.091
+      "term": "Governor",
+      "mentions": 7,
+      "sentiment": -0.025
     },
     {
-      "term": "Reko Diq",
+      "term": "Afghanistan",
       "mentions": 5,
-      "sentiment": -0.363
+      "sentiment": -0.488
+    },
+    {
+      "term": "China",
+      "mentions": 5,
+      "sentiment": 0.07
     },
     {
       "term": "Rule",
       "mentions": 5,
-      "sentiment": -0.113
+      "sentiment": -0.231
+    },
+    {
+      "term": "West Indies",
+      "mentions": 4,
+      "sentiment": -0.019
+    },
+    {
+      "term": "Sindhudesh",
+      "mentions": 4,
+      "sentiment": -0.122
     },
     {
       "term": "Attack",
-      "mentions": 5,
-      "sentiment": -0.644
-    },
-    {
-      "term": "Governor",
       "mentions": 4,
-      "sentiment": -0.012
+      "sentiment": -0.654
     },
     {
-      "term": "Govt",
-      "mentions": 4,
-      "sentiment": 0.0
-    },
-    {
-      "term": "KP Governor",
-      "mentions": 4,
-      "sentiment": 0.271
-    },
-    {
-      "term": "Reko Diq Attack",
+      "term": "Iran",
       "mentions": 3,
-      "sentiment": -0.734
+      "sentiment": 0.175
     },
     {
-      "term": "Kurram Operation",
+      "term": "Apple Pay",
       "mentions": 3,
-      "sentiment": 0.35
+      "sentiment": -0.103
     },
     {
-      "term": "Sindh Open",
+      "term": "Corruption",
       "mentions": 3,
-      "sentiment": 0.129
+      "sentiment": -0.028
     },
     {
       "term": "Sindh Assembly",
       "mentions": 3,
-      "sentiment": -0.134
+      "sentiment": -0.203
+    },
+    {
+      "term": "Parliament",
+      "mentions": 3,
+      "sentiment": 0.128
+    },
+    {
+      "term": "India",
+      "mentions": 3,
+      "sentiment": -0.388
+    },
+    {
+      "term": "Cross",
+      "mentions": 3,
+      "sentiment": -0.673
+    },
+    {
+      "term": "Gilgit",
+      "mentions": 3,
+      "sentiment": -0.216
     },
     {
       "term": "Rain",
@@ -92,182 +112,169 @@
       "sentiment": 0.099
     },
     {
-      "term": "Tarar",
-      "mentions": 3,
-      "sentiment": -0.376
-    },
-    {
-      "term": "Khawaja Asif",
-      "mentions": 3,
-      "sentiment": -0.497
-    },
-    {
-      "term": "Apple Pay",
+      "term": "Poland",
       "mentions": 2,
-      "sentiment": -0.076
+      "sentiment": 0.289
     },
     {
-      "term": "Barrick",
+      "term": "Afghan",
       "mentions": 2,
-      "sentiment": -0.764
-    },
-    {
-      "term": "SCO Development Bank",
-      "mentions": 2,
-      "sentiment": 0.485
-    },
-    {
-      "term": "Saudi Arabia",
-      "mentions": 2,
-      "sentiment": 0.052
+      "sentiment": -0.008
     }
   ],
   "emerging": [
     {
-      "term": "KP Governor",
+      "term": "West Indies",
       "mentions_now": 4,
-      "baseline_avg": 1.14,
-      "zscore": 8.16,
+      "baseline_avg": 1,
+      "zscore": 6.0,
+      "reason": "spike"
+    },
+    {
+      "term": "Governor",
+      "mentions_now": 7,
+      "baseline_avg": 2.33,
+      "zscore": 4.22,
+      "reason": "spike"
+    },
+    {
+      "term": "Parliament",
+      "mentions_now": 3,
+      "baseline_avg": 1.38,
+      "zscore": 3.36,
+      "reason": "spike"
+    },
+    {
+      "term": "Sindhudesh",
+      "mentions_now": 4,
+      "baseline_avg": 1.6,
+      "zscore": 3.0,
       "reason": "spike"
     },
     {
       "term": "Rule",
       "mentions_now": 5,
-      "baseline_avg": 1.44,
-      "zscore": 7.16,
-      "reason": "spike"
-    },
-    {
-      "term": "Afghanistan",
-      "mentions_now": 7,
-      "baseline_avg": 2.09,
-      "zscore": 4.53,
+      "baseline_avg": 1.8,
+      "zscore": 2.74,
       "reason": "spike"
     },
     {
       "term": "Sindh Assembly",
       "mentions_now": 3,
-      "baseline_avg": 1.25,
-      "zscore": 4.04,
-      "reason": "spike"
-    },
-    {
-      "term": "Govt",
-      "mentions_now": 4,
-      "baseline_avg": 1.55,
-      "zscore": 2.76,
-      "reason": "spike"
-    },
-    {
-      "term": "Attack",
-      "mentions_now": 5,
-      "baseline_avg": 3,
-      "zscore": 2.45,
-      "reason": "spike"
-    },
-    {
-      "term": "Governor",
-      "mentions_now": 4,
-      "baseline_avg": 2.08,
-      "zscore": 1.85,
+      "baseline_avg": 1.5,
+      "zscore": 2.12,
       "reason": "spike"
     }
   ],
   "areas": {
     "Punjab": {
-      "mentions": 39,
-      "sentiment": 0.081,
+      "mentions": 46,
+      "sentiment": -0.027,
       "top_terms": [
         "Punjab Youth Games",
         "Lahore",
-        "Bologna",
-        "Fields Punjab",
-        "Furrows"
+        "Centre",
+        "BOP Share Price Today",
+        "Bank"
       ]
     },
     "Sindh": {
-      "mentions": 39,
-      "sentiment": -0.034,
+      "mentions": 43,
+      "sentiment": -0.141,
       "top_terms": [
         "Karachi",
-        "Sindh Open",
-        "Sindh Assembly",
         "Sindhudesh",
-        "Sindhi"
+        "Sindh Assembly",
+        "Noor",
+        "Sindh Open"
       ]
     },
     "Khyber Pakhtunkhwa": {
       "mentions": 14,
-      "sentiment": -0.016,
+      "sentiment": 0.01,
       "top_terms": [
         "Governor",
-        "Pakistan Parliament Approves Two",
-        "Month Extension",
-        "Rule",
-        "Joint"
+        "Khyber Pakhtunkhwa Scraps All",
+        "Pakistan Arms Licences",
+        "Joint",
+        "Parliament"
       ]
     },
     "Balochistan": {
-      "mentions": 45,
-      "sentiment": -0.35,
+      "mentions": 27,
+      "sentiment": -0.287,
       "top_terms": [
-        "Khawaja Asif",
+        "Afghanistan",
         "Reko Diq",
-        "Blame India",
-        "Balochistan CM",
-        "India Rejects Pakistans Allegations"
+        "Attack",
+        "Pakistan Relations",
+        "Their Echoes"
       ]
     },
     "Gilgit-Baltistan": {
-      "mentions": 1,
+      "mentions": 2,
       "sentiment": 0.0,
       "top_terms": [
         "Gilgit",
         "Baltistan Plans First",
-        "Electric Public Transport System"
+        "Electric Public Transport System",
+        "Baltistan",
+        "Get Electric Buses"
       ]
     },
     "Azad Kashmir": {
-      "mentions": 2,
-      "sentiment": 0.032,
+      "mentions": 3,
+      "sentiment": 0.021,
       "top_terms": [
+        "Internet Returns",
+        "Azad Kashmir Three",
+        "Month Blackout",
         "Kashmir Express"
       ]
     },
     "Islamabad": {
-      "mentions": 24,
-      "sentiment": -0.047,
+      "mentions": 22,
+      "sentiment": -0.024,
       "top_terms": [
-        "December",
-        "India",
-        "Indus",
-        "Moscow Rediscover Common Ground",
-        "Chapter"
+        "Islamabad Conclave",
+        "Fiction Factory",
+        "Spinning Defeat",
+        "Sindoor",
+        "Scapegoating India"
       ]
     }
   },
   "sources_used": [
+    "gdelt",
     "google_news"
   ],
   "source_breakdown": [
     {
       "domain": "UrduPoint",
-      "count": 62
-    },
-    {
-      "domain": "Times of Islamabad",
-      "count": 18
-    },
-    {
-      "domain": "ProPakistani",
-      "count": 16
-    },
-    {
-      "domain": "| Associated Press Of Pakistan",
-      "count": 15
+      "count": 48
     },
     {
       "domain": "The Express Tribune",
+      "count": 19
+    },
+    {
+      "domain": "Dawn",
+      "count": 17
+    },
+    {
+      "domain": "Balochistan Pulse",
+      "count": 17
+    },
+    {
+      "domain": "ProPakistani",
+      "count": 13
+    },
+    {
+      "domain": "| Associated Press Of Pakistan",
+      "count": 12
+    },
+    {
+      "domain": "Times of Islamabad",
       "count": 12
     },
     {
@@ -275,65 +282,57 @@
       "count": 11
     },
     {
-      "domain": "Dawn",
-      "count": 10
+      "domain": "Business Recorder",
+      "count": 11
     },
     {
-      "domain": "Daily Independent",
-      "count": 10
-    },
-    {
-      "domain": "Daily Ausaf",
-      "count": 7
-    },
-    {
-      "domain": "24 News HD",
-      "count": 7
-    },
-    {
-      "domain": "The Times of India",
-      "count": 7
-    },
-    {
-      "domain": "Pakistan Connect",
-      "count": 6
-    },
-    {
-      "domain": "Balochistan Pulse",
-      "count": 6
+      "domain": "The News Pakistan",
+      "count": 11
     },
     {
       "domain": "Daily Times",
-      "count": 5
+      "count": 6
     },
     {
-      "domain": "Tribal News Network",
-      "count": 5
-    },
-    {
-      "domain": "sabahnews.net",
-      "count": 4
-    },
-    {
-      "domain": "Aaj English TV",
-      "count": 4
+      "domain": "Pakistan Observer",
+      "count": 6
     },
     {
       "domain": "Bloom Pakistan",
-      "count": 4
+      "count": 6
     },
     {
-      "domain": "Aaj TV",
-      "count": 4
+      "domain": "The Times of India",
+      "count": 6
+    },
+    {
+      "domain": "Energy Update",
+      "count": 5
     },
     {
       "domain": "Minute Mirror",
+      "count": 5
+    },
+    {
+      "domain": "Aaj English TV",
+      "count": 5
+    },
+    {
+      "domain": "The Diplomatic Insight",
+      "count": 4
+    },
+    {
+      "domain": "The Daily CPEC",
+      "count": 4
+    },
+    {
+      "domain": "TechJuice",
       "count": 4
     }
   ],
   "run_stats": {
-    "articles_fetched": 357,
-    "raw_articles_before_dedup": 531,
+    "articles_fetched": 381,
+    "raw_articles_before_dedup": 550,
     "errors": []
   },
   "methodology_note": "Article tone (not necessarily public mood) is scored automatically from headlines using a lexicon-based model tuned for this region's news idiom. Province-level figures depend on province names appearing in coverage and are best-effort, not exhaustive. Near-duplicate coverage of the same story (many outlets running one wire story near-verbatim) is merged into a single entry before mood/mention figures are computed, so one heavily republished story doesn't count as if that many separate things happened - the Search/By-area drilldowns note how many outlets carried a merged story. A headline reporting security forces killing/eliminating terrorists or militants is scored as a successful operation (neutral-to-positive), not automatically negative just because those words appear - unless the same headline also reports a security-personnel or civilian casualty, which stays negative. Sources: GDELT + Google News (always-on, no key needed), Reddit (best-effort, may be unavailable), YouTube (only if a free API key is configured). X/Twitter and Instagram/Facebook are not included - neither offers a free public search API as of 2026. Coverage is restricted to Pakistani-based outlets (GDELT sourcecountry filter + Google News' Pakistan edition), so this reflects what is circulating in Pakistani media specifically. \"Tone toward India\" is a separate score computed only from the subset of that coverage which mentions India/Modi/New Delhi/Kashmir - it is not the same number as the region's general tone."
