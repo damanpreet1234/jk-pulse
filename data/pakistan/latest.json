@@ -1,60 +1,70 @@
 {
-  "generated_at": "2026-12-16T20:45:22.449978+00:00",
-  "date": "2026-12-16",
+  "generated_at": "2026-12-17T04:32:18.037291+00:00",
+  "date": "2026-12-17",
   "region": "Pakistan",
   "area_label": "province",
   "collection_window": "6hours",
   "overall_mood": {
-    "score": -0.087,
-    "label": "mixed / neutral",
-    "positive_pct": 26.3,
-    "neutral_pct": 38.8,
-    "negative_pct": 34.9,
-    "sample_size": 335
+    "score": -0.123,
+    "label": "negative",
+    "positive_pct": 23.8,
+    "neutral_pct": 36.6,
+    "negative_pct": 39.6,
+    "sample_size": 336
   },
   "india_tone": {
-    "score": -0.302,
-    "label": "negative",
-    "positive_pct": 14.3,
-    "neutral_pct": 21.4,
-    "negative_pct": 64.3,
-    "sample_size": 14
+    "score": -0.499,
+    "label": "strongly negative",
+    "positive_pct": 0.0,
+    "neutral_pct": 8.3,
+    "negative_pct": 91.7,
+    "sample_size": 12
   },
   "top_keywords": [
     {
-      "term": "Killed",
+      "term": "December",
       "mentions": 6,
-      "sentiment": -0.805
+      "sentiment": 0.0
     },
     {
       "term": "India",
-      "mentions": 6,
+      "mentions": 4,
+      "sentiment": -0.494
+    },
+    {
+      "term": "Killed",
+      "mentions": 4,
+      "sentiment": -0.841
+    },
+    {
+      "term": "Militants",
+      "mentions": 3,
+      "sentiment": -0.48
+    },
+    {
+      "term": "China",
+      "mentions": 3,
+      "sentiment": -0.212
+    },
+    {
+      "term": "Gold",
+      "mentions": 3,
+      "sentiment": -0.191
+    },
+    {
+      "term": "Rawalpindi",
+      "mentions": 3,
       "sentiment": -0.152
     },
     {
-      "term": "December",
-      "mentions": 5,
-      "sentiment": 0.0
+      "term": "Pasni",
+      "mentions": 3,
+      "sentiment": -0.59
     },
     {
-      "term": "Pakistan Receives",
-      "mentions": 3,
-      "sentiment": 0.106
-    },
-    {
-      "term": "Sindh High Court",
-      "mentions": 3,
-      "sentiment": -0.299
-    },
-    {
-      "term": "Karachi",
-      "mentions": 3,
-      "sentiment": 0.169
-    },
-    {
-      "term": "Snowfall",
-      "mentions": 3,
-      "sentiment": 0.0
+      "term": "Indian",
+      "mentions": 2,
+      "sentiment": -0.501
     },
     {
       "term": "Million",
@@ -62,29 +72,9 @@
       "sentiment": -0.263
     },
     {
-      "term": "Separatists",
+      "term": "Trump",
       "mentions": 2,
-      "sentiment": -0.839
-    },
-    {
-      "term": "Fatima Sana",
-      "mentions": 2,
-      "sentiment": 0.175
-    },
-    {
-      "term": "Saudi Arabia",
-      "mentions": 2,
-      "sentiment": -0.687
-    },
-    {
-      "term": "Middle East",
-      "mentions": 2,
-      "sentiment": -0.028
-    },
-    {
-      "term": "Berlin",
-      "mentions": 2,
-      "sentiment": 0.0
+      "sentiment": -0.627
     },
     {
       "term": "Iran",
@@ -92,9 +82,24 @@
       "sentiment": -0.635
     },
     {
-      "term": "Dawn English",
+      "term": "Middle East",
       "mentions": 2,
-      "sentiment": -0.211
+      "sentiment": -0.118
+    },
+    {
+      "term": "Saudi Arabia",
+      "mentions": 2,
+      "sentiment": -0.625
+    },
+    {
+      "term": "Berlin",
+      "mentions": 2,
+      "sentiment": 0.0
+    },
+    {
+      "term": "Afghanistan",
+      "mentions": 2,
+      "sentiment": -0.312
     },
     {
       "term": "Qatar",
@@ -102,70 +107,65 @@
       "sentiment": -0.557
     },
     {
-      "term": "Tunisia",
+      "term": "Dawn English",
       "mentions": 2,
-      "sentiment": -0.105
+      "sentiment": -0.211
     },
     {
-      "term": "Gold",
+      "term": "Injured",
       "mentions": 2,
-      "sentiment": -0.286
+      "sentiment": -0.893
     },
     {
-      "term": "Days",
+      "term": "Climate",
       "mentions": 2,
-      "sentiment": 0.308
-    },
-    {
-      "term": "Women",
-      "mentions": 2,
-      "sentiment": 0.0
+      "sentiment": -0.653
     }
   ],
   "emerging": [
     {
-      "term": "Sindh High Court",
+      "term": "Gold",
       "mentions_now": 3,
-      "baseline_avg": 1.1,
-      "zscore": 6.33,
+      "baseline_avg": 1.38,
+      "zscore": 3.36,
       "reason": "spike"
     },
     {
-      "term": "Killed",
-      "mentions_now": 6,
-      "baseline_avg": 1.4,
-      "zscore": 5.02,
+      "term": "Rawalpindi",
+      "mentions_now": 3,
+      "baseline_avg": 1.78,
+      "zscore": 2.94,
       "reason": "spike"
     },
     {
-      "term": "Snowfall",
+      "term": "Militants",
       "mentions_now": 3,
-      "baseline_avg": 1.71,
-      "zscore": 2.85,
+      "baseline_avg": 1.56,
+      "zscore": 2.11,
       "reason": "spike"
     }
   ],
   "areas": {
     "Punjab": {
-      "mentions": 34,
-      "sentiment": 0.036,
+      "mentions": 30,
+      "sentiment": -0.003,
       "top_terms": [
-        "India",
         "Anti",
-        "Pakistani Bishop Visits Three",
-        "Punjab Prisons",
-        "Celebrates Christmas Mass"
+        "BOP Share Price Today",
+        "Bank",
+        "Electoral",
+        "Flour"
       ]
     },
     "Sindh": {
-      "mentions": 36,
-      "sentiment": -0.078,
+      "mentions": 30,
+      "sentiment": -0.03,
       "top_terms": [
-        "Sindh High Court",
-        "FPCCI",
-        "Sindh Assembly",
+        "World Bank",
         "Pakistan Reports Civilian Deaths",
-        "Gwadar Clashes"
+        "Gwadar Clashes",
+        "Deadly Blast Outside Police",
+        "Station"
       ]
     },
     "Khyber Pakhtunkhwa": {
@@ -180,47 +180,46 @@
       ]
     },
     "Balochistan": {
-      "mentions": 31,
-      "sentiment": -0.385,
+      "mentions": 35,
+      "sentiment": -0.392,
       "top_terms": [
         "Killed",
-        "Separatists",
-        "Inshorts",
+        "Gold",
+        "Pasni",
         "Indian",
         "Qatar Condemns Deadly Attack"
       ]
     },
     "Gilgit-Baltistan": {
       "mentions": 2,
-      "sentiment": 0.041,
+      "sentiment": 0.117,
       "top_terms": [
         "Gilgit",
         "Baltistan CM Renews Demand",
         "Constitutional Provincial Status",
-        "Pakistan Pushes Fresh Bid",
-        "Give Occupied Gilgit"
+        "Baltistan Signs",
+        "Long"
       ]
     },
     "Azad Kashmir": {
-      "mentions": 2,
-      "sentiment": 0.159,
+      "mentions": 1,
+      "sentiment": 0.0,
       "top_terms": [
-        "Rain",
-        "ISLAMABAD",
-        "PM Pakistan",
-        "Announcement",
-        "Students"
+        "Maryam Announces Laptops",
+        "Bikes",
+        "Interest",
+        "Free Loans"
       ]
     },
     "Islamabad": {
-      "mentions": 24,
-      "sentiment": 0.131,
+      "mentions": 23,
+      "sentiment": 0.105,
       "top_terms": [
-        "Karachi",
         "December",
-        "Islamabad Concludes Second Hawza",
-        "Scientific Festival",
-        "Book Fair"
+        "Rawalpindi",
+        "CTD Bajaur Arrests Islamabad",
+        "Bombing Facilitator",
+        "Okara"
       ]
     }
   },
@@ -230,88 +229,88 @@
   "source_breakdown": [
     {
       "domain": "UrduPoint",
-      "count": 46
+      "count": 42
     },
     {
       "domain": "Times of Islamabad",
-      "count": 25
+      "count": 26
     },
     {
       "domain": "Dawn",
       "count": 20
     },
     {
+      "domain": "The Nation (Pakistan )",
+      "count": 13
+    },
+    {
       "domain": "Arab News PK",
-      "count": 14
-    },
-    {
-      "domain": "Business Recorder",
-      "count": 14
-    },
-    {
-      "domain": "Balochistan Pulse",
-      "count": 10
-    },
-    {
-      "domain": "Daily Independent",
-      "count": 9
+      "count": 12
     },
     {
       "domain": "The Express Tribune",
-      "count": 8
+      "count": 12
     },
     {
-      "domain": "Islamabad Post",
-      "count": 7
+      "domain": "Daily Independent",
+      "count": 10
     },
     {
       "domain": "Pakistan Today",
-      "count": 5
+      "count": 9
+    },
+    {
+      "domain": "Islamabad Post",
+      "count": 9
+    },
+    {
+      "domain": "Investify",
+      "count": 8
+    },
+    {
+      "domain": "Aaj English TV",
+      "count": 7
+    },
+    {
+      "domain": "Balochistan Pulse",
+      "count": 6
     },
     {
       "domain": "Daily Times",
       "count": 5
     },
     {
-      "domain": "Minute Mirror",
+      "domain": "Business Recorder",
       "count": 5
+    },
+    {
+      "domain": "ANI News",
+      "count": 4
+    },
+    {
+      "domain": "ProPakistani",
+      "count": 4
+    },
+    {
+      "domain": "Pakistan Observer",
+      "count": 4
+    },
+    {
+      "domain": "Minute Mirror",
+      "count": 4
     },
     {
       "domain": "ARYnews.tv",
-      "count": 5
-    },
-    {
-      "domain": "The Nation (Pakistan )",
-      "count": 5
-    },
-    {
-      "domain": "Pakistan Connect",
-      "count": 5
-    },
-    {
-      "domain": "Investify",
       "count": 4
     },
     {
-      "domain": "https://quettavoice.com/",
-      "count": 4
-    },
-    {
-      "domain": "The Friday Times",
-      "count": 4
-    },
-    {
-      "domain": "Howl.Link",
-      "count": 4
-    },
-    {
-      "domain": "Aaj English TV",
+      "domain": "24 News HD",
       "count": 4
     }
   ],
   "run_stats": {
-    "articles_fetched": 335,
-    "raw_articles_before_dedup": 470,
+    "articles_fetched": 336,
+    "raw_articles_before_dedup": 466,
     "errors": []
   },
   "methodology_note": "Article tone (not necessarily public mood) is scored automatically from headlines using a lexicon-based model tuned for this region's news idiom. Province-level figures depend on province names appearing in coverage and are best-effort, not exhaustive. Near-duplicate coverage of the same story (many outlets running one wire story near-verbatim) is merged into a single entry before mood/mention figures are computed, so one heavily republished story doesn't count as if that many separate things happened - the Search/By-area drilldowns note how many outlets carried a merged story. A headline reporting security forces killing/eliminating terrorists or militants is scored as a successful operation (neutral-to-positive), not automatically negative just because those words appear - unless the same headline also reports a security-personnel or civilian casualty, which stays negative. Sources: GDELT + Google News (always-on, no key needed), Reddit (best-effort, may be unavailable), YouTube (only if a free API key is configured). X/Twitter and Instagram/Facebook are not included - neither offers a free public search API as of 2026. Coverage is restricted to Pakistani-based outlets (GDELT sourcecountry filter + Google News' Pakistan edition), so this reflects what is circulating in Pakistani media specifically. \"Tone toward India\" is a separate score computed only from the subset of that coverage which mentions India/Modi/New Delhi/Kashmir - it is not the same number as the region's general tone."
