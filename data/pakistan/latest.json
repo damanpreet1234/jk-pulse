@@ -1,60 +1,85 @@
 {
-  "generated_at": "2026-12-19T03:44:51.779611+00:00",
+  "generated_at": "2026-12-19T09:51:37.508816+00:00",
   "date": "2026-12-19",
   "region": "Pakistan",
   "area_label": "province",
   "collection_window": "6hours",
   "overall_mood": {
-    "score": -0.004,
+    "score": -0.003,
     "label": "mixed / neutral",
-    "positive_pct": 32.1,
-    "neutral_pct": 39.6,
-    "negative_pct": 28.3,
-    "sample_size": 346
+    "positive_pct": 32.5,
+    "neutral_pct": 40.8,
+    "negative_pct": 26.7,
+    "sample_size": 360
   },
   "india_tone": {
-    "score": -0.13,
-    "label": "negative",
-    "positive_pct": 28.6,
-    "neutral_pct": 21.4,
-    "negative_pct": 50.0,
-    "sample_size": 14
+    "score": -0.049,
+    "label": "mixed / neutral",
+    "positive_pct": 45.5,
+    "neutral_pct": 18.2,
+    "negative_pct": 36.4,
+    "sample_size": 11
   },
   "top_keywords": [
     {
-      "term": "China",
-      "mentions": 4,
-      "sentiment": 0.001
+      "term": "December",
+      "mentions": 6,
+      "sentiment": 0.0
     },
     {
-      "term": "India",
-      "mentions": 4,
-      "sentiment": -0.431
+      "term": "Berlin",
+      "mentions": 5,
+      "sentiment": 0.276
     },
     {
       "term": "Reko Diq",
-      "mentions": 4,
-      "sentiment": -0.135
+      "mentions": 5,
+      "sentiment": -0.341
     },
     {
       "term": "Afghanistan",
-      "mentions": 4,
-      "sentiment": -0.285
+      "mentions": 5,
+      "sentiment": -0.011
     },
     {
-      "term": "November",
+      "term": "Quetta",
+      "mentions": 5,
+      "sentiment": -0.054
+    },
+    {
+      "term": "Saudi Arabia",
       "mentions": 4,
-      "sentiment": -0.101
+      "sentiment": 0.366
+    },
+    {
+      "term": "Pakistani",
+      "mentions": 4,
+      "sentiment": -0.32
+    },
+    {
+      "term": "Gwadar",
+      "mentions": 4,
+      "sentiment": -0.122
+    },
+    {
+      "term": "Rain",
+      "mentions": 4,
+      "sentiment": 0.018
+    },
+    {
+      "term": "Pakistan Daily",
+      "mentions": 4,
+      "sentiment": -0.272
     },
     {
       "term": "Karachi",
-      "mentions": 4,
-      "sentiment": -0.353
+      "mentions": 3,
+      "sentiment": -0.355
     },
     {
-      "term": "Middle East",
+      "term": "Economic Blockade",
       "mentions": 3,
-      "sentiment": -0.32
+      "sentiment": -0.122
     },
     {
       "term": "Gulf",
@@ -62,153 +87,170 @@
       "sentiment": 0.078
     },
     {
-      "term": "Afghan",
-      "mentions": 3,
-      "sentiment": -0.12
-    },
-    {
-      "term": "Khyber",
-      "mentions": 3,
-      "sentiment": -0.613
-    },
-    {
-      "term": "Indian",
-      "mentions": 3,
-      "sentiment": 0.075
-    },
-    {
-      "term": "Berlin",
-      "mentions": 3,
-      "sentiment": 0.287
-    },
-    {
-      "term": "Pakistani",
-      "mentions": 3,
-      "sentiment": -0.101
-    },
-    {
-      "term": "Million",
-      "mentions": 3,
-      "sentiment": -0.381
-    },
-    {
-      "term": "December",
+      "term": "Galiyat",
       "mentions": 3,
       "sentiment": 0.0
     },
     {
-      "term": "Friday",
+      "term": "Most",
       "mentions": 3,
-      "sentiment": -0.053
+      "sentiment": -0.475
     },
     {
-      "term": "Gilgit",
+      "term": "Vision",
       "mentions": 3,
-      "sentiment": 0.0
+      "sentiment": 0.385
     },
     {
-      "term": "Henry",
-      "mentions": 2,
-      "sentiment": 0.191
+      "term": "Rule",
+      "mentions": 3,
+      "sentiment": -0.153
     },
     {
-      "term": "UNSC",
-      "mentions": 2,
-      "sentiment": 0.008
+      "term": "Pasni",
+      "mentions": 3,
+      "sentiment": 0.23
     },
     {
-      "term": "Education",
-      "mentions": 2,
-      "sentiment": 0.0
+      "term": "Senate",
+      "mentions": 3,
+      "sentiment": -0.066
+    },
+    {
+      "term": "Islamabad United",
+      "mentions": 3,
+      "sentiment": 0.281
     }
   ],
   "emerging": [
     {
-      "term": "Khyber",
+      "term": "Galiyat",
       "mentions_now": 3,
-      "baseline_avg": 1.2,
-      "zscore": 4.5,
-      "reason": "spike"
-    },
-    {
-      "term": "Afghan",
-      "mentions_now": 3,
-      "baseline_avg": 1.38,
-      "zscore": 3.36,
-      "reason": "spike"
-    },
-    {
-      "term": "Middle East",
-      "mentions_now": 3,
-      "baseline_avg": 1.57,
-      "zscore": 2.89,
+      "baseline_avg": 1.11,
+      "zscore": 6.01,
       "reason": "spike"
     },
     {
       "term": "Berlin",
-      "mentions_now": 3,
-      "baseline_avg": 1.62,
-      "zscore": 2.84,
-      "reason": "spike"
-    },
-    {
-      "term": "November",
-      "mentions_now": 4,
+      "mentions_now": 5,
       "baseline_avg": 1.78,
-      "zscore": 2.43,
+      "zscore": 5.13,
       "reason": "spike"
     },
     {
-      "term": "Million",
+      "term": "Most",
       "mentions_now": 3,
-      "baseline_avg": 2,
-      "zscore": 2.0,
+      "baseline_avg": 1,
+      "zscore": 4.0,
+      "reason": "spike"
+    },
+    {
+      "term": "Islamabad United",
+      "mentions_now": 3,
+      "baseline_avg": 1.4,
+      "zscore": 3.27,
+      "reason": "spike"
+    },
+    {
+      "term": "Rule",
+      "mentions_now": 3,
+      "baseline_avg": 1.43,
+      "zscore": 3.18,
+      "reason": "spike"
+    },
+    {
+      "term": "Senate",
+      "mentions_now": 3,
+      "baseline_avg": 1.45,
+      "zscore": 3.1,
+      "reason": "spike"
+    },
+    {
+      "term": "Vision",
+      "mentions_now": 3,
+      "baseline_avg": 1.5,
+      "zscore": 3.0,
+      "reason": "spike"
+    },
+    {
+      "term": "Christmas",
+      "mentions_now": 3,
+      "baseline_avg": 1.33,
+      "zscore": 2.5,
+      "reason": "spike"
+    },
+    {
+      "term": "Afghanistan",
+      "mentions_now": 5,
+      "baseline_avg": 2.31,
+      "zscore": 2.37,
+      "reason": "spike"
+    },
+    {
+      "term": "Gwadar",
+      "mentions_now": 4,
+      "baseline_avg": 2.08,
+      "zscore": 2.32,
+      "reason": "spike"
+    },
+    {
+      "term": "Quetta",
+      "mentions_now": 5,
+      "baseline_avg": 2.45,
+      "zscore": 2.06,
+      "reason": "spike"
+    },
+    {
+      "term": "Reko Diq",
+      "mentions_now": 5,
+      "baseline_avg": 2.75,
+      "zscore": 1.82,
       "reason": "spike"
     }
   ],
   "areas": {
     "Punjab": {
-      "mentions": 41,
-      "sentiment": -0.022,
+      "mentions": 42,
+      "sentiment": 0.01,
       "top_terms": [
-        "Maryam Nawaz",
-        "DSPs",
+        "Rain",
+        "Mini Pakistan",
         "Rawalpindi",
-        "Maryam",
-        "Lahore Airport Guide"
+        "Azerbaijan",
+        "Jiya"
       ]
     },
     "Sindh": {
-      "mentions": 34,
-      "sentiment": 0.034,
+      "mentions": 32,
+      "sentiment": 0.015,
       "top_terms": [
-        "Karachi",
-        "Festering",
-        "Sindh PA",
-        "Sindh Assembly",
-        "Faryal"
+        "Azam",
+        "Vision",
+        "Missing Spine",
+        "Bhit Shah Tragedy",
+        "Cost"
       ]
     },
     "Khyber Pakhtunkhwa": {
-      "mentions": 6,
-      "sentiment": -0.195,
+      "mentions": 4,
+      "sentiment": -0.281,
       "top_terms": [
-        "Khyber Pakhtunkhwa Government Jobs",
-        "Province Moves",
-        "Speed Up Recruitment",
-        "Power Struggle Pakistan",
-        "Backed Amn Committees Defy"
+        "Khyber Pakhtunkhwa Governor",
+        "Rule",
+        "Government",
+        "Opposition Clash",
+        "AM HEADLINES"
       ]
     },
     "Balochistan": {
-      "mentions": 19,
-      "sentiment": -0.014,
+      "mentions": 27,
+      "sentiment": 0.05,
       "top_terms": [
-        "Across Balochistan",
-        "BLA Announces",
         "Economic Blockade",
-        "Sets Up Highway Checkpoints",
-        "Exclusive"
+        "Strategic Retreat",
+        "Military Strain",
+        "Crisis",
+        "State Authority"
       ]
     },
     "Gilgit-Baltistan": {
@@ -223,19 +265,23 @@
       ]
     },
     "Azad Kashmir": {
-      "mentions": 0,
-      "sentiment": null,
-      "top_terms": []
+      "mentions": 1,
+      "sentiment": -0.128,
+      "top_terms": [
+        "Azad Kashmir Internet Blackout",
+        "Enters Day",
+        "Users Demand Refund"
+      ]
     },
     "Islamabad": {
       "mentions": 17,
-      "sentiment": -0.007,
+      "sentiment": 0.052,
       "top_terms": [
         "Islamabad United",
-        "Karachi Family Asked",
-        "NOC While Travelling",
-        "Motorway",
-        "Sindh Policemen Suspended"
+        "Mark Chapman",
+        "June",
+        "Bill",
+        "Senate"
       ]
     }
   },
@@ -244,36 +290,44 @@
   ],
   "source_breakdown": [
     {
-      "domain": "Times of Islamabad",
-      "count": 33
-    },
-    {
       "domain": "UrduPoint",
-      "count": 32
+      "count": 39
     },
     {
-      "domain": "Business Recorder",
+      "domain": "Times of Islamabad",
       "count": 28
+    },
+    {
+      "domain": "Dawn",
+      "count": 26
     },
     {
       "domain": "The Express Tribune",
       "count": 20
     },
     {
-      "domain": "Dawn",
-      "count": 13
-    },
-    {
-      "domain": "Arab News PK",
-      "count": 11
+      "domain": "Business Recorder",
+      "count": 16
     },
     {
       "domain": "Daily Independent",
-      "count": 10
+      "count": 13
     },
     {
       "domain": "Islamabad Post",
+      "count": 12
+    },
+    {
+      "domain": "Arab News PK",
       "count": 10
+    },
+    {
+      "domain": "Investify",
+      "count": 10
+    },
+    {
+      "domain": "Pakistan Observer",
+      "count": 9
     },
     {
       "domain": "Pakistan Connect",
@@ -284,49 +338,41 @@
       "count": 8
     },
     {
-      "domain": "Pakistan Today",
-      "count": 8
-    },
-    {
-      "domain": "Howl.Link",
-      "count": 8
-    },
-    {
-      "domain": "Daily Times",
-      "count": 6
-    },
-    {
-      "domain": "Investify",
-      "count": 5
-    },
-    {
-      "domain": "Pakistan Observer",
-      "count": 5
-    },
-    {
       "domain": "Balochistan Pulse",
+      "count": 8
+    },
+    {
+      "domain": "TechJuice",
+      "count": 7
+    },
+    {
+      "domain": "Pakistan Today",
+      "count": 7
+    },
+    {
+      "domain": "Howl.link",
       "count": 5
     },
     {
-      "domain": "Ministry of Information and Broadcasting (MoIB)",
+      "domain": "Daily Pakistan",
+      "count": 5
+    },
+    {
+      "domain": "Geo News",
       "count": 4
     },
     {
-      "domain": "ProPakistani",
+      "domain": "ANI News",
       "count": 4
     },
     {
-      "domain": "Dunya News",
-      "count": 4
-    },
-    {
-      "domain": "Bloom Pakistan",
+      "domain": "The Friday Times",
       "count": 4
     }
   ],
   "run_stats": {
-    "articles_fetched": 346,
-    "raw_articles_before_dedup": 444,
+    "articles_fetched": 360,
+    "raw_articles_before_dedup": 451,
     "errors": []
   },
   "methodology_note": "Article tone (not necessarily public mood) is scored automatically from headlines using a lexicon-based model tuned for this region's news idiom. Province-level figures depend on province names appearing in coverage and are best-effort, not exhaustive. Near-duplicate coverage of the same story (many outlets running one wire story near-verbatim) is merged into a single entry before mood/mention figures are computed, so one heavily republished story doesn't count as if that many separate things happened - the Search/By-area drilldowns note how many outlets carried a merged story. A headline reporting security forces killing/eliminating terrorists or militants is scored as a successful operation (neutral-to-positive), not automatically negative just because those words appear - unless the same headline also reports a security-personnel or civilian casualty, which stays negative. Sources: GDELT + Google News (always-on, no key needed), Reddit (best-effort, may be unavailable), YouTube (only if a free API key is configured). X/Twitter and Instagram/Facebook are not included - neither offers a free public search API as of 2026. Coverage is restricted to Pakistani-based outlets (GDELT sourcecountry filter + Google News' Pakistan edition), so this reflects what is circulating in Pakistani media specifically. \"Tone toward India\" is a separate score computed only from the subset of that coverage which mentions India/Modi/New Delhi/Kashmir - it is not the same number as the region's general tone."
