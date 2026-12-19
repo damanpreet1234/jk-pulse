@@ -1,78 +1,53 @@
 {
-  "generated_at": "2026-12-19T16:28:09.587783+00:00",
+  "generated_at": "2026-12-19T22:44:35.139264+00:00",
   "date": "2026-12-19",
   "region": "Jammu & Kashmir",
   "area_label": "district",
   "collection_window": "6hours",
   "overall_mood": {
-    "score": -0.028,
+    "score": -0.008,
     "label": "mixed / neutral",
-    "positive_pct": 29.4,
-    "neutral_pct": 39.2,
-    "negative_pct": 31.5,
-    "sample_size": 286
+    "positive_pct": 30.6,
+    "neutral_pct": 42.8,
+    "negative_pct": 26.6,
+    "sample_size": 278
   },
   "india_tone": null,
   "top_keywords": [
     {
       "term": "Jammu Kashmir",
       "mentions": 5,
-      "sentiment": 0.0
+      "sentiment": 0.088
     },
     {
-      "term": "Govt",
+      "term": "LG Sinha",
       "mentions": 4,
-      "sentiment": -0.125
-    },
-    {
-      "term": "Centre",
-      "mentions": 4,
-      "sentiment": -0.081
-    },
-    {
-      "term": "Cold",
-      "mentions": 4,
-      "sentiment": -0.063
-    },
-    {
-      "term": "Assembly",
-      "mentions": 4,
-      "sentiment": 0.017
+      "sentiment": 0.16
     },
     {
       "term": "Prashasan Gaon Ki Ore",
       "mentions": 4,
-      "sentiment": 0.348
+      "sentiment": 0.251
     },
     {
-      "term": "Omar Abdullah",
+      "term": "Ladakh",
       "mentions": 3,
-      "sentiment": -0.161
+      "sentiment": -0.147
     },
     {
-      "term": "Haryana",
+      "term": "Four",
       "mentions": 3,
-      "sentiment": 0.0
+      "sentiment": -0.087
     },
     {
-      "term": "Match",
+      "term": "Assembly",
       "mentions": 3,
-      "sentiment": 0.0
+      "sentiment": -0.29
     },
     {
-      "term": "Police",
+      "term": "Div Com",
       "mentions": 3,
-      "sentiment": -0.164
-    },
-    {
-      "term": "Farooq Abdullah",
-      "mentions": 3,
-      "sentiment": -0.217
-    },
-    {
-      "term": "MLAs",
-      "mentions": 3,
-      "sentiment": -0.168
+      "sentiment": 0.14
     },
     {
       "term": "India",
@@ -80,29 +55,14 @@
       "sentiment": -0.337
     },
     {
-      "term": "Government",
+      "term": "Valley",
       "mentions": 3,
-      "sentiment": 0.233
+      "sentiment": 0.137
     },
     {
-      "term": "Delhi",
+      "term": "Ashraf Mir",
       "mentions": 3,
-      "sentiment": -0.227
-    },
-    {
-      "term": "Masood Azhar",
-      "mentions": 3,
-      "sentiment": -0.402
-    },
-    {
-      "term": "IWAI",
-      "mentions": 3,
-      "sentiment": 0.211
-    },
-    {
-      "term": "June",
-      "mentions": 3,
-      "sentiment": 0.0
+      "sentiment": 0.3
     },
     {
       "term": "December",
@@ -110,66 +70,78 @@
       "sentiment": 0.026
     },
     {
+      "term": "Commissioner",
+      "mentions": 2,
+      "sentiment": 0.0
+    },
+    {
+      "term": "Delimitation Commission",
+      "mentions": 2,
+      "sentiment": 0.148
+    },
+    {
+      "term": "Centre",
+      "mentions": 2,
+      "sentiment": 0.0
+    },
+    {
+      "term": "Lakh",
+      "mentions": 2,
+      "sentiment": 0.214
+    },
+    {
+      "term": "Locals",
+      "mentions": 2,
+      "sentiment": 0.044
+    },
+    {
+      "term": "Omar Abdullah",
+      "mentions": 2,
+      "sentiment": 0.044
+    },
+    {
       "term": "Youth",
       "mentions": 2,
       "sentiment": 0.502
+    },
+    {
+      "term": "Jammu Kashmir High Court",
+      "mentions": 2,
+      "sentiment": -0.199
+    },
+    {
+      "term": "Haryana",
+      "mentions": 2,
+      "sentiment": 0.0
     }
   ],
   "emerging": [
     {
+      "term": "LG Sinha",
+      "mentions_now": 4,
+      "baseline_avg": 1.83,
+      "zscore": 3.15,
+      "reason": "spike"
+    },
+    {
       "term": "Prashasan Gaon Ki Ore",
       "mentions_now": 4,
-      "baseline_avg": 1.6,
-      "zscore": 4.9,
+      "baseline_avg": 2,
+      "zscore": 2.0,
       "reason": "spike"
     },
     {
-      "term": "Government",
+      "term": "Div Com",
       "mentions_now": 3,
-      "baseline_avg": 1.25,
-      "zscore": 4.04,
-      "reason": "spike"
-    },
-    {
-      "term": "IWAI",
-      "mentions_now": 3,
-      "baseline_avg": 1.25,
-      "zscore": 4.04,
-      "reason": "spike"
-    },
-    {
-      "term": "Match",
-      "mentions_now": 3,
-      "baseline_avg": 1,
-      "zscore": 4.0,
-      "reason": "spike"
-    },
-    {
-      "term": "Centre",
-      "mentions_now": 4,
-      "baseline_avg": 1.45,
-      "zscore": 3.88,
-      "reason": "spike"
-    },
-    {
-      "term": "Cold",
-      "mentions_now": 4,
-      "baseline_avg": 1.73,
-      "zscore": 2.64,
-      "reason": "spike"
-    },
-    {
-      "term": "Omar Abdullah",
-      "mentions_now": 3,
-      "baseline_avg": 1.55,
-      "zscore": 2.22,
+      "baseline_avg": 1.5,
+      "zscore": 1.96,
       "reason": "spike"
     }
   ],
   "areas": {
     "Anantnag": {
-      "mentions": 8,
-      "sentiment": -0.075,
+      "mentions": 6,
+      "sentiment": -0.051,
       "top_terms": [
         "Gold Rate Today",
         "Amritsar Police Book Four",
@@ -180,54 +152,57 @@
     },
     "Bandipora": {
       "mentions": 8,
-      "sentiment": 0.016,
+      "sentiment": 0.012,
       "top_terms": [
+        "DC Bandipora",
         "Registrar Urges Bandipora Youth",
         "Enrol Under PM Internship",
         "Scheme",
-        "Bandipora Gets Own",
-        "Online Shopping Platform"
+        "Prem Rawat Foundation Launches"
       ]
     },
     "Baramulla": {
       "mentions": 7,
-      "sentiment": -0.013,
+      "sentiment": -0.073,
       "top_terms": [
-        "Safia Sajad",
-        "Republic Day Camp",
-        "Tenant Verification Made Mandatory",
-        "DM Issues Strict Order",
-        "Remote Baramulla"
+        "Meet Safia Sajad",
+        "First Woman NCC",
+        "Cadet Kashmir",
+        "Baramulla Headed Republic",
+        "Day Camp"
       ]
     },
     "Budgam": {
-      "mentions": 1,
-      "sentiment": 0.25,
+      "mentions": 2,
+      "sentiment": 0.151,
       "top_terms": [
         "DC Budgam",
-        "Public Services Guarantee Act"
+        "Public Services Guarantee Act",
+        "Prashasan Gaon Ki Ore",
+        "Public Outreach Camps Held",
+        "Across"
       ]
     },
     "Ganderbal": {
-      "mentions": 4,
-      "sentiment": 0.085,
+      "mentions": 3,
+      "sentiment": 0.113,
       "top_terms": [
         "DDC Ganderbal",
-        "Administrative Secretary Babila Rakwal",
-        "Presides Mega Public",
-        "Darbar Ganderbal",
-        "Secretary Science"
+        "Secretary Science",
+        "Tech",
+        "Meeting",
+        "HEP Projects"
       ]
     },
     "Kulgam": {
       "mentions": 3,
-      "sentiment": -0.099,
+      "sentiment": 0.0,
       "top_terms": [
+        "Kulgam Student Turns Food",
+        "Technology Skills",
+        "Business Venture",
         "ZEO Kulgam",
-        "Zonal Magazine",
-        "AGAAZ",
-        "Beginning",
-        "Zonal Profile"
+        "Zonal Magazine"
       ]
     },
     "Kupwara": {
@@ -241,39 +216,41 @@
       ]
     },
     "Pulwama": {
-      "mentions": 8,
-      "sentiment": -0.226,
+      "mentions": 12,
+      "sentiment": -0.113,
       "top_terms": [
-        "Masood Azhar",
-        "Jammu Kashmir",
-        "India",
         "Four JeM",
-        "Chinese"
+        "Four",
+        "Masood Azhar",
+        "India",
+        "IUST"
       ]
     },
     "Shopian": {
-      "mentions": 1,
-      "sentiment": 0.612,
+      "mentions": 2,
+      "sentiment": 0.67,
       "top_terms": [
+        "District Shopian Cycle Polo",
+        "Championship",
+        "Concludes Successfully",
         "Prashasan Gaon Ki Ore",
-        "Shopian Marks Day",
-        "Public Outreach Activities"
+        "Shopian Marks Day"
       ]
     },
     "Srinagar": {
-      "mentions": 25,
-      "sentiment": 0.08,
+      "mentions": 28,
+      "sentiment": 0.092,
       "top_terms": [
-        "IWAI",
-        "Srinagar Water Metro",
-        "Jammu Kashmir",
         "Srinagar Vande Bharat",
-        "Magarkoot"
+        "Magarkoot",
+        "Panthiyal Tunnel",
+        "Jammu Highway Opens",
+        "LG Manoj Sinha"
       ]
     },
     "Doda": {
-      "mentions": 7,
-      "sentiment": 0.1,
+      "mentions": 5,
+      "sentiment": 0.162,
       "top_terms": [
         "Mild",
         "Advocate Santosh Thakur",
@@ -283,52 +260,52 @@
       ]
     },
     "Jammu": {
-      "mentions": 51,
-      "sentiment": -0.056,
+      "mentions": 45,
+      "sentiment": -0.062,
       "top_terms": [
         "Jammu Kashmir",
-        "Haryana",
-        "Match",
+        "Ladakh",
         "Jammu Kashmir High Court",
-        "Pioneer Bhubaneswar"
+        "Haryana",
+        "Match"
       ]
     },
     "Kathua": {
-      "mentions": 5,
-      "sentiment": -0.459,
+      "mentions": 6,
+      "sentiment": -0.363,
       "top_terms": [
         "Pathankot",
-        "GMC Kathua",
         "Three GMC Kathua",
-        "GMC Kathua Students Killed",
-        "Punjab Accident"
+        "GMC Kathua",
+        "Yasha Mudgal",
+        "Villages"
       ]
     },
     "Kishtwar": {
-      "mentions": 4,
-      "sentiment": -0.119,
+      "mentions": 3,
+      "sentiment": 0.083,
       "top_terms": [
+        "Driver",
         "ACS PDD",
         "Hydro Power Projects",
         "DC Kishtwar",
-        "District Vision Document",
-        "Five"
+        "District Vision Document"
       ]
     },
     "Poonch": {
       "mentions": 5,
-      "sentiment": -0.215,
+      "sentiment": -0.174,
       "top_terms": [
-        "Forest Fire Triggers Landmine",
-        "Blasts Along LoC",
-        "No Casualties Reported",
-        "Day Orientation Training Programme",
-        "MY Bharat Volunteers Commences"
+        "Forest Fire Triggers Mine",
+        "Blasts",
+        "DC Poonch",
+        "RTS Road Projects",
+        "Day Orientation Training Programme"
       ]
     },
     "Rajouri": {
-      "mentions": 5,
-      "sentiment": -0.463,
+      "mentions": 7,
+      "sentiment": -0.467,
       "top_terms": [
         "Jammu Kashmir HC Rejects",
         "Govt",
@@ -338,20 +315,18 @@
       ]
     },
     "Ramban": {
-      "mentions": 2,
-      "sentiment": 0.431,
+      "mentions": 1,
+      "sentiment": 0.421,
       "top_terms": [
         "DC Ramban",
-        "District Capex Plan",
-        "DDC Ramban",
-        "Prashasan Gaon Ki Ore",
-        "Campaign"
+        "District Capex Plan"
       ]
     },
     "Reasi": {
-      "mentions": 1,
-      "sentiment": -0.542,
+      "mentions": 3,
+      "sentiment": -0.362,
       "top_terms": [
+        "Pregabalin",
         "DIG Swarn Singh Kotwal",
         "Reviews Crime Scenario",
         "Directs Timely Disposal",
@@ -359,25 +334,25 @@
       ]
     },
     "Samba": {
-      "mentions": 1,
-      "sentiment": 0.494,
+      "mentions": 2,
+      "sentiment": -0.093,
       "top_terms": [
+        "Pakistan",
         "Collects Five",
         "Year District Development Vision",
         "Suggestions",
-        "Youth",
-        "Students Across District Samba"
+        "Youth"
       ]
     },
     "Udhampur": {
-      "mentions": 7,
-      "sentiment": 0.077,
+      "mentions": 6,
+      "sentiment": 0.082,
       "top_terms": [
         "Bank",
-        "DSPCA",
-        "DC Udhampur",
-        "Mission YUVA",
-        "Police Launch Guerrilla Warfare"
+        "NDRF Trains",
+        "Students",
+        "Kendriya Vidyalaya Chinar",
+        "DSPCA"
       ]
     }
   },
@@ -386,89 +361,89 @@
   ],
   "source_breakdown": [
     {
-      "domain": "Daily Excelsior",
-      "count": 29
-    },
-    {
       "domain": "Kashmir Life",
       "count": 26
     },
     {
+      "domain": "Daily Excelsior",
+      "count": 23
+    },
+    {
       "domain": "Greater Kashmir",
-      "count": 20
+      "count": 23
+    },
+    {
+      "domain": "Rising Kashmir",
+      "count": 17
+    },
+    {
+      "domain": "Brighter Kashmir",
+      "count": 17
     },
     {
       "domain": "Kashmir Observer",
       "count": 14
     },
     {
-      "domain": "Brighter Kashmir",
-      "count": 10
-    },
-    {
-      "domain": "Kashmir Convener",
-      "count": 9
-    },
-    {
-      "domain": "Kashmir News Observer",
-      "count": 9
-    },
-    {
-      "domain": "Rising Kashmir",
-      "count": 9
-    },
-    {
-      "domain": "KNS – Kashmir News Service",
-      "count": 9
+      "domain": "Jammu Links News",
+      "count": 11
     },
     {
       "domain": "5 Dariya News",
-      "count": 9
+      "count": 8
     },
     {
       "domain": "ETV Bharat",
-      "count": 8
+      "count": 7
     },
     {
-      "domain": "Jammu Links News",
-      "count": 8
+      "domain": "The Kashmir Horizon",
+      "count": 7
+    },
+    {
+      "domain": "Kashmir Convener",
+      "count": 7
+    },
+    {
+      "domain": "KNS – Kashmir News Service",
+      "count": 7
     },
     {
       "domain": "News On AIR",
       "count": 6
     },
     {
-      "domain": "The Times of India",
-      "count": 5
-    },
-    {
-      "domain": "The Tribune",
-      "count": 5
+      "domain": "thekashmirimages.com",
+      "count": 6
     },
     {
       "domain": "The Kashmir Images Newspaper",
+      "count": 6
+    },
+    {
+      "domain": "Early Times",
+      "count": 6
+    },
+    {
+      "domain": "Kashmir Age",
       "count": 5
     },
     {
-      "domain": "Kashmir Independent Media Service",
+      "domain": "Kashmir News Observer",
       "count": 4
     },
     {
-      "domain": "The Chenab Times",
+      "domain": "The Times of India",
       "count": 4
     },
     {
-      "domain": "Kashmir Dot Com",
+      "domain": "Kashmir Despatch",
       "count": 4
-    },
-    {
-      "domain": "NDTV Sports",
-      "count": 3
     }
   ],
   "run_stats": {
-    "articles_fetched": 286,
-    "raw_articles_before_dedup": 419,
+    "articles_fetched": 278,
+    "raw_articles_before_dedup": 416,
     "errors": []
   },
   "methodology_note": "Article tone (not necessarily public mood) is scored automatically from headlines using a lexicon-based model tuned for this region's news idiom. District-level figures depend on district names appearing in coverage and are best-effort, not exhaustive. Near-duplicate coverage of the same story (many outlets running one wire story near-verbatim) is merged into a single entry before mood/mention figures are computed, so one heavily republished story doesn't count as if that many separate things happened - the Search/By-area drilldowns note how many outlets carried a merged story. A headline reporting security forces killing/eliminating terrorists or militants is scored as a successful operation (neutral-to-positive), not automatically negative just because those words appear - unless the same headline also reports a security-personnel or civilian casualty, which stays negative. Sources: GDELT + Google News (always-on, no key needed), Reddit (best-effort, may be unavailable), YouTube (only if a free API key is configured). X/Twitter and Instagram/Facebook are not included - neither offers a free public search API as of 2026."
