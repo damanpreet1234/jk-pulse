@@ -1,85 +1,75 @@
 {
-  "generated_at": "2026-12-20T03:31:17.568295+00:00",
+  "generated_at": "2026-12-20T09:54:51.789559+00:00",
   "date": "2026-12-20",
   "region": "Pakistan",
   "area_label": "province",
   "collection_window": "6hours",
   "overall_mood": {
-    "score": -0.019,
+    "score": -0.057,
     "label": "mixed / neutral",
-    "positive_pct": 35.4,
-    "neutral_pct": 35.1,
-    "negative_pct": 29.5,
-    "sample_size": 325
+    "positive_pct": 30.9,
+    "neutral_pct": 34.6,
+    "negative_pct": 34.6,
+    "sample_size": 356
   },
   "india_tone": {
-    "score": -0.462,
+    "score": -0.391,
     "label": "strongly negative",
-    "positive_pct": 30.8,
-    "neutral_pct": 0.0,
-    "negative_pct": 69.2,
-    "sample_size": 13
+    "positive_pct": 12.5,
+    "neutral_pct": 18.8,
+    "negative_pct": 68.8,
+    "sample_size": 32
   },
   "top_keywords": [
     {
+      "term": "India",
+      "mentions": 12,
+      "sentiment": -0.494
+    },
+    {
       "term": "December",
       "mentions": 7,
-      "sentiment": -0.024
+      "sentiment": 0.019
+    },
+    {
+      "term": "Indian",
+      "mentions": 6,
+      "sentiment": -0.498
+    },
+    {
+      "term": "Pakistan Daily",
+      "mentions": 6,
+      "sentiment": -0.031
+    },
+    {
+      "term": "Pakistani",
+      "mentions": 5,
+      "sentiment": -0.233
     },
     {
       "term": "Berlin",
-      "mentions": 7,
-      "sentiment": 0.14
-    },
-    {
-      "term": "India",
-      "mentions": 5,
-      "sentiment": -0.511
-    },
-    {
-      "term": "Rain",
       "mentions": 4,
-      "sentiment": 0.068
-    },
-    {
-      "term": "Pasni",
-      "mentions": 4,
-      "sentiment": 0.077
-    },
-    {
-      "term": "Russia",
-      "mentions": 3,
-      "sentiment": 0.489
+      "sentiment": -0.11
     },
     {
       "term": "Bilawal",
-      "mentions": 3,
-      "sentiment": -0.267
+      "mentions": 4,
+      "sentiment": -0.244
     },
     {
-      "term": "Kundi",
+      "term": "Iran",
       "mentions": 3,
-      "sentiment": 0.106
+      "sentiment": -0.169
     },
     {
       "term": "Saudi Arabia",
       "mentions": 3,
-      "sentiment": 0.021
+      "sentiment": -0.147
     },
     {
-      "term": "Pakistani",
+      "term": "Russia",
       "mentions": 3,
-      "sentiment": 0.099
-    },
-    {
-      "term": "Gold",
-      "mentions": 3,
-      "sentiment": 0.0
-    },
-    {
-      "term": "Afghanistan",
-      "mentions": 3,
-      "sentiment": 0.259
+      "sentiment": 0.153
     },
     {
       "term": "Karachi",
@@ -87,9 +77,34 @@
       "sentiment": 0.245
     },
     {
-      "term": "Rawalpindi",
+      "term": "Snowfall",
       "mentions": 3,
-      "sentiment": -0.123
+      "sentiment": 0.0
+    },
+    {
+      "term": "Gilgit",
+      "mentions": 3,
+      "sentiment": -0.165
+    },
+    {
+      "term": "BSF Rejects Pakistan",
+      "mentions": 3,
+      "sentiment": -0.716
+    },
+    {
+      "term": "Rain",
+      "mentions": 3,
+      "sentiment": 0.099
+    },
+    {
+      "term": "Justice",
+      "mentions": 3,
+      "sentiment": 0.395
+    },
+    {
+      "term": "Provinces",
+      "mentions": 3,
+      "sentiment": -0.026
     },
     {
       "term": "Illegal Trawling",
@@ -97,80 +112,86 @@
       "sentiment": -0.505
     },
     {
-      "term": "WATCH",
+      "term": "Pasni",
       "mentions": 3,
-      "sentiment": 0.113
+      "sentiment": -0.034
     },
     {
-      "term": "Tatarstan",
+      "term": "Israeli",
       "mentions": 2,
-      "sentiment": 0.42
-    },
-    {
-      "term": "Wasim Akram",
-      "mentions": 2,
-      "sentiment": 0.557
-    },
-    {
-      "term": "Virat Kohli",
-      "mentions": 2,
-      "sentiment": 0.57
-    },
-    {
-      "term": "BSF Rejects Pakistan",
-      "mentions": 2,
-      "sentiment": -0.861
+      "sentiment": -0.442
     }
   ],
   "emerging": [
     {
-      "term": "Bilawal",
-      "mentions_now": 3,
-      "baseline_avg": 1.36,
-      "zscore": 3.4,
+      "term": "Indian",
+      "mentions_now": 6,
+      "baseline_avg": 2,
+      "zscore": 5.66,
       "reason": "spike"
     },
     {
-      "term": "Berlin",
-      "mentions_now": 7,
-      "baseline_avg": 2.7,
-      "zscore": 3.03,
+      "term": "India",
+      "mentions_now": 12,
+      "baseline_avg": 4.23,
+      "zscore": 4.53,
+      "reason": "spike"
+    },
+    {
+      "term": "Pakistan Daily",
+      "mentions_now": 6,
+      "baseline_avg": 1.58,
+      "zscore": 3.96,
+      "reason": "spike"
+    },
+    {
+      "term": "Bilawal",
+      "mentions_now": 4,
+      "baseline_avg": 1.45,
+      "zscore": 3.88,
+      "reason": "spike"
+    },
+    {
+      "term": "Iran",
+      "mentions_now": 3,
+      "baseline_avg": 2.08,
+      "zscore": 1.86,
       "reason": "spike"
     },
     {
       "term": "Russia",
       "mentions_now": 3,
-      "baseline_avg": 1.4,
-      "zscore": 2.41,
+      "baseline_avg": 1.55,
+      "zscore": 1.86,
       "reason": "spike"
     }
   ],
   "areas": {
     "Punjab": {
-      "mentions": 36,
-      "sentiment": -0.035,
+      "mentions": 41,
+      "sentiment": -0.055,
       "top_terms": [
         "India",
         "Azerbaijan",
-        "Rain",
-        "December",
-        "Christmas"
+        "BSF Rejects Pakistan",
+        "Christmas",
+        "Punjab Just Extended"
       ]
     },
     "Sindh": {
-      "mentions": 33,
-      "sentiment": -0.043,
+      "mentions": 35,
+      "sentiment": -0.104,
       "top_terms": [
         "Bilawal",
+        "Sindh Governor",
         "Conspiracy",
-        "Azam",
-        "Naegleria",
-        "Bilawal Bhutto Vows Sindh"
+        "Hyderabad",
+        "Naegleria"
       ]
     },
     "Khyber Pakhtunkhwa": {
-      "mentions": 7,
-      "sentiment": -0.191,
+      "mentions": 5,
+      "sentiment": -0.068,
       "top_terms": [
         "Unsafe",
         "Khyber Pakhtunkhwa Sports Directorate",
@@ -180,35 +201,42 @@
       ]
     },
     "Balochistan": {
-      "mentions": 30,
-      "sentiment": -0.058,
+      "mentions": 32,
+      "sentiment": -0.081,
       "top_terms": [
         "Illegal Trawling",
+        "Snowfall",
         "Pasni",
         "Balochistan CM",
-        "Strategic Retreat",
-        "Economic Blockade"
+        "Justice"
       ]
     },
     "Gilgit-Baltistan": {
-      "mentions": 0,
-      "sentiment": null,
-      "top_terms": []
+      "mentions": 1,
+      "sentiment": 0.0,
+      "top_terms": [
+        "PEEF Announces Scholarships",
+        "Gilgit",
+        "Baltistan Students"
+      ]
     },
     "Azad Kashmir": {
-      "mentions": 0,
-      "sentiment": null,
-      "top_terms": []
+      "mentions": 1,
+      "sentiment": 0.0,
+      "top_terms": [
+        "Prime Minister Abdul Qayyum",
+        "Niazi"
+      ]
     },
     "Islamabad": {
-      "mentions": 13,
-      "sentiment": 0.188,
+      "mentions": 17,
+      "sentiment": 0.153,
       "top_terms": [
+        "Justice",
         "Islamabad International",
         "OPIS",
-        "BSF Rejects Islamabad",
-        "Civilian Killing",
-        "Claim Pakistani Intruder"
+        "India Summons Pakistan Diplomat",
+        "Islamabad Calls Armed"
       ]
     }
   },
@@ -218,46 +246,54 @@
   "source_breakdown": [
     {
       "domain": "Times of Islamabad",
-      "count": 47
-    },
-    {
-      "domain": "Business Recorder",
-      "count": 27
+      "count": 44
     },
     {
       "domain": "UrduPoint",
-      "count": 23
-    },
-    {
-      "domain": "The Express Tribune",
-      "count": 18
+      "count": 33
     },
     {
       "domain": "Dawn",
-      "count": 15
+      "count": 25
     },
     {
       "domain": "Aik News",
-      "count": 15
+      "count": 18
+    },
+    {
+      "domain": "The Express Tribune",
+      "count": 17
     },
     {
       "domain": "Daily Independent",
-      "count": 14
-    },
-    {
-      "domain": "Balochistan Pulse",
       "count": 13
     },
     {
       "domain": "Arab News PK",
-      "count": 11
+      "count": 12
     },
     {
-      "domain": "Pakistan Today",
+      "domain": "Howl.link",
+      "count": 10
+    },
+    {
+      "domain": "Balochistan Pulse",
+      "count": 9
+    },
+    {
+      "domain": "Business Recorder",
+      "count": 8
+    },
+    {
+      "domain": "Aaj English TV",
       "count": 7
     },
     {
-      "domain": "Islamabad Post",
+      "domain": "Aaj TV",
+      "count": 6
+    },
+    {
+      "domain": "Minute Mirror",
       "count": 6
     },
     {
@@ -265,41 +301,33 @@
       "count": 5
     },
     {
-      "domain": "Aaj English TV",
+      "domain": "Daily Pakistan",
       "count": 5
     },
     {
-      "domain": "ARYnews.tv",
+      "domain": "Bloom Pakistan",
       "count": 5
+    },
+    {
+      "domain": "Islamabad Post",
+      "count": 5
+    },
+    {
+      "domain": "The Tribune",
+      "count": 4
+    },
+    {
+      "domain": "Daily Times",
+      "count": 4
     },
     {
       "domain": "Pakistan Observer",
       "count": 4
-    },
-    {
-      "domain": "sabahnews.net",
-      "count": 4
-    },
-    {
-      "domain": "The Friday Times",
-      "count": 4
-    },
-    {
-      "domain": "Daily Pakistan",
-      "count": 4
-    },
-    {
-      "domain": "Bloom Pakistan",
-      "count": 4
-    },
-    {
-      "domain": "Investify",
-      "count": 3
     }
   ],
   "run_stats": {
-    "articles_fetched": 325,
-    "raw_articles_before_dedup": 434,
+    "articles_fetched": 356,
+    "raw_articles_before_dedup": 468,
     "errors": []
   },
   "methodology_note": "Article tone (not necessarily public mood) is scored automatically from headlines using a lexicon-based model tuned for this region's news idiom. Province-level figures depend on province names appearing in coverage and are best-effort, not exhaustive. Near-duplicate coverage of the same story (many outlets running one wire story near-verbatim) is merged into a single entry before mood/mention figures are computed, so one heavily republished story doesn't count as if that many separate things happened - the Search/By-area drilldowns note how many outlets carried a merged story. A headline reporting security forces killing/eliminating terrorists or militants is scored as a successful operation (neutral-to-positive), not automatically negative just because those words appear - unless the same headline also reports a security-personnel or civilian casualty, which stays negative. Sources: GDELT + Google News (always-on, no key needed), Reddit (best-effort, may be unavailable), YouTube (only if a free API key is configured). X/Twitter and Instagram/Facebook are not included - neither offers a free public search API as of 2026. Coverage is restricted to Pakistani-based outlets (GDELT sourcecountry filter + Google News' Pakistan edition), so this reflects what is circulating in Pakistani media specifically. \"Tone toward India\" is a separate score computed only from the subset of that coverage which mentions India/Modi/New Delhi/Kashmir - it is not the same number as the region's general tone."
