@@ -1,233 +1,209 @@
 {
-  "generated_at": "2026-12-20T16:46:19.201850+00:00",
+  "generated_at": "2026-12-20T23:02:52.471046+00:00",
   "date": "2026-12-20",
   "region": "Pakistan",
   "area_label": "province",
   "collection_window": "6hours",
   "overall_mood": {
-    "score": -0.067,
+    "score": -0.055,
     "label": "mixed / neutral",
-    "positive_pct": 26.7,
-    "neutral_pct": 39.1,
-    "negative_pct": 34.2,
-    "sample_size": 322
+    "positive_pct": 27.5,
+    "neutral_pct": 38.9,
+    "negative_pct": 33.5,
+    "sample_size": 316
   },
   "india_tone": {
-    "score": -0.261,
+    "score": -0.243,
     "label": "negative",
-    "positive_pct": 15.6,
-    "neutral_pct": 25.0,
-    "negative_pct": 59.4,
-    "sample_size": 32
+    "positive_pct": 16.0,
+    "neutral_pct": 28.0,
+    "negative_pct": 56.0,
+    "sample_size": 25
   },
   "top_keywords": [
     {
       "term": "India",
-      "mentions": 16,
-      "sentiment": -0.328
-    },
-    {
-      "term": "Pakistani",
-      "mentions": 6,
-      "sentiment": -0.34
+      "mentions": 10,
+      "sentiment": -0.343
     },
     {
       "term": "December",
-      "mentions": 5,
-      "sentiment": -0.033
+      "mentions": 6,
+      "sentiment": 0.079
     },
     {
       "term": "Gilgit",
-      "mentions": 5,
-      "sentiment": -0.043
+      "mentions": 6,
+      "sentiment": -0.036
+    },
+    {
+      "term": "Report",
+      "mentions": 4,
+      "sentiment": -0.209
     },
     {
       "term": "Karachi",
       "mentions": 4,
-      "sentiment": 0.101
-    },
-    {
-      "term": "Lahore",
-      "mentions": 4,
-      "sentiment": 0.106
-    },
-    {
-      "term": "Bilawal",
-      "mentions": 4,
-      "sentiment": -0.243
-    },
-    {
-      "term": "Iran",
-      "mentions": 3,
-      "sentiment": -0.455
-    },
-    {
-      "term": "Indian",
-      "mentions": 3,
-      "sentiment": -0.612
-    },
-    {
-      "term": "Sindh Governor",
-      "mentions": 3,
-      "sentiment": -0.51
-    },
-    {
-      "term": "Russia",
-      "mentions": 3,
-      "sentiment": 0.233
+      "sentiment": -0.159
     },
     {
       "term": "Pakistan Daily",
-      "mentions": 3,
-      "sentiment": -0.161
+      "mentions": 4,
+      "sentiment": -0.046
+    },
+    {
+      "term": "Education",
+      "mentions": 4,
+      "sentiment": 0.113
     },
     {
       "term": "Rain",
-      "mentions": 3,
-      "sentiment": 0.157
+      "mentions": 4,
+      "sentiment": 0.287
     },
     {
-      "term": "Chitral",
+      "term": "Swat",
       "mentions": 3,
+      "sentiment": 0.261
+    },
+    {
+      "term": "Heavy",
+      "mentions": 3,
+      "sentiment": 0.099
+    },
+    {
+      "term": "Pakistani",
+      "mentions": 3,
+      "sentiment": -0.047
+    },
+    {
+      "term": "Iran",
+      "mentions": 2,
+      "sentiment": -0.317
+    },
+    {
+      "term": "Kabul",
+      "mentions": 2,
+      "sentiment": -0.425
+    },
+    {
+      "term": "Indian",
+      "mentions": 2,
+      "sentiment": -0.557
+    },
+    {
+      "term": "Oman",
+      "mentions": 2,
       "sentiment": 0.0
     },
     {
-      "term": "Bugti",
-      "mentions": 3,
-      "sentiment": 0.262
-    },
-    {
-      "term": "Christmas",
-      "mentions": 3,
-      "sentiment": 0.381
-    },
-    {
-      "term": "Illegal Trawling",
-      "mentions": 3,
-      "sentiment": -0.505
-    },
-    {
-      "term": "Kasur",
+      "term": "Monday",
       "mentions": 2,
-      "sentiment": -0.665
+      "sentiment": 0.148
     },
     {
-      "term": "Parliament",
+      "term": "Russia",
       "mentions": 2,
-      "sentiment": -0.125
+      "sentiment": 0.159
     },
     {
-      "term": "Sharjeel Memon",
+      "term": "Can Pakistan",
       "mentions": 2,
-      "sentiment": -0.125
+      "sentiment": 0.3
+    },
+    {
+      "term": "Weather",
+      "mentions": 2,
+      "sentiment": 0.033
+    },
+    {
+      "term": "Quaid",
+      "mentions": 2,
+      "sentiment": -0.548
     }
   ],
   "emerging": [
     {
-      "term": "Chitral",
-      "mentions_now": 3,
-      "baseline_avg": 1.11,
-      "zscore": 6.01,
-      "reason": "spike"
-    },
-    {
-      "term": "Lahore",
+      "term": "Report",
       "mentions_now": 4,
-      "baseline_avg": 1.45,
-      "zscore": 5.11,
-      "reason": "spike"
-    },
-    {
-      "term": "Bugti",
-      "mentions_now": 3,
       "baseline_avg": 1.2,
-      "zscore": 4.5,
+      "zscore": 7.0,
       "reason": "spike"
     },
     {
-      "term": "India",
-      "mentions_now": 16,
-      "baseline_avg": 4.62,
-      "zscore": 4.35,
+      "term": "Education",
+      "mentions_now": 4,
+      "baseline_avg": 1.5,
+      "zscore": 5.0,
       "reason": "spike"
     },
     {
-      "term": "Sindh Governor",
+      "term": "Swat",
       "mentions_now": 3,
-      "baseline_avg": 1.25,
-      "zscore": 4.04,
+      "baseline_avg": 1,
+      "zscore": 4.0,
       "reason": "spike"
     },
     {
       "term": "Gilgit",
-      "mentions_now": 5,
-      "baseline_avg": 2.08,
-      "zscore": 3.53,
-      "reason": "spike"
-    },
-    {
-      "term": "Bilawal",
-      "mentions_now": 4,
-      "baseline_avg": 1.64,
-      "zscore": 2.41,
-      "reason": "spike"
-    },
-    {
-      "term": "Pakistani",
       "mentions_now": 6,
-      "baseline_avg": 3.5,
-      "zscore": 1.99,
+      "baseline_avg": 2.38,
+      "zscore": 3.36,
       "reason": "spike"
     }
   ],
   "areas": {
     "Punjab": {
-      "mentions": 43,
-      "sentiment": -0.139,
+      "mentions": 39,
+      "sentiment": -0.13,
       "top_terms": [
         "India",
-        "Pakistani",
-        "Punjab Assembly",
-        "Lahore",
-        "Azerbaijan"
+        "Pera",
+        "Azma Bokhari",
+        "Azerbaijan Ink Agri",
+        "BSF Rejects Pakistans Allegation"
       ]
     },
     "Sindh": {
-      "mentions": 37,
-      "sentiment": -0.171,
+      "mentions": 23,
+      "sentiment": -0.167,
       "top_terms": [
         "Bilawal",
         "Sindh Governor",
+        "Why People Engrave Rocks",
         "Sindh Corruption",
-        "Public Issues",
-        "Education"
+        "Public Issues"
       ]
     },
     "Khyber Pakhtunkhwa": {
-      "mentions": 0,
-      "sentiment": null,
-      "top_terms": []
+      "mentions": 1,
+      "sentiment": 0.0,
+      "top_terms": [
+        "Faisal Karim Kundi Explains",
+        "Governor",
+        "Rule"
+      ]
     },
     "Balochistan": {
       "mentions": 28,
-      "sentiment": -0.043,
+      "sentiment": -0.094,
       "top_terms": [
-        "Illegal Trawling",
         "Afghan",
-        "Balochistan Train Service Suspended",
-        "Jaffar Express Cancelled",
-        "Jinnah Shuttle Halted"
+        "Report",
+        "PM Shehbaz",
+        "Migratory Birds Arrive",
+        "Coastal Wetlands"
       ]
     },
     "Gilgit-Baltistan": {
-      "mentions": 3,
-      "sentiment": 0.092,
+      "mentions": 4,
+      "sentiment": 0.069,
       "top_terms": [
         "Gilgit",
-        "Astore Sees More Than",
-        "Three Feet",
-        "Snow",
-        "Baltistan Snowfall Continues"
+        "Heavy",
+        "Baltistan",
+        "Mother",
+        "Baltistan Chief Justice Passes"
       ]
     },
     "Azad Kashmir": {
@@ -239,14 +215,14 @@
       ]
     },
     "Islamabad": {
-      "mentions": 24,
-      "sentiment": 0.013,
+      "mentions": 27,
+      "sentiment": 0.055,
       "top_terms": [
         "Karachi",
-        "Flights",
-        "Single Day",
-        "Pakistan Sets Record",
-        "Lahore"
+        "Islamabad Police",
+        "Prime Minister",
+        "Apply Now",
+        "FPSC Unveils"
       ]
     }
   },
@@ -256,74 +232,62 @@
   "source_breakdown": [
     {
       "domain": "UrduPoint",
-      "count": 60
+      "count": 50
     },
     {
-      "domain": "Dawn",
-      "count": 23
+      "domain": "Business Recorder",
+      "count": 21
     },
     {
       "domain": "Times of Islamabad",
-      "count": 17
-    },
-    {
-      "domain": "Daily Independent",
-      "count": 14
+      "count": 20
     },
     {
       "domain": "The Express Tribune",
-      "count": 12
+      "count": 18
     },
     {
-      "domain": "The Nation (Pakistan )",
-      "count": 9
+      "domain": "Dawn",
+      "count": 18
     },
     {
       "domain": "Pakistan Today",
-      "count": 8
+      "count": 15
+    },
+    {
+      "domain": "The Nation (Pakistan )",
+      "count": 10
+    },
+    {
+      "domain": "Howl.link",
+      "count": 9
+    },
+    {
+      "domain": "Daily Independent",
+      "count": 9
+    },
+    {
+      "domain": "www.dailyindependent.com.pk",
+      "count": 9
     },
     {
       "domain": "Arab News PK",
       "count": 7
     },
     {
-      "domain": "Dunya News",
-      "count": 6
-    },
-    {
-      "domain": "Bol News",
-      "count": 6
-    },
-    {
-      "domain": "Balochistan Pulse",
-      "count": 6
-    },
-    {
-      "domain": "Business Recorder",
-      "count": 5
-    },
-    {
-      "domain": "Minute Mirror",
-      "count": 5
-    },
-    {
       "domain": "Aaj English TV",
-      "count": 5
+      "count": 6
     },
     {
-      "domain": "Daily Pakistan",
-      "count": 5
+      "domain": "Pakistan Connect",
+      "count": 6
     },
     {
-      "domain": "The Tribune",
+      "domain": "ANI News",
       "count": 4
     },
     {
-      "domain": "Howl.link",
-      "count": 4
-    },
-    {
-      "domain": "Pakistan Observer",
+      "domain": "Geo News",
       "count": 4
     },
     {
@@ -331,13 +295,25 @@
       "count": 4
     },
     {
-      "domain": "Pakistan Connect",
+      "domain": "Minute Mirror",
+      "count": 4
+    },
+    {
+      "domain": "TechJuice",
+      "count": 4
+    },
+    {
+      "domain": "Social News XYZ",
+      "count": 4
+    },
+    {
+      "domain": "Tribal News Network",
       "count": 4
     }
   ],
   "run_stats": {
-    "articles_fetched": 322,
-    "raw_articles_before_dedup": 459,
+    "articles_fetched": 316,
+    "raw_articles_before_dedup": 456,
     "errors": []
   },
   "methodology_note": "Article tone (not necessarily public mood) is scored automatically from headlines using a lexicon-based model tuned for this region's news idiom. Province-level figures depend on province names appearing in coverage and are best-effort, not exhaustive. Near-duplicate coverage of the same story (many outlets running one wire story near-verbatim) is merged into a single entry before mood/mention figures are computed, so one heavily republished story doesn't count as if that many separate things happened - the Search/By-area drilldowns note how many outlets carried a merged story. A headline reporting security forces killing/eliminating terrorists or militants is scored as a successful operation (neutral-to-positive), not automatically negative just because those words appear - unless the same headline also reports a security-personnel or civilian casualty, which stays negative. Sources: GDELT + Google News (always-on, no key needed), Reddit (best-effort, may be unavailable), YouTube (only if a free API key is configured). X/Twitter and Instagram/Facebook are not included - neither offers a free public search API as of 2026. Coverage is restricted to Pakistani-based outlets (GDELT sourcecountry filter + Google News' Pakistan edition), so this reflects what is circulating in Pakistani media specifically. \"Tone toward India\" is a separate score computed only from the subset of that coverage which mentions India/Modi/New Delhi/Kashmir - it is not the same number as the region's general tone."
