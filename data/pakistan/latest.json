@@ -1,295 +1,274 @@
 {
-  "generated_at": "2026-12-21T11:29:55.951333+00:00",
+  "generated_at": "2026-12-21T20:46:01.021172+00:00",
   "date": "2026-12-21",
   "region": "Pakistan",
   "area_label": "province",
   "collection_window": "6hours",
   "overall_mood": {
-    "score": -0.047,
+    "score": -0.063,
     "label": "mixed / neutral",
-    "positive_pct": 26.1,
-    "neutral_pct": 41.0,
-    "negative_pct": 32.9,
-    "sample_size": 368
+    "positive_pct": 27.6,
+    "neutral_pct": 40.4,
+    "negative_pct": 32.0,
+    "sample_size": 366
   },
   "india_tone": {
-    "score": -0.274,
-    "label": "negative",
-    "positive_pct": 7.7,
-    "neutral_pct": 28.2,
-    "negative_pct": 64.1,
-    "sample_size": 39
+    "score": -0.382,
+    "label": "strongly negative",
+    "positive_pct": 8.5,
+    "neutral_pct": 19.1,
+    "negative_pct": 72.3,
+    "sample_size": 47
   },
   "top_keywords": [
     {
       "term": "India",
-      "mentions": 19,
-      "sentiment": -0.44
+      "mentions": 24,
+      "sentiment": -0.418
     },
     {
       "term": "December",
       "mentions": 7,
-      "sentiment": 0.068
-    },
-    {
-      "term": "Iran",
-      "mentions": 6,
-      "sentiment": -0.55
-    },
-    {
-      "term": "Rain",
-      "mentions": 6,
-      "sentiment": 0.145
-    },
-    {
-      "term": "Reko Diq",
-      "mentions": 5,
-      "sentiment": -0.463
-    },
-    {
-      "term": "Indian",
-      "mentions": 5,
-      "sentiment": -0.265
-    },
-    {
-      "term": "Gilgit",
-      "mentions": 5,
-      "sentiment": -0.021
-    },
-    {
-      "term": "ISLAMABAD",
-      "mentions": 5,
-      "sentiment": 0.671
+      "sentiment": -0.084
     },
     {
       "term": "Oman",
-      "mentions": 4,
-      "sentiment": 0.259
+      "mentions": 6,
+      "sentiment": 0.251
     },
     {
       "term": "Pakistani",
-      "mentions": 4,
-      "sentiment": -0.231
+      "mentions": 5,
+      "sentiment": -0.173
     },
     {
       "term": "Karachi",
+      "mentions": 5,
+      "sentiment": 0.158
+    },
+    {
+      "term": "Reko Diq",
       "mentions": 4,
-      "sentiment": -0.041
+      "sentiment": -0.616
     },
     {
-      "term": "China",
-      "mentions": 3,
-      "sentiment": 0.031
+      "term": "Indian",
+      "mentions": 4,
+      "sentiment": -0.607
     },
     {
-      "term": "Lahore",
-      "mentions": 3,
-      "sentiment": -0.089
+      "term": "Iran",
+      "mentions": 4,
+      "sentiment": -0.402
     },
     {
-      "term": "Delhi",
-      "mentions": 3,
-      "sentiment": -0.197
+      "term": "Govt",
+      "mentions": 4,
+      "sentiment": -0.2
+    },
+    {
+      "term": "Billion",
+      "mentions": 4,
+      "sentiment": 0.115
+    },
+    {
+      "term": "Reko Diq Attack",
+      "mentions": 4,
+      "sentiment": -0.106
     },
     {
       "term": "Monday",
       "mentions": 3,
+      "sentiment": -0.248
+    },
+    {
+      "term": "China",
+      "mentions": 3,
+      "sentiment": 0.052
+    },
+    {
+      "term": "Province",
+      "mentions": 3,
+      "sentiment": -0.053
+    },
+    {
+      "term": "Kashmir",
+      "mentions": 3,
       "sentiment": 0.0
     },
     {
-      "term": "Govt",
+      "term": "Rain",
       "mentions": 3,
-      "sentiment": -0.469
+      "sentiment": 0.099
+    },
+    {
+      "term": "Gilgit",
+      "mentions": 3,
+      "sentiment": 0.031
     },
     {
       "term": "Baltistan",
       "mentions": 3,
-      "sentiment": -0.127
+      "sentiment": 0.031
     },
     {
-      "term": "Report",
+      "term": "Terrorists",
       "mentions": 3,
-      "sentiment": -0.224
+      "sentiment": 0.35
     },
     {
-      "term": "Reko Diq Attack",
+      "term": "Reports",
       "mentions": 3,
-      "sentiment": -0.098
-    },
-    {
-      "term": "CPEC",
-      "mentions": 3,
-      "sentiment": 0.0
+      "sentiment": -0.039
     }
   ],
   "emerging": [
     {
-      "term": "Iran",
+      "term": "Billion",
+      "mentions_now": 4,
+      "baseline_avg": 1.75,
+      "zscore": 5.2,
+      "reason": "spike"
+    },
+    {
+      "term": "Oman",
       "mentions_now": 6,
-      "baseline_avg": 2.15,
-      "zscore": 5.81,
+      "baseline_avg": 1.64,
+      "zscore": 4.46,
       "reason": "spike"
     },
     {
-      "term": "Delhi",
-      "mentions_now": 3,
-      "baseline_avg": 1.22,
-      "zscore": 4.28,
-      "reason": "spike"
-    },
-    {
-      "term": "Baltistan",
+      "term": "Terrorists",
       "mentions_now": 3,
       "baseline_avg": 1,
       "zscore": 4.0,
       "reason": "spike"
     },
     {
-      "term": "Oman",
-      "mentions_now": 4,
-      "baseline_avg": 1.4,
-      "zscore": 3.92,
+      "term": "Shehbaz Sharif",
+      "mentions_now": 3,
+      "baseline_avg": 1,
+      "zscore": 4.0,
       "reason": "spike"
     },
     {
       "term": "Govt",
-      "mentions_now": 3,
-      "baseline_avg": 1.5,
+      "mentions_now": 4,
+      "baseline_avg": 1.64,
+      "zscore": 3.68,
+      "reason": "spike"
+    },
+    {
+      "term": "Reko Diq Attack",
+      "mentions_now": 4,
+      "baseline_avg": 1.6,
       "zscore": 3.0,
       "reason": "spike"
     },
     {
-      "term": "ISLAMABAD",
-      "mentions_now": 5,
-      "baseline_avg": 1.6,
-      "zscore": 2.83,
+      "term": "Kashmir",
+      "mentions_now": 3,
+      "baseline_avg": 1.56,
+      "zscore": 2.91,
       "reason": "spike"
     },
     {
-      "term": "Monday",
+      "term": "Baltistan",
       "mentions_now": 3,
-      "baseline_avg": 1.67,
+      "baseline_avg": 1.22,
       "zscore": 2.83,
       "reason": "spike"
     },
     {
       "term": "India",
-      "mentions_now": 19,
-      "baseline_avg": 6.85,
-      "zscore": 2.31,
+      "mentions_now": 24,
+      "baseline_avg": 8.08,
+      "zscore": 2.64,
       "reason": "spike"
     },
     {
-      "term": "Indian",
+      "term": "Karachi",
       "mentions_now": 5,
-      "baseline_avg": 2.5,
-      "zscore": 2.1,
-      "reason": "spike"
-    },
-    {
-      "term": "Reko Diq",
-      "mentions_now": 5,
-      "baseline_avg": 2.25,
-      "zscore": 2.02,
-      "reason": "spike"
-    },
-    {
-      "term": "CPEC",
-      "mentions_now": 3,
-      "baseline_avg": 1.4,
-      "zscore": 2.0,
-      "reason": "spike"
-    },
-    {
-      "term": "Reports",
-      "mentions_now": 3,
-      "baseline_avg": 1.75,
-      "zscore": 1.89,
-      "reason": "spike"
-    },
-    {
-      "term": "Rain",
-      "mentions_now": 6,
-      "baseline_avg": 3.54,
-      "zscore": 1.84,
+      "baseline_avg": 3.38,
+      "zscore": 2.58,
       "reason": "spike"
     }
   ],
   "areas": {
     "Punjab": {
-      "mentions": 56,
-      "sentiment": -0.158,
+      "mentions": 60,
+      "sentiment": -0.15,
       "top_terms": [
         "India",
-        "Border",
-        "Govt",
-        "Pakistani",
-        "Ferozepur"
+        "Programme",
+        "Statue Raja Porus",
+        "Who Countered Alexander",
+        "Rises Pakistan"
       ]
     },
     "Sindh": {
-      "mentions": 36,
-      "sentiment": -0.077,
+      "mentions": 34,
+      "sentiment": 0.052,
       "top_terms": [
-        "Open Trials",
-        "Women",
-        "Sindh Will Never Die",
-        "Shaikh Ayaz",
-        "Poet Resistance"
+        "Karachi",
+        "Bilawal",
+        "Provinces Debate",
+        "PTI Concerns",
+        "Rising Poverty"
       ]
     },
     "Khyber Pakhtunkhwa": {
-      "mentions": 6,
-      "sentiment": -0.091,
+      "mentions": 10,
+      "sentiment": -0.058,
       "top_terms": [
-        "People",
-        "Senate",
-        "Five",
-        "No Issue",
-        "Creating Provinces"
+        "Patients",
+        "Attacks",
+        "Police",
+        "How Many Personnel Have",
+        "Martyred So Far"
       ]
     },
     "Balochistan": {
-      "mentions": 30,
-      "sentiment": -0.069,
+      "mentions": 34,
+      "sentiment": -0.028,
       "top_terms": [
-        "Report",
-        "Reko Diq Beyond",
-        "Rethinking Pakistan",
-        "Strategy Balochistan",
-        "Severe"
+        "India",
+        "Reko Diq",
+        "Terrorists",
+        "Expo",
+        "Ahmed Sharif Chaudhry"
       ]
     },
     "Gilgit-Baltistan": {
-      "mentions": 6,
-      "sentiment": 0.032,
+      "mentions": 3,
+      "sentiment": 0.031,
       "top_terms": [
         "Gilgit",
         "Baltistan",
         "Severe",
-        "Heavy",
-        "Baltistan CM Orders Immediate"
+        "Snowfall",
+        "Rain"
       ]
     },
     "Azad Kashmir": {
-      "mentions": 3,
-      "sentiment": 0.043,
+      "mentions": 4,
+      "sentiment": 0.0,
       "top_terms": [
+        "Internet Returns",
+        "Azad Kashmir Three",
+        "Month Blackout",
         "Azad Kashmir Launches Electric",
-        "Bus Service",
-        "Another Major City",
-        "Heavy",
-        "Kashmir Express"
+        "Bus Service"
       ]
     },
     "Islamabad": {
-      "mentions": 33,
-      "sentiment": 0.152,
+      "mentions": 28,
+      "sentiment": 0.01,
       "top_terms": [
-        "ISLAMABAD",
-        "Busiest Airport",
-        "Karachi",
-        "Chief Justice",
+        "Tour",
+        "Epaper",
+        "December",
+        "Islamabad Highlights",
         "Oman"
       ]
     }
@@ -300,88 +279,88 @@
   "source_breakdown": [
     {
       "domain": "UrduPoint",
-      "count": 52
-    },
-    {
-      "domain": "Times of Islamabad",
-      "count": 24
+      "count": 77
     },
     {
       "domain": "Dawn",
-      "count": 23
+      "count": 22
     },
     {
-      "domain": "Daily Independent",
-      "count": 19
+      "domain": "Times of Islamabad",
+      "count": 17
     },
     {
       "domain": "The Express Tribune",
-      "count": 14
-    },
-    {
-      "domain": "The Nation (Pakistan )",
-      "count": 13
+      "count": 15
     },
     {
       "domain": "Arab News PK",
-      "count": 10
+      "count": 13
     },
     {
-      "domain": "Business Recorder",
-      "count": 8
-    },
-    {
-      "domain": "Howl.link",
-      "count": 7
-    },
-    {
-      "domain": "Daily Pakistan",
-      "count": 7
-    },
-    {
-      "domain": "ProPakistani",
-      "count": 6
-    },
-    {
-      "domain": "Minute Mirror",
-      "count": 6
-    },
-    {
-      "domain": "The News Pakistan",
-      "count": 6
-    },
-    {
-      "domain": "The Friday Times",
-      "count": 5
-    },
-    {
-      "domain": "Balochistan Pulse",
-      "count": 5
-    },
-    {
-      "domain": "Pakistan Connect",
-      "count": 5
-    },
-    {
-      "domain": "samaa tv",
-      "count": 5
-    },
-    {
-      "domain": "Islamabad Post",
-      "count": 5
+      "domain": "The Nation (Pakistan )",
+      "count": 12
     },
     {
       "domain": "Pakistan Today",
+      "count": 10
+    },
+    {
+      "domain": "ProPakistani",
+      "count": 9
+    },
+    {
+      "domain": "Balochistan Pulse",
+      "count": 8
+    },
+    {
+      "domain": "Business Recorder",
+      "count": 7
+    },
+    {
+      "domain": "The Friday Times",
+      "count": 7
+    },
+    {
+      "domain": "Daily Independent",
+      "count": 7
+    },
+    {
+      "domain": "www.dailyindependent.com.pk",
+      "count": 6
+    },
+    {
+      "domain": "24 News HD",
       "count": 5
     },
     {
-      "domain": "Aaj TV",
+      "domain": "Yeni Safak English",
       "count": 4
+    },
+    {
+      "domain": "Pakistan Observer",
+      "count": 4
+    },
+    {
+      "domain": "Daily Pakistan",
+      "count": 4
+    },
+    {
+      "domain": "Dunya News",
+      "count": 4
+    },
+    {
+      "domain": "Islamabad Post",
+      "count": 4
+    },
+    {
+      "domain": "Aaj TV",
+      "count": 3
     }
   ],
   "run_stats": {
-    "articles_fetched": 368,
-    "raw_articles_before_dedup": 459,
+    "articles_fetched": 366,
+    "raw_articles_before_dedup": 504,
     "errors": []
   },
   "methodology_note": "Article tone (not necessarily public mood) is scored automatically from headlines using a lexicon-based model tuned for this region's news idiom. Province-level figures depend on province names appearing in coverage and are best-effort, not exhaustive. Near-duplicate coverage of the same story (many outlets running one wire story near-verbatim) is merged into a single entry before mood/mention figures are computed, so one heavily republished story doesn't count as if that many separate things happened - the Search/By-area drilldowns note how many outlets carried a merged story. A headline reporting security forces killing/eliminating terrorists or militants is scored as a successful operation (neutral-to-positive), not automatically negative just because those words appear - unless the same headline also reports a security-personnel or civilian casualty, which stays negative. Sources: GDELT + Google News (always-on, no key needed), Reddit (best-effort, may be unavailable), YouTube (only if a free API key is configured). X/Twitter and Instagram/Facebook are not included - neither offers a free public search API as of 2026. Coverage is restricted to Pakistani-based outlets (GDELT sourcecountry filter + Google News' Pakistan edition), so this reflects what is circulating in Pakistani media specifically. \"Tone toward India\" is a separate score computed only from the subset of that coverage which mentions India/Modi/New Delhi/Kashmir - it is not the same number as the region's general tone."
