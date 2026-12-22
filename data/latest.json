@@ -1,28 +1,38 @@
 {
-  "generated_at": "2026-12-21T20:44:43.516748+00:00",
-  "date": "2026-12-21",
+  "generated_at": "2026-12-22T05:23:58.898596+00:00",
+  "date": "2026-12-22",
   "region": "Jammu & Kashmir",
   "area_label": "district",
   "collection_window": "6hours",
   "overall_mood": {
-    "score": -0.014,
+    "score": 0.023,
     "label": "mixed / neutral",
-    "positive_pct": 29.8,
-    "neutral_pct": 42.0,
-    "negative_pct": 28.2,
-    "sample_size": 245
+    "positive_pct": 33.0,
+    "neutral_pct": 42.9,
+    "negative_pct": 24.2,
+    "sample_size": 273
   },
   "india_tone": null,
   "top_keywords": [
     {
       "term": "Jammu Kashmir",
-      "mentions": 13,
-      "sentiment": 0.11
+      "mentions": 10,
+      "sentiment": 0.158
     },
     {
       "term": "Centre",
-      "mentions": 9,
-      "sentiment": 0.192
+      "mentions": 8,
+      "sentiment": 0.14
+    },
+    {
+      "term": "Sonamarg",
+      "mentions": 5,
+      "sentiment": -0.387
+    },
+    {
+      "term": "Chillai Kalan",
+      "mentions": 5,
+      "sentiment": -0.078
     },
     {
       "term": "Five Years",
@@ -35,29 +45,39 @@
       "sentiment": 0.215
     },
     {
-      "term": "Qazi Touqeer",
-      "mentions": 5,
-      "sentiment": -0.291
-    },
-    {
-      "term": "Ladakh",
+      "term": "Mehbooba Mufti",
       "mentions": 4,
-      "sentiment": -0.199
+      "sentiment": -0.043
     },
     {
       "term": "Bigg Boss",
       "mentions": 4,
-      "sentiment": -0.306
+      "sentiment": -0.198
     },
     {
-      "term": "Sonamarg",
+      "term": "Ladakh",
       "mentions": 4,
-      "sentiment": -0.447
+      "sentiment": -0.089
     },
     {
-      "term": "Mehbooba Mufti",
-      "mentions": 4,
-      "sentiment": -0.173
+      "term": "Videos",
+      "mentions": 3,
+      "sentiment": -0.43
+    },
+    {
+      "term": "Qazi Touqeer",
+      "mentions": 3,
+      "sentiment": -0.264
+    },
+    {
+      "term": "Rain",
+      "mentions": 3,
+      "sentiment": -0.11
+    },
+    {
+      "term": "Bank",
+      "mentions": 3,
+      "sentiment": -0.181
     },
     {
       "term": "Women",
@@ -70,24 +90,9 @@
       "sentiment": 0.111
     },
     {
-      "term": "Police",
+      "term": "Snow",
       "mentions": 3,
-      "sentiment": -0.171
-    },
-    {
-      "term": "Death",
-      "mentions": 3,
-      "sentiment": -0.772
-    },
-    {
-      "term": "Rain",
-      "mentions": 3,
-      "sentiment": -0.257
-    },
-    {
-      "term": "Videos",
-      "mentions": 3,
-      "sentiment": -0.43
+      "sentiment": -0.291
     },
     {
       "term": "DC Rajouri",
@@ -95,81 +100,76 @@
       "sentiment": 0.12
     },
     {
-      "term": "Hyderabad",
+      "term": "Jammu Kashmir High Court",
       "mentions": 2,
-      "sentiment": 0.19
+      "sentiment": -0.181
     },
     {
-      "term": "Holiday Calendar",
+      "term": "Div Com Kashmir",
       "mentions": 2,
-      "sentiment": 0.548
+      "sentiment": -0.181
     },
     {
-      "term": "Protected Monuments",
+      "term": "Asim Riaz",
       "mentions": 2,
-      "sentiment": 0.44
-    },
-    {
-      "term": "College Principals",
-      "mentions": 2,
-      "sentiment": -0.137
+      "sentiment": -0.396
     }
   ],
   "emerging": [
     {
-      "term": "Qazi Touqeer",
+      "term": "Chillai Kalan",
       "mentions_now": 5,
-      "baseline_avg": 1.62,
-      "zscore": 4.85,
+      "baseline_avg": 2.67,
+      "zscore": 4.95,
+      "reason": "spike"
+    },
+    {
+      "term": "Bank",
+      "mentions_now": 3,
+      "baseline_avg": 1.4,
+      "zscore": 3.27,
       "reason": "spike"
     },
     {
       "term": "Videos",
       "mentions_now": 3,
-      "baseline_avg": 1,
-      "zscore": 4.0,
+      "baseline_avg": 1.2,
+      "zscore": 3.0,
       "reason": "spike"
     },
     {
       "term": "DC Rajouri",
       "mentions_now": 3,
-      "baseline_avg": 1,
-      "zscore": 4.0,
-      "reason": "spike"
-    },
-    {
-      "term": "Jammu Kashmir",
-      "mentions_now": 13,
-      "baseline_avg": 4.46,
-      "zscore": 3.87,
+      "baseline_avg": 1.29,
+      "zscore": 2.45,
       "reason": "spike"
     },
     {
       "term": "Mehbooba Mufti",
       "mentions_now": 4,
-      "baseline_avg": 1.56,
-      "zscore": 3.57,
+      "baseline_avg": 1.8,
+      "zscore": 2.25,
+      "reason": "spike"
+    },
+    {
+      "term": "Sonamarg",
+      "mentions_now": 5,
+      "baseline_avg": 2.15,
+      "zscore": 1.95,
       "reason": "spike"
     },
     {
       "term": "Centre",
-      "mentions_now": 9,
-      "baseline_avg": 2.67,
-      "zscore": 3.53,
+      "mentions_now": 8,
+      "baseline_avg": 3.33,
+      "zscore": 1.92,
       "reason": "spike"
     },
     {
       "term": "Women",
       "mentions_now": 3,
-      "baseline_avg": 1.45,
-      "zscore": 2.36,
-      "reason": "spike"
-    },
-    {
-      "term": "Crore",
-      "mentions_now": 5,
-      "baseline_avg": 1.8,
-      "zscore": 2.0,
+      "baseline_avg": 1.55,
+      "zscore": 1.86,
       "reason": "spike"
     },
     {
@@ -182,57 +182,58 @@
   ],
   "areas": {
     "Anantnag": {
-      "mentions": 5,
-      "sentiment": -0.267,
+      "mentions": 6,
+      "sentiment": -0.099,
       "top_terms": [
+        "DC Anantnag",
         "Gold Rate Today",
         "Carpenter",
-        "Two Budgam Carpenters Die",
-        "Suffocation Anantnag",
-        "Rented Room"
+        "Police",
+        "Two Budgam Carpenters Die"
       ]
     },
     "Bandipora": {
-      "mentions": 7,
-      "sentiment": 0.008,
+      "mentions": 8,
+      "sentiment": 0.045,
       "top_terms": [
-        "DGP Nalin Prabhat Orders",
-        "Attachment",
+        "DC Bandipora",
+        "Nalin Prabhat Approves Attachment",
         "Kanals",
         "Land Linked",
-        "Four Bandipora Terror Accused"
+        "Bandipora Terror Accused"
       ]
     },
     "Baramulla": {
-      "mentions": 6,
-      "sentiment": -0.025,
+      "mentions": 8,
+      "sentiment": -0.056,
       "top_terms": [
+        "Waterlogging",
+        "Baramulla Degree College",
+        "Kanispora",
         "Search Launched",
-        "River Jhelum",
-        "Baramulla Man Missing Since",
-        "December",
-        "Safia Sajad Baramulla"
+        "River Jhelum"
       ]
     },
     "Budgam": {
       "mentions": 4,
-      "sentiment": -0.175,
+      "sentiment": -0.32,
       "top_terms": [
+        "Anjuman",
+        "Sharie Shian Mourns Demise",
+        "Syed Mohammad Mosavi",
         "Two Budgam Carpenters Die",
-        "Suffocation Anantnag",
-        "Rented Room",
-        "Public",
-        "Panchayats"
+        "Suffocation Anantnag"
       ]
     },
     "Ganderbal": {
-      "mentions": 1,
-      "sentiment": 0.718,
+      "mentions": 3,
+      "sentiment": 0.346,
       "top_terms": [
-        "Rare Baby Musk Deer",
-        "Rescued",
-        "Safely Relocated",
-        "Dachigam National Park"
+        "Sonamarg",
+        "Ganderbal Administration Advises Against",
+        "Unnecessary Travel Snow",
+        "Rain",
+        "Fresh"
       ]
     },
     "Kulgam": {
@@ -241,96 +242,88 @@
       "top_terms": []
     },
     "Kupwara": {
-      "mentions": 6,
-      "sentiment": -0.316,
+      "mentions": 5,
+      "sentiment": -0.317,
       "top_terms": [
-        "Chillai Kalan Begins",
-        "Fresh Snowfall Kupwara",
-        "Higher Reaches",
-        "Govt",
-        "Woman"
+        "Javid Mir Seeks Reconsideration",
+        "Doctors",
+        "Attachment",
+        "Gurez",
+        "Chillai Kalan Begins"
       ]
     },
     "Pulwama": {
-      "mentions": 6,
-      "sentiment": 0.251,
+      "mentions": 9,
+      "sentiment": 0.202,
       "top_terms": [
-        "KVK Pulwama Facilitates Establishment",
-        "Vermicompost Unit",
-        "Promotes Rural Entrepreneurship",
         "Coaching Centres",
-        "Wanwun"
+        "DC Pulwama",
+        "Comply",
+        "Days",
+        "Face Closure"
       ]
     },
     "Shopian": {
       "mentions": 3,
       "sentiment": 0.145,
       "top_terms": [
-        "Wildlife SoS",
-        "Fourth Day",
         "Good Governance Week",
-        "Vibrant Public Participation",
-        "Villages"
+        "Wildlife SoS"
       ]
     },
     "Srinagar": {
-      "mentions": 17,
-      "sentiment": 0.032,
+      "mentions": 20,
+      "sentiment": 0.081,
       "top_terms": [
-        "Jammu Kashmir Govt Approves",
         "Nuclear Medicine",
-        "Radiation Oncology Department",
-        "GMC Srinagar",
-        "Digdool"
+        "Centre Redraws Protected Area",
+        "Map Jammu",
+        "Ladakh Uttarakhand",
+        "Check Full List"
       ]
     },
     "Doda": {
-      "mentions": 0,
-      "sentiment": null,
+      "mentions": 1,
+      "sentiment": 0.0,
       "top_terms": []
     },
     "Jammu": {
-      "mentions": 75,
-      "sentiment": 0.024,
+      "mentions": 78,
+      "sentiment": 0.066,
       "top_terms": [
         "Jammu Kashmir",
         "Centre",
+        "Sonamarg",
         "Five Years",
-        "Crore",
-        "Hyderabad"
+        "Crore"
       ]
     },
     "Kathua": {
-      "mentions": 4,
-      "sentiment": 0.015,
+      "mentions": 2,
+      "sentiment": -0.397,
       "top_terms": [
         "Kathua Police Nab Drug",
         "Smuggler",
-        "Kg Heroin",
-        "Centre",
-        "Excellence"
+        "Kg Heroin"
       ]
     },
     "Kishtwar": {
-      "mentions": 4,
-      "sentiment": -0.036,
+      "mentions": 2,
+      "sentiment": 0.148,
       "top_terms": [
-        "ACS PDD",
-        "Hydro Power Projects",
         "DDC Kishtwar",
-        "Annual District Statistical Handbook",
-        "Weak"
+        "Annual District Statistical Handbook"
       ]
     },
     "Poonch": {
-      "mentions": 5,
-      "sentiment": -0.169,
+      "mentions": 6,
+      "sentiment": -0.054,
       "top_terms": [
-        "Seven Injured",
-        "Road Accident",
-        "Unidentified Person Apprehended",
-        "Security Forces Along LoC",
-        "Ks Poonch"
+        "Seven",
+        "Poonch Police Arrest Absconder",
+        "Nine Years",
+        "Assault Case",
+        "Battalion NDRF Conducts School"
       ]
     },
     "Rajouri": {
@@ -345,8 +338,8 @@
       ]
     },
     "Ramban": {
-      "mentions": 3,
-      "sentiment": -0.053,
+      "mentions": 2,
+      "sentiment": 0.159,
       "top_terms": [
         "Banihal",
         "Power Minister",
@@ -386,12 +379,17 @@
     }
   },
   "sources_used": [
+    "gdelt",
     "google_news"
   ],
   "source_breakdown": [
     {
       "domain": "Kashmir Life",
-      "count": 47
+      "count": 48
+    },
+    {
+      "domain": "Daily Excelsior",
+      "count": 26
     },
     {
       "domain": "Greater Kashmir",
@@ -399,46 +397,42 @@
     },
     {
       "domain": "Jammu Links News",
-      "count": 13
+      "count": 15
     },
     {
-      "domain": "Daily Excelsior",
+      "domain": "Brighter Kashmir",
       "count": 12
     },
     {
-      "domain": "Rising Kashmir",
-      "count": 11
-    },
-    {
-      "domain": "KNS – Kashmir News Service",
+      "domain": "Kashmir Observer",
       "count": 9
     },
     {
-      "domain": "Kashmir Observer",
-      "count": 7
+      "domain": "Rising Kashmir",
+      "count": 8
+    },
+    {
+      "domain": "KNS – Kashmir News Service",
+      "count": 8
+    },
+    {
+      "domain": "The Kashmir Horizon",
+      "count": 6
+    },
+    {
+      "domain": "The Global Kashmir",
+      "count": 6
     },
     {
       "domain": "thekashmirimages.com",
-      "count": 7
+      "count": 6
     },
     {
       "domain": "Kashmir Independent Media Service",
       "count": 6
     },
     {
-      "domain": "Brighter Kashmir",
-      "count": 5
-    },
-    {
-      "domain": "The Global Kashmir",
-      "count": 4
-    },
-    {
-      "domain": "NDTV",
-      "count": 4
-    },
-    {
-      "domain": "ETV Bharat",
+      "domain": "Hindustan Times",
       "count": 4
     },
     {
@@ -446,33 +440,33 @@
       "count": 4
     },
     {
-      "domain": "The Kashmir Horizon",
-      "count": 4
-    },
-    {
-      "domain": "Hindustan Times",
-      "count": 4
-    },
-    {
-      "domain": "BCCI",
+      "domain": "The Hindu",
       "count": 3
     },
     {
-      "domain": "JK News Today",
+      "domain": "ETV Bharat",
+      "count": 3
+    },
+    {
+      "domain": "Facebook",
+      "count": 3
+    },
+    {
+      "domain": "NDTV",
+      "count": 3
+    },
+    {
+      "domain": "Scoop News",
       "count": 3
     },
     {
       "domain": "Kashmir News Observer",
       "count": 3
-    },
-    {
-      "domain": "Only Kashmir",
-      "count": 3
     }
   ],
   "run_stats": {
-    "articles_fetched": 245,
-    "raw_articles_before_dedup": 393,
+    "articles_fetched": 273,
+    "raw_articles_before_dedup": 401,
     "errors": []
   },
   "methodology_note": "Article tone (not necessarily public mood) is scored automatically from headlines using a lexicon-based model tuned for this region's news idiom. District-level figures depend on district names appearing in coverage and are best-effort, not exhaustive. Near-duplicate coverage of the same story (many outlets running one wire story near-verbatim) is merged into a single entry before mood/mention figures are computed, so one heavily republished story doesn't count as if that many separate things happened - the Search/By-area drilldowns note how many outlets carried a merged story. A headline reporting security forces killing/eliminating terrorists or militants is scored as a successful operation (neutral-to-positive), not automatically negative just because those words appear - unless the same headline also reports a security-personnel or civilian casualty, which stays negative. Sources: GDELT + Google News (always-on, no key needed), Reddit (best-effort, may be unavailable), YouTube (only if a free API key is configured). X/Twitter and Instagram/Facebook are not included - neither offers a free public search API as of 2026."
