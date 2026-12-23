@@ -1,88 +1,73 @@
 {
-  "generated_at": "2026-12-23T15:28:05.740534+00:00",
+  "generated_at": "2026-12-23T21:01:27.197338+00:00",
   "date": "2026-12-23",
   "region": "Jammu & Kashmir",
   "area_label": "district",
   "collection_window": "6hours",
   "overall_mood": {
-    "score": 0.012,
+    "score": -0.021,
     "label": "mixed / neutral",
-    "positive_pct": 33.6,
-    "neutral_pct": 42.4,
-    "negative_pct": 24.1,
-    "sample_size": 295
+    "positive_pct": 28.7,
+    "neutral_pct": 43.7,
+    "negative_pct": 27.6,
+    "sample_size": 286
   },
   "india_tone": null,
   "top_keywords": [
     {
       "term": "Jammu Kashmir",
-      "mentions": 10,
-      "sentiment": -0.068
+      "mentions": 13,
+      "sentiment": -0.106
     },
     {
       "term": "Centre",
-      "mentions": 7,
-      "sentiment": 0.073
+      "mentions": 8,
+      "sentiment": -0.195
+    },
+    {
+      "term": "December",
+      "mentions": 6,
+      "sentiment": -0.075
     },
     {
       "term": "Ladakh",
       "mentions": 5,
-      "sentiment": 0.051
-    },
-    {
-      "term": "Heavy Snowfall",
-      "mentions": 4,
-      "sentiment": -0.127
+      "sentiment": 0.002
     },
     {
       "term": "Lakh",
       "mentions": 4,
-      "sentiment": 0.421
+      "sentiment": -0.05
     },
     {
-      "term": "Jammu Kashmir Records",
-      "mentions": 3,
-      "sentiment": -0.134
+      "term": "Heavy Snowfall",
+      "mentions": 4,
+      "sentiment": -0.167
     },
     {
-      "term": "Five Years",
-      "mentions": 3,
+      "term": "Delhi",
+      "mentions": 4,
       "sentiment": 0.0
     },
     {
-      "term": "Govt",
+      "term": "MLAs",
       "mentions": 3,
-      "sentiment": 0.421
-    },
-    {
-      "term": "December",
-      "mentions": 3,
-      "sentiment": 0.0
-    },
-    {
-      "term": "Bank",
-      "mentions": 3,
-      "sentiment": -0.19
-    },
-    {
-      "term": "Year",
-      "mentions": 3,
-      "sentiment": 0.13
+      "sentiment": 0.25
     },
     {
       "term": "Vande Bharat",
       "mentions": 3,
-      "sentiment": 0.145
+      "sentiment": 0.128
     },
     {
-      "term": "Delhi",
+      "term": "Assembly",
       "mentions": 3,
-      "sentiment": 0.099
+      "sentiment": -0.115
     },
     {
-      "term": "DC Shopian",
+      "term": "Good Governance Week",
       "mentions": 3,
-      "sentiment": 0.291
+      "sentiment": 0.462
     },
     {
       "term": "Snowfall",
@@ -90,75 +75,90 @@
       "sentiment": 0.12
     },
     {
-      "term": "India",
-      "mentions": 3,
-      "sentiment": 0.062
-    },
-    {
-      "term": "Good Governance Week",
-      "mentions": 3,
-      "sentiment": 0.426
-    },
-    {
-      "term": "Foreigners",
-      "mentions": 2,
-      "sentiment": 0.22
-    },
-    {
-      "term": "Villages",
+      "term": "Five Years",
       "mentions": 2,
       "sentiment": 0.0
     },
     {
-      "term": "Jammu Kashmir High Court",
+      "term": "Crore",
       "mentions": 2,
-      "sentiment": -0.43
+      "sentiment": 0.028
+    },
+    {
+      "term": "Months",
+      "mentions": 2,
+      "sentiment": -0.16
+    },
+    {
+      "term": "Jammu Kashmir Records",
+      "mentions": 2,
+      "sentiment": -0.201
+    },
+    {
+      "term": "Anganwadi Centres",
+      "mentions": 2,
+      "sentiment": -0.148
+    },
+    {
+      "term": "Jammu Kashmir Has",
+      "mentions": 2,
+      "sentiment": 0.0
+    },
+    {
+      "term": "Anti",
+      "mentions": 2,
+      "sentiment": -0.148
+    },
+    {
+      "term": "Centre Releases Rs",
+      "mentions": 2,
+      "sentiment": 0.0
     }
   ],
   "emerging": [
     {
-      "term": "Jammu Kashmir Records",
-      "mentions_now": 3,
-      "baseline_avg": 1.5,
-      "zscore": 3.0,
-      "reason": "spike"
-    },
-    {
-      "term": "Year",
-      "mentions_now": 3,
-      "baseline_avg": 1.5,
-      "zscore": 3.0,
+      "term": "December",
+      "mentions_now": 6,
+      "baseline_avg": 2.79,
+      "zscore": 3.17,
       "reason": "spike"
     },
     {
       "term": "Lakh",
       "mentions_now": 4,
-      "baseline_avg": 1.75,
-      "zscore": 2.71,
+      "baseline_avg": 1.83,
+      "zscore": 2.2,
+      "reason": "spike"
+    },
+    {
+      "term": "Good Governance Week",
+      "mentions_now": 3,
+      "baseline_avg": 1.57,
+      "zscore": 1.96,
       "reason": "spike"
     }
   ],
   "areas": {
     "Anantnag": {
-      "mentions": 15,
-      "sentiment": -0.37,
+      "mentions": 17,
+      "sentiment": -0.375,
       "top_terms": [
         "Videos",
         "DC Anantnag",
-        "Jammu Kashmir High Court",
-        "Upholds Eviction",
-        "Occupants"
+        "Crime Branch Jammu Chargesheets",
+        "Anantnag Man",
+        "Lakh Job Fraud Case"
       ]
     },
     "Bandipora": {
-      "mentions": 2,
-      "sentiment": 0.324,
+      "mentions": 6,
+      "sentiment": 0.225,
       "top_terms": [
         "DC Bandipora",
-        "Semi Ring Road Phase",
-        "Good Governance Week",
-        "Grievance Redressal Camps",
-        "Village"
+        "KVK Bandipora",
+        "Kisan Diwas",
+        "Career Guidance",
+        "Interaction"
       ]
     },
     "Baramulla": {
@@ -173,182 +173,183 @@
       ]
     },
     "Budgam": {
-      "mentions": 4,
-      "sentiment": -0.058,
+      "mentions": 3,
+      "sentiment": 0.295,
       "top_terms": [
-        "Dog Bite Cases Reported",
-        "Six Years",
+        "Grassroots Outreach",
+        "Sixth Day",
+        "Good Governance Week",
         "DC Budgam Chairs",
-        "District",
-        "Level NCORD Meeting"
+        "District"
       ]
     },
     "Ganderbal": {
-      "mentions": 4,
-      "sentiment": -0.283,
+      "mentions": 5,
+      "sentiment": -0.138,
       "top_terms": [
         "Worker Dies",
         "Another Critical Suspected",
         "Suffocation",
-        "Weapon",
-        "Snatching Bid Foiled"
+        "Workshop",
+        "Good Governance Practices"
       ]
     },
     "Kulgam": {
-      "mentions": 5,
-      "sentiment": -0.097,
+      "mentions": 4,
+      "sentiment": -0.121,
       "top_terms": [
-        "DC Kulgam",
-        "District Vision Document",
         "Kulgam Police Takes Anti",
         "Awareness Initiative Dh",
-        "Pora"
+        "Pora",
+        "Stresses Collective Responsibility",
+        "Combating Drug Menace"
       ]
     },
     "Kupwara": {
-      "mentions": 6,
-      "sentiment": -0.563,
+      "mentions": 5,
+      "sentiment": -0.425,
       "top_terms": [
-        "Soldier",
-        "Villages",
-        "Handwara Tehsil",
-        "Kupwara District",
-        "Jammu Kashmir"
+        "Mysterious Death",
+        "Kupwara Youth",
+        "Gujarat",
+        "Unit Appeals",
+        "CM Omar Abdullah"
       ]
     },
     "Pulwama": {
-      "mentions": 6,
-      "sentiment": 0.273,
+      "mentions": 3,
+      "sentiment": 0.017,
       "top_terms": [
-        "AIIMS",
-        "MY Bharat Pulwama Celebrates",
-        "Kisan Diwas",
-        "Collaboration",
-        "KVK Pulwama"
+        "Woman Entrepreneur Sets Up",
+        "First",
+        "Ewe Sheep Farm Under",
+        "MLA Para",
+        "AIIMS"
       ]
     },
     "Shopian": {
-      "mentions": 5,
-      "sentiment": 0.155,
+      "mentions": 3,
+      "sentiment": 0.178,
       "top_terms": [
-        "DC Shopian",
         "Shopian Admin",
         "Project FAROGH",
+        "DC Shopian",
         "Samaveshi Niti Sankalp",
         "NMBA"
       ]
     },
     "Srinagar": {
-      "mentions": 18,
-      "sentiment": 0.057,
+      "mentions": 20,
+      "sentiment": 0.037,
       "top_terms": [
-        "Kashmir Waqf Board Announces",
-        "Plans",
-        "Cancer Hospital",
-        "Medical College",
-        "Man Found Dead"
+        "Vande Bharat",
+        "Check",
+        "PSK Srinagar",
+        "Batamaloo",
+        "DC Srinagar"
       ]
     },
     "Doda": {
-      "mentions": 6,
-      "sentiment": -0.198,
+      "mentions": 7,
+      "sentiment": -0.272,
       "top_terms": [
+        "Madrasa Caretaker Arrested",
+        "Alleged Sexual Assault",
         "Year",
-        "Old Man Dies",
-        "Electrocution Doda",
         "Paneer",
-        "DDC Doda"
+        "Chief Electoral Officer"
       ]
     },
     "Jammu": {
-      "mentions": 71,
-      "sentiment": 0.012,
+      "mentions": 77,
+      "sentiment": -0.071,
       "top_terms": [
         "Jammu Kashmir",
-        "Lakh",
-        "Jammu Kashmir Records",
         "Centre",
-        "Ladakh"
+        "Lakh",
+        "Five Years",
+        "Months"
       ]
     },
     "Kathua": {
-      "mentions": 10,
-      "sentiment": 0.148,
+      "mentions": 8,
+      "sentiment": 0.189,
       "top_terms": [
         "Ks Kathua",
-        "CM Omar",
-        "CM Omar Abdullah Launches",
-        "Crore Development Projects",
-        "CM Omar Calls"
+        "CM Omar Pushes",
+        "Accelerated Development",
+        "Improved Service Delivery",
+        "Search Operation Launched Following"
       ]
     },
     "Kishtwar": {
-      "mentions": 4,
-      "sentiment": -0.055,
+      "mentions": 5,
+      "sentiment": -0.051,
       "top_terms": [
-        "District",
-        "Good Governance Week",
-        "SHD Kishtwar",
-        "Capacity Building",
-        "Awareness Camp"
+        "White Knight Corps Chief",
+        "Reviews Security",
+        "Orders Intensified Counter",
+        "Terror Ops",
+        "PRESS RELEASE ALERT"
       ]
     },
     "Poonch": {
       "mentions": 4,
-      "sentiment": 0.209,
+      "sentiment": 0.163,
       "top_terms": [
-        "Inclement",
-        "DLIC Poonch",
-        "Mission YUVA",
-        "AJK Official Special",
-        "Development Package Planned"
+        "Man Apprehended Near LoC",
+        "Mankote Sector",
+        "Second Such Incident",
+        "Two Days",
+        "Inclement"
       ]
     },
     "Rajouri": {
-      "mentions": 3,
-      "sentiment": 0.245,
+      "mentions": 4,
+      "sentiment": 0.184,
       "top_terms": [
         "Inclement",
         "Dense",
-        "DC Rajouri",
-        "Adobe Creative",
-        "AI Digital Skills Programme"
+        "Public",
+        "Rajouri Five",
+        "Year Action Plan"
       ]
     },
     "Ramban": {
-      "mentions": 3,
-      "sentiment": -0.013,
+      "mentions": 4,
+      "sentiment": -0.209,
       "top_terms": [
-        "Poetry",
-        "Culture",
-        "Creativity Under One Roof",
-        "DC Ramban Mohammad Alyas",
-        "Khan Addresses"
+        "DC Ramban",
+        "Palampur",
+        "CEO Ramban",
+        "DDC Ramban",
+        "Ramsoo"
       ]
     },
     "Reasi": {
       "mentions": 1,
-      "sentiment": 0.612,
-      "top_terms": [
-        "Good Governance Week"
-      ]
+      "sentiment": -0.758,
+      "top_terms": []
     },
     "Samba": {
-      "mentions": 4,
-      "sentiment": 0.179,
+      "mentions": 5,
+      "sentiment": 0.012,
       "top_terms": [
         "Govt Appoints",
         "Officers Executive Magistrates",
         "CM Omar Abdullah Visits",
-        "Review Developmental Progress"
+        "Review Developmental Progress",
+        "Block Diwas"
       ]
     },
     "Udhampur": {
-      "mentions": 1,
-      "sentiment": 0.0,
+      "mentions": 2,
+      "sentiment": 0.026,
       "top_terms": [
-        "JKBOSE",
-        "JKSQAAF"
+        "Prosecution",
+        "Mahore",
+        "DDC Udhampur",
+        "Ghordi"
       ]
     }
   },
@@ -358,88 +359,88 @@
   "source_breakdown": [
     {
       "domain": "Kashmir Life",
-      "count": 50
-    },
-    {
-      "domain": "Daily Excelsior",
-      "count": 27
+      "count": 54
     },
     {
       "domain": "Greater Kashmir",
-      "count": 24
+      "count": 23
     },
     {
       "domain": "Jammu Links News",
+      "count": 20
+    },
+    {
+      "domain": "Daily Excelsior",
       "count": 17
     },
     {
-      "domain": "Rising Kashmir",
-      "count": 13
-    },
-    {
       "domain": "Kashmir Observer",
-      "count": 12
+      "count": 11
     },
     {
-      "domain": "The Kashmir Images Newspaper",
+      "domain": "Rising Kashmir",
+      "count": 10
+    },
+    {
+      "domain": "KNS – Kashmir News Service",
+      "count": 9
+    },
+    {
+      "domain": "Kashmir Convener",
       "count": 8
     },
     {
       "domain": "Kashmir News Observer",
-      "count": 8
+      "count": 7
     },
     {
-      "domain": "KNS – Kashmir News Service",
+      "domain": "Kashmir Indepth",
+      "count": 7
+    },
+    {
+      "domain": "Kashmir Independent Media Service",
+      "count": 7
+    },
+    {
+      "domain": "5 Dariya News",
+      "count": 7
+    },
+    {
+      "domain": "News On AIR",
+      "count": 6
+    },
+    {
+      "domain": "thekashmirimages.com",
+      "count": 6
+    },
+    {
+      "domain": "AIMA Media",
       "count": 6
     },
     {
       "domain": "Brighter Kashmir",
-      "count": 6
-    },
-    {
-      "domain": "News On AIR",
       "count": 5
     },
     {
-      "domain": "The Global Kashmir",
-      "count": 5
-    },
-    {
-      "domain": "AIMA Media",
-      "count": 5
-    },
-    {
-      "domain": "Kashmir Convener",
-      "count": 5
-    },
-    {
-      "domain": "Kashmir Independent Media Service",
-      "count": 5
-    },
-    {
-      "domain": "thekashmirimages.com",
+      "domain": "The Economic Times",
       "count": 4
     },
     {
-      "domain": "ETV Bharat",
+      "domain": "Only Kashmir",
+      "count": 4
+    },
+    {
+      "domain": "Cricbuzz",
       "count": 3
     },
     {
-      "domain": "The Chenab Times",
-      "count": 3
-    },
-    {
-      "domain": "The Tribune",
-      "count": 3
-    },
-    {
-      "domain": "Hindustan Times",
+      "domain": "The Global Kashmir",
       "count": 3
     }
   ],
   "run_stats": {
-    "articles_fetched": 295,
-    "raw_articles_before_dedup": 398,
+    "articles_fetched": 286,
+    "raw_articles_before_dedup": 409,
     "errors": []
   },
   "methodology_note": "Article tone (not necessarily public mood) is scored automatically from headlines using a lexicon-based model tuned for this region's news idiom. District-level figures depend on district names appearing in coverage and are best-effort, not exhaustive. Near-duplicate coverage of the same story (many outlets running one wire story near-verbatim) is merged into a single entry before mood/mention figures are computed, so one heavily republished story doesn't count as if that many separate things happened - the Search/By-area drilldowns note how many outlets carried a merged story. A headline reporting security forces killing/eliminating terrorists or militants is scored as a successful operation (neutral-to-positive), not automatically negative just because those words appear - unless the same headline also reports a security-personnel or civilian casualty, which stays negative. Sources: GDELT + Google News (always-on, no key needed), Reddit (best-effort, may be unavailable), YouTube (only if a free API key is configured). X/Twitter and Instagram/Facebook are not included - neither offers a free public search API as of 2026."
