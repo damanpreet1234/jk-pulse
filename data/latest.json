@@ -1,38 +1,68 @@
 {
-  "generated_at": "2026-12-24T20:59:29.590335+00:00",
-  "date": "2026-12-24",
+  "generated_at": "2026-12-25T04:28:52.290057+00:00",
+  "date": "2026-12-25",
   "region": "Jammu & Kashmir",
   "area_label": "district",
   "collection_window": "6hours",
   "overall_mood": {
-    "score": -0.016,
+    "score": -0.024,
     "label": "mixed / neutral",
-    "positive_pct": 28.1,
-    "neutral_pct": 42.8,
-    "negative_pct": 29.1,
-    "sample_size": 292
+    "positive_pct": 25.3,
+    "neutral_pct": 47.3,
+    "negative_pct": 27.3,
+    "sample_size": 300
   },
   "india_tone": null,
   "top_keywords": [
     {
-      "term": "Jammu Kashmir",
-      "mentions": 14,
-      "sentiment": -0.102
+      "term": "Centre",
+      "mentions": 16,
+      "sentiment": -0.023
     },
     {
-      "term": "Centre",
-      "mentions": 14,
-      "sentiment": -0.076
+      "term": "Jammu Kashmir",
+      "mentions": 13,
+      "sentiment": -0.11
     },
     {
       "term": "December",
-      "mentions": 5,
-      "sentiment": -0.172
+      "mentions": 7,
+      "sentiment": -0.065
     },
     {
-      "term": "Good Governance Week",
-      "mentions": 5,
-      "sentiment": 0.488
+      "term": "Christmas",
+      "mentions": 4,
+      "sentiment": 0.212
+    },
+    {
+      "term": "Snowfall",
+      "mentions": 4,
+      "sentiment": 0.015
+    },
+    {
+      "term": "Heavy",
+      "mentions": 4,
+      "sentiment": 0.011
+    },
+    {
+      "term": "LoP Sunil Sharma",
+      "mentions": 3,
+      "sentiment": 0.2
+    },
+    {
+      "term": "Assembly",
+      "mentions": 3,
+      "sentiment": -0.026
+    },
+    {
+      "term": "Crore",
+      "mentions": 3,
+      "sentiment": 0.099
+    },
+    {
+      "term": "MLAs",
+      "mentions": 3,
+      "sentiment": 0.146
     },
     {
       "term": "Five Years",
@@ -40,24 +70,9 @@
       "sentiment": 0.083
     },
     {
-      "term": "Farooq Abdullah",
-      "mentions": 3,
-      "sentiment": 0.05
-    },
-    {
-      "term": "Crore",
-      "mentions": 3,
-      "sentiment": 0.226
-    },
-    {
-      "term": "MLAs",
-      "mentions": 3,
-      "sentiment": -0.046
-    },
-    {
       "term": "Nomination",
       "mentions": 3,
-      "sentiment": 0.0
+      "sentiment": 0.176
     },
     {
       "term": "Jammu Kashmir High Court",
@@ -65,24 +80,14 @@
       "sentiment": -0.124
     },
     {
-      "term": "Christmas",
+      "term": "Mission YUVA",
       "mentions": 3,
-      "sentiment": 0.471
+      "sentiment": 0.248
     },
     {
-      "term": "Snowfall",
+      "term": "Good Governance Week",
       "mentions": 3,
-      "sentiment": 0.075
-    },
-    {
-      "term": "CM Omar Abdullah",
-      "mentions": 3,
-      "sentiment": 0.139
-    },
-    {
-      "term": "District Vision Document",
-      "mentions": 3,
-      "sentiment": 0.25
+      "sentiment": 0.52
     },
     {
       "term": "Prashasan Gaon Ki Ore",
@@ -90,84 +95,58 @@
       "sentiment": -0.029
     },
     {
-      "term": "Three Years",
+      "term": "Qazi Touqeer",
       "mentions": 2,
-      "sentiment": 0.148
+      "sentiment": -0.191
     },
     {
-      "term": "Centre Releases Rs",
+      "term": "Dr Farooq Abdullah",
+      "mentions": 2,
+      "sentiment": -0.148
+    },
+    {
+      "term": "Fresh",
+      "mentions": 2,
+      "sentiment": 0.397
+    },
+    {
+      "term": "Muslim",
       "mentions": 2,
       "sentiment": 0.0
-    },
-    {
-      "term": "Jammu Kashmir DGP Orders",
-      "mentions": 2,
-      "sentiment": -0.285
-    },
-    {
-      "term": "Assembly",
-      "mentions": 2,
-      "sentiment": -0.038
-    },
-    {
-      "term": "AIIMS Awantipora",
-      "mentions": 2,
-      "sentiment": 0.201
     }
   ],
   "emerging": [
     {
-      "term": "Farooq Abdullah",
+      "term": "Mission YUVA",
       "mentions_now": 3,
-      "baseline_avg": 1.25,
-      "zscore": 4.04,
-      "reason": "spike"
-    },
-    {
-      "term": "Nomination",
-      "mentions_now": 3,
-      "baseline_avg": 1,
-      "zscore": 4.0,
-      "reason": "spike"
-    },
-    {
-      "term": "Good Governance Week",
-      "mentions_now": 5,
-      "baseline_avg": 1.93,
-      "zscore": 3.48,
-      "reason": "spike"
-    },
-    {
-      "term": "CM Omar Abdullah",
-      "mentions_now": 3,
-      "baseline_avg": 1.27,
-      "zscore": 2.8,
+      "baseline_avg": 1.43,
+      "zscore": 3.18,
       "reason": "spike"
     },
     {
       "term": "Centre",
-      "mentions_now": 14,
-      "baseline_avg": 6.14,
-      "zscore": 2.71,
+      "mentions_now": 16,
+      "baseline_avg": 7,
+      "zscore": 2.73,
       "reason": "spike"
     },
     {
-      "term": "Jammu Kashmir High Court",
-      "mentions_now": 3,
-      "baseline_avg": 1.93,
-      "zscore": 1.81,
+      "term": "Snowfall",
+      "mentions_now": 4,
+      "baseline_avg": 2.43,
+      "zscore": 2.16,
       "reason": "spike"
     }
   ],
   "areas": {
     "Anantnag": {
       "mentions": 7,
-      "sentiment": -0.231,
+      "sentiment": -0.212,
       "top_terms": [
+        "Gold Rate Today",
+        "Minister Altaf Kaloo",
         "Massive Fire Guts Anantnag",
         "DC Office Complex",
-        "Anantnag DC Office",
-        "Minister Altaf Kaloo",
         "Nisar Ahmad Mandoo"
       ]
     },
@@ -183,25 +162,25 @@
       ]
     },
     "Baramulla": {
-      "mentions": 5,
-      "sentiment": 0.09,
+      "mentions": 6,
+      "sentiment": 0.119,
       "top_terms": [
-        "Four Arrested",
-        "Bank ATM Break",
-        "Attempt",
+        "Baramulla Admin",
         "Search Continues",
-        "Jhelum"
+        "Jhelum",
+        "Missing Baramulla Man",
+        "Fourth Consecutive Day"
       ]
     },
     "Budgam": {
       "mentions": 4,
-      "sentiment": 0.062,
+      "sentiment": -0.048,
       "top_terms": [
+        "Dr Farooq Abdullah",
+        "Abdul Ahad Dar",
         "One Killed",
         "Another Critically Injured",
-        "Budgam Road Accident",
-        "DC Budgam",
-        "PDP Leadership Divided"
+        "Budgam Road Accident"
       ]
     },
     "Ganderbal": {
@@ -221,14 +200,14 @@
       "top_terms": []
     },
     "Kupwara": {
-      "mentions": 4,
-      "sentiment": -0.234,
+      "mentions": 3,
+      "sentiment": -0.017,
       "top_terms": [
         "Indian Army",
         "Agniveer",
-        "Soldier",
-        "Pioneer Bhubaneswar",
-        "Villages"
+        "Villages",
+        "Handwara Tehsil",
+        "Kupwara District"
       ]
     },
     "Pulwama": {
@@ -237,30 +216,30 @@
       "top_terms": []
     },
     "Shopian": {
-      "mentions": 4,
-      "sentiment": -0.011,
+      "mentions": 3,
+      "sentiment": -0.015,
       "top_terms": [
-        "DC Shopian",
-        "Samaveshi Niti Sankalp",
-        "NMBA",
-        "Early",
-        "Gujjar"
+        "Prashasan Gaon Ki Ore",
+        "Public Outreach",
+        "DLSA Shopian",
+        "Awareness Programme",
+        "Victims"
       ]
     },
     "Srinagar": {
-      "mentions": 19,
-      "sentiment": 0.048,
+      "mentions": 17,
+      "sentiment": -0.031,
       "top_terms": [
         "Routes",
-        "Key Hill Roads Shut",
-        "Airlifted Srinagar",
-        "Leh Corridor",
-        "IAF Airlifts"
+        "Heavy Snowfall Paralyzes Kashmir",
+        "Air Connectivity",
+        "All Flights",
+        "Srinagar Airport Cancelled"
       ]
     },
     "Doda": {
-      "mentions": 6,
-      "sentiment": -0.196,
+      "mentions": 5,
+      "sentiment": -0.092,
       "top_terms": [
         "Army Personnel Dies",
         "Nephew Injured",
@@ -270,41 +249,41 @@
       ]
     },
     "Jammu": {
-      "mentions": 68,
-      "sentiment": -0.062,
+      "mentions": 76,
+      "sentiment": -0.016,
       "top_terms": [
-        "Jammu Kashmir",
         "Centre",
+        "Jammu Kashmir",
         "Five Years",
         "Jammu Kashmir High Court",
         "Crore"
       ]
     },
     "Kathua": {
-      "mentions": 8,
-      "sentiment": 0.028,
+      "mentions": 4,
+      "sentiment": -0.06,
       "top_terms": [
-        "CM Omar Abdullah",
         "CM Omar Meets Delegations",
         "Assures Timely Action",
         "Public Demands",
-        "Search"
+        "Multiple",
+        "DC Kathua"
       ]
     },
     "Kishtwar": {
-      "mentions": 3,
-      "sentiment": -0.27,
+      "mentions": 4,
+      "sentiment": -0.06,
       "top_terms": [
+        "District Good Governance Index",
         "Kishtwar Minor Girl Death",
         "Case",
         "Court Orders Charges Against",
-        "Accused",
-        "Discharges Two Doctors"
+        "Accused"
       ]
     },
     "Poonch": {
       "mentions": 10,
-      "sentiment": -0.331,
+      "sentiment": -0.428,
       "top_terms": [
         "Jammu Kashmir DGP Orders",
         "Attachment Property",
@@ -314,56 +293,58 @@
       ]
     },
     "Rajouri": {
-      "mentions": 3,
-      "sentiment": -0.276,
+      "mentions": 4,
+      "sentiment": -0.045,
       "top_terms": [
         "PWD Executive Engineer",
-        "Adverse",
-        "DDC Rajouri"
+        "DLIC",
+        "Mission YUVA",
+        "Rajouri DDC",
+        "Adverse"
       ]
     },
     "Ramban": {
       "mentions": 5,
-      "sentiment": -0.075,
+      "sentiment": -0.13,
       "top_terms": [
-        "DC Ramban",
+        "Banihal",
+        "Rain",
         "Two Illegal Firearms Recovered",
         "During Search Operation",
-        "Ks Ramban",
-        "Ramban Police SOG Recover"
+        "Ks Ramban"
       ]
     },
     "Reasi": {
-      "mentions": 4,
-      "sentiment": 0.22,
+      "mentions": 3,
+      "sentiment": 0.147,
       "top_terms": [
         "DC Reasi",
-        "Good Governance Week",
         "Sanginis",
+        "Good Governance Week",
         "Applications",
         "Patnitop"
       ]
     },
     "Samba": {
       "mentions": 3,
-      "sentiment": 0.571,
+      "sentiment": 0.416,
       "top_terms": [
         "CM Omar Meets Delegations",
         "Assures Timely Action",
         "Public Demands",
-        "SSP Samba",
-        "Christmas"
+        "SSP SAMBA HOLDS MEETING",
+        "WITH HOTEL"
       ]
     },
     "Udhampur": {
-      "mentions": 6,
-      "sentiment": 0.083,
+      "mentions": 4,
+      "sentiment": 0.0,
       "top_terms": [
-        "Deputy Commissioner Udhampur Holds",
-        "Press Briefing",
-        "District Vision Document",
-        "Five",
-        "Year Action Plan"
+        "MLA Udhampur West",
+        "Director ULB Jammu",
+        "Lt Gen Pratik Sharma",
+        "Visits Zorawar Training Academy",
+        "Interacts NCC Cadets"
       ]
     }
   },
@@ -373,58 +354,58 @@
   "source_breakdown": [
     {
       "domain": "Kashmir Life",
-      "count": 57
-    },
-    {
-      "domain": "Greater Kashmir",
-      "count": 23
-    },
-    {
-      "domain": "Jammu Links News",
-      "count": 22
+      "count": 55
     },
     {
       "domain": "Daily Excelsior",
+      "count": 48
+    },
+    {
+      "domain": "Jammu Links News",
+      "count": 19
+    },
+    {
+      "domain": "Greater Kashmir",
       "count": 18
     },
     {
-      "domain": "Rising Kashmir",
-      "count": 14
-    },
-    {
-      "domain": "Kashmir Observer",
-      "count": 13
-    },
-    {
-      "domain": "The Global Kashmir",
-      "count": 10
-    },
-    {
-      "domain": "KNS – Kashmir News Service",
+      "domain": "5 Dariya News",
       "count": 9
     },
     {
-      "domain": "thekashmirimages.com",
+      "domain": "Rising Kashmir",
+      "count": 8
+    },
+    {
+      "domain": "The Global Kashmir",
+      "count": 8
+    },
+    {
+      "domain": "KNS – Kashmir News Service",
+      "count": 8
+    },
+    {
+      "domain": "Kashmir Observer",
       "count": 6
     },
     {
-      "domain": "5 Dariya News",
+      "domain": "Only Kashmir",
       "count": 6
     },
     {
       "domain": "Brighter Kashmir",
-      "count": 6
+      "count": 5
     },
     {
       "domain": "Kashmir Indepth",
       "count": 5
     },
     {
-      "domain": "Hindusthan Samachar English",
+      "domain": "The Kashmir Images Newspaper",
       "count": 5
     },
     {
-      "domain": "Kashmir Convener",
+      "domain": "Early Times",
       "count": 5
     },
     {
@@ -432,29 +413,29 @@
       "count": 4
     },
     {
+      "domain": "The Economic Times",
+      "count": 4
+    },
+    {
+      "domain": "Kashmir News Observer",
+      "count": 4
+    },
+    {
       "domain": "The Kashmir Horizon",
       "count": 4
     },
     {
-      "domain": "Only Kashmir",
+      "domain": "DD News",
       "count": 4
     },
     {
-      "domain": "Early Times",
+      "domain": "Kashmir Convener",
       "count": 4
-    },
-    {
-      "domain": "The Economic Times",
-      "count": 3
-    },
-    {
-      "domain": "ETV Bharat",
-      "count": 3
     }
   ],
   "run_stats": {
-    "articles_fetched": 292,
-    "raw_articles_before_dedup": 411,
+    "articles_fetched": 300,
+    "raw_articles_before_dedup": 414,
     "errors": []
   },
   "methodology_note": "Article tone (not necessarily public mood) is scored automatically from headlines using a lexicon-based model tuned for this region's news idiom. District-level figures depend on district names appearing in coverage and are best-effort, not exhaustive. Near-duplicate coverage of the same story (many outlets running one wire story near-verbatim) is merged into a single entry before mood/mention figures are computed, so one heavily republished story doesn't count as if that many separate things happened - the Search/By-area drilldowns note how many outlets carried a merged story. A headline reporting security forces killing/eliminating terrorists or militants is scored as a successful operation (neutral-to-positive), not automatically negative just because those words appear - unless the same headline also reports a security-personnel or civilian casualty, which stays negative. Sources: GDELT + Google News (always-on, no key needed), Reddit (best-effort, may be unavailable), YouTube (only if a free API key is configured). X/Twitter and Instagram/Facebook are not included - neither offers a free public search API as of 2026."
