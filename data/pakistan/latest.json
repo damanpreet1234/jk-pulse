@@ -1,211 +1,204 @@
 {
-  "generated_at": "2026-12-26T04:27:57.712433+00:00",
+  "generated_at": "2026-12-26T14:40:20.485870+00:00",
   "date": "2026-12-26",
   "region": "Pakistan",
   "area_label": "province",
   "collection_window": "6hours",
   "overall_mood": {
-    "score": -0.068,
+    "score": -0.092,
     "label": "mixed / neutral",
-    "positive_pct": 29.3,
-    "neutral_pct": 32.2,
-    "negative_pct": 38.4,
-    "sample_size": 276
+    "positive_pct": 26.2,
+    "neutral_pct": 34.6,
+    "negative_pct": 39.2,
+    "sample_size": 263
   },
   "india_tone": {
-    "score": -0.007,
+    "score": -0.085,
     "label": "mixed / neutral",
-    "positive_pct": 14.3,
-    "neutral_pct": 42.9,
-    "negative_pct": 42.9,
+    "positive_pct": 42.9,
+    "neutral_pct": 0.0,
+    "negative_pct": 57.1,
     "sample_size": 7
   },
   "top_keywords": [
     {
       "term": "Quaid",
-      "mentions": 14,
-      "sentiment": 0.226
-    },
-    {
-      "term": "Christmas",
-      "mentions": 9,
-      "sentiment": 0.395
-    },
-    {
-      "term": "Jinnah",
       "mentions": 7,
-      "sentiment": 0.164
+      "sentiment": 0.305
     },
     {
-      "term": "December",
-      "mentions": 7,
-      "sentiment": -0.04
+      "term": "Rain",
+      "mentions": 5,
+      "sentiment": 0.074
     },
     {
       "term": "Azam",
-      "mentions": 6,
-      "sentiment": 0.288
-    },
-    {
-      "term": "Birth Anniversary",
-      "mentions": 5,
-      "sentiment": 0.13
-    },
-    {
-      "term": "Gilgit",
-      "mentions": 5,
-      "sentiment": 0.148
-    },
-    {
-      "term": "Al Jazeera",
       "mentions": 4,
-      "sentiment": -0.312
-    },
-    {
-      "term": "Maryam Nawaz",
-      "mentions": 4,
-      "sentiment": 0.177
-    },
-    {
-      "term": "India",
-      "mentions": 3,
-      "sentiment": 0.094
-    },
-    {
-      "term": "Government",
-      "mentions": 3,
-      "sentiment": -0.249
-    },
-    {
-      "term": "China",
-      "mentions": 3,
-      "sentiment": 0.019
+      "sentiment": 0.304
     },
     {
       "term": "Khyber",
-      "mentions": 3,
-      "sentiment": -0.714
+      "mentions": 4,
+      "sentiment": -0.354
+    },
+    {
+      "term": "Birth Anniversary",
+      "mentions": 4,
+      "sentiment": 0.1
+    },
+    {
+      "term": "Gilgit",
+      "mentions": 4,
+      "sentiment": 0.066
+    },
+    {
+      "term": "China",
+      "mentions": 4,
+      "sentiment": 0.206
     },
     {
       "term": "Baltistan",
+      "mentions": 4,
+      "sentiment": 0.018
+    },
+    {
+      "term": "Al Jazeera",
       "mentions": 3,
-      "sentiment": 0.298
+      "sentiment": -0.392
     },
     {
-      "term": "Attack",
-      "mentions": 2,
-      "sentiment": -0.727
+      "term": "December",
+      "mentions": 3,
+      "sentiment": 0.061
     },
     {
-      "term": "Govt",
-      "mentions": 2,
-      "sentiment": -0.184
-    },
-    {
-      "term": "Mushahid",
-      "mentions": 2,
+      "term": "Jinnah",
+      "mentions": 3,
       "sentiment": 0.0
     },
     {
-      "term": "Serious Escalation",
-      "mentions": 2,
-      "sentiment": -0.781
+      "term": "Snow",
+      "mentions": 3,
+      "sentiment": -0.153
     },
     {
-      "term": "Karachi",
+      "term": "Police",
       "mentions": 2,
-      "sentiment": -0.312
+      "sentiment": -0.337
     },
     {
-      "term": "President",
+      "term": "Iran",
       "mentions": 2,
-      "sentiment": 0.356
+      "sentiment": -0.819
+    },
+    {
+      "term": "Future",
+      "mentions": 2,
+      "sentiment": 0.359
+    },
+    {
+      "term": "Christmas",
+      "mentions": 2,
+      "sentiment": 0.162
+    },
+    {
+      "term": "Suicide",
+      "mentions": 2,
+      "sentiment": -0.932
+    },
+    {
+      "term": "Fighters",
+      "mentions": 2,
+      "sentiment": -0.722
+    },
+    {
+      "term": "Saudi Arabia",
+      "mentions": 2,
+      "sentiment": -0.46
+    },
+    {
+      "term": "Districts",
+      "mentions": 2,
+      "sentiment": 0.0
     }
   ],
   "emerging": [
     {
-      "term": "Maryam Nawaz",
+      "term": "Snow",
+      "mentions_now": 3,
+      "baseline_avg": 1,
+      "zscore": 4.0,
+      "reason": "spike"
+    },
+    {
+      "term": "Rain",
+      "mentions_now": 5,
+      "baseline_avg": 1.92,
+      "zscore": 2.7,
+      "reason": "spike"
+    },
+    {
+      "term": "Baltistan",
       "mentions_now": 4,
-      "baseline_avg": 1.25,
-      "zscore": 6.35,
-      "reason": "spike"
-    },
-    {
-      "term": "Birth Anniversary",
-      "mentions_now": 5,
-      "baseline_avg": 1.86,
-      "zscore": 2.32,
-      "reason": "spike"
-    },
-    {
-      "term": "Azam",
-      "mentions_now": 6,
-      "baseline_avg": 2.73,
-      "zscore": 2.21,
-      "reason": "spike"
-    },
-    {
-      "term": "Gilgit",
-      "mentions_now": 5,
-      "baseline_avg": 2.46,
-      "zscore": 2.2,
+      "baseline_avg": 1.92,
+      "zscore": 2.08,
       "reason": "spike"
     }
   ],
   "areas": {
     "Punjab": {
-      "mentions": 46,
-      "sentiment": 0.017,
+      "mentions": 33,
+      "sentiment": -0.003,
       "top_terms": [
-        "Quaid",
-        "Christmas",
-        "Apple",
-        "Punjab Police",
-        "Rajasthan"
+        "Apple MacBooks",
+        "Punjab Students",
+        "Statue Raja Porus",
+        "Who Countered Alexander",
+        "Rises Pakistan"
       ]
     },
     "Sindh": {
-      "mentions": 30,
-      "sentiment": 0.09,
+      "mentions": 32,
+      "sentiment": 0.01,
       "top_terms": [
-        "Birth Anniversary",
         "Quaid",
-        "Jinnah",
-        "Beaconhouse School Karachi",
-        "Sindh Provincial"
+        "Birth Anniversary",
+        "Landmark Judgment",
+        "Sindh High Court",
+        "Federal Tax Ombudsman"
       ]
     },
     "Khyber Pakhtunkhwa": {
-      "mentions": 5,
-      "sentiment": -0.5,
+      "mentions": 7,
+      "sentiment": -0.173,
       "top_terms": [
         "Christmas Celebrations Across Khyber",
         "Pakhtunkhwa",
         "Muslims Join Christian Community",
         "Festivities",
-        "Twelve"
+        "Pioneer Dehradun"
       ]
     },
     "Balochistan": {
-      "mentions": 26,
-      "sentiment": -0.22,
+      "mentions": 30,
+      "sentiment": -0.113,
       "top_terms": [
-        "Fault Lines",
-        "Reko Diq",
-        "Unresolved Balochistan Crisis",
-        "People",
-        "Mastung"
+        "China",
+        "Students",
+        "India",
+        "CNICs",
+        "NGOs"
       ]
     },
     "Gilgit-Baltistan": {
       "mentions": 4,
-      "sentiment": 0.185,
+      "sentiment": 0.018,
       "top_terms": [
-        "Gilgit",
         "Baltistan",
-        "Good",
-        "Quaid",
-        "Azam"
+        "Gilgit",
+        "Heavy",
+        "Heavy Snowfall Continues Across",
+        "Feet"
       ]
     },
     "Azad Kashmir": {
@@ -214,14 +207,14 @@
       "top_terms": []
     },
     "Islamabad": {
-      "mentions": 18,
-      "sentiment": -0.198,
+      "mentions": 12,
+      "sentiment": -0.048,
       "top_terms": [
-        "Al Jazeera",
-        "December",
-        "Pakistan Informs Al Jazeera",
-        "Islamabad Office Approval",
-        "No Longer Valid"
+        "Google",
+        "Pakistan Customs",
+        "Saudi",
+        "Sealed Doors",
+        "Move Against Al Jazeera"
       ]
     }
   },
@@ -231,19 +224,31 @@
   "source_breakdown": [
     {
       "domain": "UrduPoint",
-      "count": 37
-    },
-    {
-      "domain": "Business Recorder",
-      "count": 30
+      "count": 42
     },
     {
       "domain": "Dawn",
-      "count": 13
+      "count": 14
     },
     {
       "domain": "The Express Tribune",
-      "count": 10
+      "count": 12
+    },
+    {
+      "domain": "Daily Independent",
+      "count": 12
+    },
+    {
+      "domain": "Business Recorder",
+      "count": 11
+    },
+    {
+      "domain": "Balochistan Pulse",
+      "count": 11
+    },
+    {
+      "domain": "| Associated Press Of Pakistan",
+      "count": 9
     },
     {
       "domain": "Arab News PK",
@@ -254,65 +259,53 @@
       "count": 8
     },
     {
-      "domain": "Daily Independent",
-      "count": 8
+      "domain": "Bloom Pakistan",
+      "count": 6
     },
     {
-      "domain": "Balochistan Pulse",
-      "count": 7
+      "domain": "The Nation (Pakistan )",
+      "count": 5
+    },
+    {
+      "domain": "Aaj TV",
+      "count": 5
     },
     {
       "domain": "Pakistan Connect",
-      "count": 6
-    },
-    {
-      "domain": "Aaj English TV",
-      "count": 6
-    },
-    {
-      "domain": "Bloom Pakistan",
-      "count": 6
+      "count": 5
     },
     {
       "domain": "TaxationPk",
       "count": 5
     },
     {
-      "domain": "Times of Islamabad",
-      "count": 5
+      "domain": "The Friday Times",
+      "count": 4
+    },
+    {
+      "domain": "Geo News",
+      "count": 3
+    },
+    {
+      "domain": "Howl.link",
+      "count": 3
+    },
+    {
+      "domain": "Rediff.com",
+      "count": 3
     },
     {
       "domain": "Daily Pakistan",
-      "count": 4
-    },
-    {
-      "domain": "Daily Times",
-      "count": 4
-    },
-    {
-      "domain": "sabahnews.net",
       "count": 3
     },
     {
-      "domain": "NDTV",
-      "count": 3
-    },
-    {
-      "domain": "Minute Mirror",
-      "count": 3
-    },
-    {
-      "domain": "Aaj TV",
-      "count": 3
-    },
-    {
-      "domain": "The Nation (Pakistan )",
+      "domain": "Aaj English TV",
       "count": 3
     }
   ],
   "run_stats": {
-    "articles_fetched": 276,
-    "raw_articles_before_dedup": 442,
+    "articles_fetched": 263,
+    "raw_articles_before_dedup": 434,
     "errors": []
   },
   "methodology_note": "Article tone (not necessarily public mood) is scored automatically from headlines using a lexicon-based model tuned for this region's news idiom. Province-level figures depend on province names appearing in coverage and are best-effort, not exhaustive. Near-duplicate coverage of the same story (many outlets running one wire story near-verbatim) is merged into a single entry before mood/mention figures are computed, so one heavily republished story doesn't count as if that many separate things happened - the Search/By-area drilldowns note how many outlets carried a merged story. A headline reporting security forces killing/eliminating terrorists or militants is scored as a successful operation (neutral-to-positive), not automatically negative just because those words appear - unless the same headline also reports a security-personnel or civilian casualty, which stays negative. Sources: GDELT + Google News (always-on, no key needed), Reddit (best-effort, may be unavailable), YouTube (only if a free API key is configured). X/Twitter and Instagram/Facebook are not included - neither offers a free public search API as of 2026. Coverage is restricted to Pakistani-based outlets (GDELT sourcecountry filter + Google News' Pakistan edition), so this reflects what is circulating in Pakistani media specifically. \"Tone toward India\" is a separate score computed only from the subset of that coverage which mentions India/Modi/New Delhi/Kashmir - it is not the same number as the region's general tone."
