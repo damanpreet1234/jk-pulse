@@ -1,28 +1,38 @@
 {
-  "generated_at": "2026-12-25T21:04:21.125101+00:00",
-  "date": "2026-12-25",
+  "generated_at": "2026-12-26T04:26:51.102497+00:00",
+  "date": "2026-12-26",
   "region": "Jammu & Kashmir",
   "area_label": "district",
   "collection_window": "6hours",
   "overall_mood": {
-    "score": -0.022,
+    "score": -0.056,
     "label": "mixed / neutral",
-    "positive_pct": 28.4,
-    "neutral_pct": 40.2,
-    "negative_pct": 31.4,
-    "sample_size": 204
+    "positive_pct": 27.2,
+    "neutral_pct": 37.9,
+    "negative_pct": 35.0,
+    "sample_size": 206
   },
   "india_tone": null,
   "top_keywords": [
     {
-      "term": "Centre",
+      "term": "Snowfall",
       "mentions": 4,
-      "sentiment": 0.306
+      "sentiment": -0.215
     },
     {
-      "term": "Jammu Kashmir",
+      "term": "December",
       "mentions": 4,
-      "sentiment": -0.469
+      "sentiment": 0.136
+    },
+    {
+      "term": "Christmas",
+      "mentions": 4,
+      "sentiment": 0.16
+    },
+    {
+      "term": "Dal Lake",
+      "mentions": 4,
+      "sentiment": -0.464
     },
     {
       "term": "Jammu Kashmir High Court",
@@ -30,137 +40,141 @@
       "sentiment": -0.035
     },
     {
-      "term": "December",
-      "mentions": 4,
-      "sentiment": 0.21
-    },
-    {
-      "term": "SPOs",
+      "term": "Centre",
       "mentions": 3,
-      "sentiment": 0.546
-    },
-    {
-      "term": "Honorarium",
-      "mentions": 3,
-      "sentiment": 0.592
-    },
-    {
-      "term": "Police",
-      "mentions": 3,
-      "sentiment": 0.148
-    },
-    {
-      "term": "Snowfall",
-      "mentions": 2,
-      "sentiment": -0.148
-    },
-    {
-      "term": "High Court",
-      "mentions": 2,
-      "sentiment": 0.0
-    },
-    {
-      "term": "Mughal Road",
-      "mentions": 2,
-      "sentiment": 0.0
+      "sentiment": 0.381
     },
     {
       "term": "Heavy",
+      "mentions": 3,
+      "sentiment": -0.166
+    },
+    {
+      "term": "Congress",
+      "mentions": 3,
+      "sentiment": -0.086
+    },
+    {
+      "term": "Snow",
+      "mentions": 3,
+      "sentiment": 0.07
+    },
+    {
+      "term": "Gurez",
+      "mentions": 2,
+      "sentiment": -0.411
+    },
+    {
+      "term": "Srinagar Highway",
+      "mentions": 2,
+      "sentiment": -0.426
+    },
+    {
+      "term": "Sonamarg",
+      "mentions": 2,
+      "sentiment": 0.083
+    },
+    {
+      "term": "Trains Cancelled",
+      "mentions": 2,
+      "sentiment": -0.394
+    },
+    {
+      "term": "MSME",
       "mentions": 2,
       "sentiment": -0.211
     },
     {
-      "term": "Ladakh",
+      "term": "Srinagar Airport",
+      "mentions": 2,
+      "sentiment": 0.034
+    },
+    {
+      "term": "DC Anantnag",
       "mentions": 2,
       "sentiment": 0.0
     },
     {
-      "term": "Assembly",
+      "term": "Banihal",
       "mentions": 2,
-      "sentiment": 0.0
+      "sentiment": -0.234
     },
     {
-      "term": "Videos",
+      "term": "Police",
       "mentions": 2,
-      "sentiment": 0.0
+      "sentiment": 0.342
     },
     {
-      "term": "Valley",
+      "term": "Omar",
       "mentions": 2,
-      "sentiment": 0.159
+      "sentiment": -0.181
     },
     {
-      "term": "First Snowfall",
+      "term": "Heavy Rain",
       "mentions": 2,
-      "sentiment": 0.286
-    },
-    {
-      "term": "Rain",
-      "mentions": 2,
-      "sentiment": -0.159
-    },
-    {
-      "term": "Fresh",
-      "mentions": 2,
-      "sentiment": -0.129
-    },
-    {
-      "term": "Ks Poonch",
-      "mentions": 2,
-      "sentiment": -0.599
-    },
-    {
-      "term": "MLAs",
-      "mentions": 2,
-      "sentiment": -0.286
+      "sentiment": -0.063
     }
   ],
   "emerging": [
     {
-      "term": "Jammu Kashmir High Court",
+      "term": "Dal Lake",
       "mentions_now": 4,
-      "baseline_avg": 2.29,
-      "zscore": 2.16,
+      "baseline_avg": 1,
+      "zscore": 6.0,
+      "reason": "spike"
+    },
+    {
+      "term": "Congress",
+      "mentions_now": 3,
+      "baseline_avg": 1.38,
+      "zscore": 3.36,
+      "reason": "spike"
+    },
+    {
+      "term": "Snow",
+      "mentions_now": 3,
+      "baseline_avg": 1.62,
+      "zscore": 1.88,
       "reason": "spike"
     }
   ],
   "areas": {
     "Anantnag": {
-      "mentions": 6,
-      "sentiment": -0.113,
+      "mentions": 7,
+      "sentiment": -0.167,
       "top_terms": [
+        "DC Anantnag",
         "Gold Rate Today",
-        "Anantnag Receives Season",
-        "First Snowfall",
-        "Landscape Turns White",
-        "Videos"
+        "Christmas",
+        "John Bishop Hospital",
+        "Chargesheet Filed Against Four"
       ]
     },
     "Bandipora": {
-      "mentions": 4,
-      "sentiment": 0.007,
+      "mentions": 2,
+      "sentiment": -0.759,
       "top_terms": [
-        "Bandipora Police Steps Up",
-        "Snowfall Response",
-        "Rescues Stranded Commuters",
-        "Aids Ailing Man",
-        "Tulail"
+        "Tragedy",
+        "Massive Avalanche Ravages Bandiporas",
+        "Gurez Village",
+        "Killed",
+        "Missing Search Operation"
       ]
     },
     "Baramulla": {
-      "mentions": 3,
-      "sentiment": -0.027,
+      "mentions": 4,
+      "sentiment": -0.085,
       "top_terms": [
-        "All Local Trains Cancelled",
         "Banihal",
-        "Baramulla Route",
-        "Vande Bharat",
-        "Snowfall"
+        "Snowfall Disrupts Rail Services",
+        "Kashmir Valley",
+        "Northern Railway Cancels",
+        "Trains"
       ]
     },
     "Budgam": {
-      "mentions": 8,
-      "sentiment": -0.224,
+      "mentions": 5,
+      "sentiment": -0.242,
       "top_terms": [
         "Watch",
         "Snowfall Covers Roads",
@@ -170,9 +184,12 @@
       ]
     },
     "Ganderbal": {
-      "mentions": 2,
-      "sentiment": -0.546,
+      "mentions": 3,
+      "sentiment": -0.539,
       "top_terms": [
+        "District Admin Ganderbal",
+        "Red Alert Avalanche Warning",
+        "Public Weather Advisory",
         "DM Ganderbal",
         "Terror Victim Cases"
       ]
@@ -188,9 +205,10 @@
       ]
     },
     "Kupwara": {
-      "mentions": 2,
-      "sentiment": -0.401,
+      "mentions": 3,
+      "sentiment": -0.25,
       "top_terms": [
+        "Fresh",
         "MLA Kupwara",
         "Team Available",
         "Emergency Assistance Snowfall"
@@ -198,7 +216,7 @@
     },
     "Pulwama": {
       "mentions": 3,
-      "sentiment": 0.232,
+      "sentiment": 0.14,
       "top_terms": [
         "Mother",
         "Newborn Rescued",
@@ -212,26 +230,25 @@
       "sentiment": 0.0,
       "top_terms": [
         "DC Shopian",
-        "Snow Clearance Ops",
-        "Essential Services",
         "Shopian Residents Advised",
-        "Contact Police Venturing"
+        "Contact Police Venturing",
+        "Yellow"
       ]
     },
     "Srinagar": {
-      "mentions": 16,
-      "sentiment": 0.027,
+      "mentions": 20,
+      "sentiment": -0.162,
       "top_terms": [
-        "December",
-        "Snowfall Shuts Srinagar",
-        "Jammu Highway",
-        "Other Key Roads",
-        "Traffic"
+        "Dal Lake",
+        "Srinagar Highway",
+        "Srinagar Airport",
+        "Four Tourists Killed",
+        "Four Injured"
       ]
     },
     "Doda": {
-      "mentions": 4,
-      "sentiment": -0.115,
+      "mentions": 2,
+      "sentiment": -0.23,
       "top_terms": [
         "Vehicle Rolls Down",
         "Neeru Nallah",
@@ -241,49 +258,51 @@
       ]
     },
     "Jammu": {
-      "mentions": 39,
-      "sentiment": -0.097,
+      "mentions": 35,
+      "sentiment": -0.138,
       "top_terms": [
-        "Jammu Kashmir",
         "Jammu Kashmir High Court",
-        "Khelo India Youth Games",
-        "Detailed Weather Assessment Jammu",
-        "Snowfall Shuts Srinagar"
+        "Srinagar Highway",
+        "Jammu Kashmir",
+        "Seven",
+        "Gurez"
       ]
     },
     "Kathua": {
-      "mentions": 2,
-      "sentiment": -0.023,
+      "mentions": 3,
+      "sentiment": 0.083,
       "top_terms": [
+        "Govt",
+        "Industrial Estate",
         "DC Kathua",
         "Christmas",
         "Christian"
       ]
     },
     "Kishtwar": {
-      "mentions": 2,
-      "sentiment": 0.286,
+      "mentions": 1,
+      "sentiment": 0.0,
       "top_terms": [
         "DC Kishtwar",
-        "District Control Room",
-        "District Good Governance Index"
+        "District Control Room"
       ]
     },
     "Poonch": {
-      "mentions": 10,
-      "sentiment": -0.246,
+      "mentions": 8,
+      "sentiment": -0.137,
       "top_terms": [
-        "Ks Poonch",
+        "Landslide",
         "Lightning Triggers Landmine Blast",
+        "Ks Poonch",
         "No Casualties",
-        "Landslide Damages Three Houses",
-        "No Casualty"
+        "Lightning"
       ]
     },
     "Rajouri": {
-      "mentions": 2,
-      "sentiment": 0.051,
+      "mentions": 4,
+      "sentiment": 0.111,
       "top_terms": [
+        "Heavy",
         "Heavy Rain",
         "Snowfall Alert",
         "Rajouri Admin Cancels Leaves",
@@ -292,42 +311,40 @@
     },
     "Ramban": {
       "mentions": 4,
-      "sentiment": -0.017,
+      "sentiment": -0.064,
       "top_terms": [
-        "DC Ramban",
-        "Prashasan Gaon Ki Ore",
-        "Campaign",
-        "Three",
-        "Storey House"
+        "DC Ramban Conducts Surprise",
+        "Inspection",
+        "District Hospital Adverse",
+        "Weather Advisory",
+        "Three"
       ]
     },
     "Reasi": {
-      "mentions": 3,
-      "sentiment": -0.265,
+      "mentions": 4,
+      "sentiment": -0.199,
       "top_terms": [
+        "NABARD Jammu",
+        "Krishi Vigyan Kendra",
         "Five",
         "Outreach",
-        "DC Reasi",
-        "Sanginis"
+        "DC Reasi"
       ]
     },
     "Samba": {
-      "mentions": 1,
-      "sentiment": 0.0,
-      "top_terms": [
-        "APS Samba",
-        "Winter Carnival"
-      ]
+      "mentions": 0,
+      "sentiment": null,
+      "top_terms": []
     },
     "Udhampur": {
-      "mentions": 5,
-      "sentiment": 0.13,
+      "mentions": 4,
+      "sentiment": 0.268,
       "top_terms": [
         "India",
         "Earthquakes",
         "Latest Quakes",
-        "Year Celebrations",
-        "Admin"
+        "DM Udhampur Makes CCTV",
+        "Surveillance Mandatory Hotels"
       ]
     }
   },
@@ -337,54 +354,50 @@
   "source_breakdown": [
     {
       "domain": "Daily Excelsior",
-      "count": 25
-    },
-    {
-      "domain": "Kashmir Life",
-      "count": 19
+      "count": 26
     },
     {
       "domain": "Greater Kashmir",
+      "count": 23
+    },
+    {
+      "domain": "Kashmir Life",
       "count": 17
     },
     {
       "domain": "Rising Kashmir",
-      "count": 16
+      "count": 13
+    },
+    {
+      "domain": "5 Dariya News",
+      "count": 8
     },
     {
       "domain": "Kashmir Observer",
-      "count": 9
-    },
-    {
-      "domain": "Early Times",
       "count": 7
-    },
-    {
-      "domain": "The Global Kashmir",
-      "count": 6
     },
     {
       "domain": "KNS – Kashmir News Service",
       "count": 6
     },
     {
-      "domain": "5 Dariya News",
+      "domain": "Early Times",
       "count": 6
     },
     {
-      "domain": "Jammu Links News",
+      "domain": "The Times of India",
       "count": 5
     },
     {
-      "domain": "Kashmir Independent Media Service",
+      "domain": "Kashmir News Observer",
+      "count": 5
+    },
+    {
+      "domain": "The Global Kashmir",
       "count": 4
     },
     {
-      "domain": "thekashmirimages.com",
-      "count": 4
-    },
-    {
-      "domain": "AIMA Media",
+      "domain": "Jammu Links News",
       "count": 4
     },
     {
@@ -392,11 +405,11 @@
       "count": 3
     },
     {
-      "domain": "The Hindu",
+      "domain": "Hindustan Times",
       "count": 3
     },
     {
-      "domain": "Hindustan Times",
+      "domain": "The Hindu",
       "count": 3
     },
     {
@@ -404,21 +417,25 @@
       "count": 3
     },
     {
-      "domain": "Kashmir News Observer",
+      "domain": "The Chenab Times",
       "count": 3
     },
     {
-      "domain": "The Times of India",
+      "domain": "AIMA Media",
       "count": 3
     },
     {
-      "domain": "Brighter Kashmir",
-      "count": 3
+      "domain": "Telegraph India",
+      "count": 2
+    },
+    {
+      "domain": "News18",
+      "count": 2
     }
   ],
   "run_stats": {
-    "articles_fetched": 204,
-    "raw_articles_before_dedup": 375,
+    "articles_fetched": 206,
+    "raw_articles_before_dedup": 408,
     "errors": []
   },
   "methodology_note": "Article tone (not necessarily public mood) is scored automatically from headlines using a lexicon-based model tuned for this region's news idiom. District-level figures depend on district names appearing in coverage and are best-effort, not exhaustive. Near-duplicate coverage of the same story (many outlets running one wire story near-verbatim) is merged into a single entry before mood/mention figures are computed, so one heavily republished story doesn't count as if that many separate things happened - the Search/By-area drilldowns note how many outlets carried a merged story. A headline reporting security forces killing/eliminating terrorists or militants is scored as a successful operation (neutral-to-positive), not automatically negative just because those words appear - unless the same headline also reports a security-personnel or civilian casualty, which stays negative. Sources: GDELT + Google News (always-on, no key needed), Reddit (best-effort, may be unavailable), YouTube (only if a free API key is configured). X/Twitter and Instagram/Facebook are not included - neither offers a free public search API as of 2026."
