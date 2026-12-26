@@ -1,5 +1,26 @@
 [
   {
+    "title": "Protected areas in Jammu and Kashmir revised through Immigration and Foreigners (Second Amendment) Order, 2026.",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOLTdmc3NaUkZKdUsxcXhvbGhKOVhrY0lIcjFMTV9YZUxQRGNqWUwtdmxSTEl3eUVuSXYyOGVxcUhpZ0FFWHZCWjB0V3g4SzktVHZucHFlZ0JlVmhnWmx2NXlxTE5NcmdHbjJLanhEUjlNcE1JN3l0X05VSTJCby1wM212ZzV6bWUzenRyQVAxRWtkem5pMXNBZGZpMlUwWFd6Z1R1ZXBCaWVOMTVjSkZDWUI0dzZTbUxZUHJsb0VlaWhYSXpaN0VqVDk2YXdsQQ?oc=5",
+    "domain": "News On AIR",
+    "seendate": "Sat, 26 Dec 2026 19:26:57 GMT",
+    "source": "google_news",
+    "sentiment": 0.4404,
+    "date": "2026-12-26",
+    "districts": [
+      "Jammu"
+    ],
+    "keywords": [
+      "Protected",
+      "Immigration",
+      "Foreigners",
+      "Second Amendment",
+      "Order"
+    ],
+    "source_count": 1,
+    "also_reported_by": []
+  },
+  {
     "title": "Nine Dead as Relentless Snowfall and Heavy Rains Batter Jammu Kashmir, Ladakh",
     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcHZFWndZS0p3MkJEVWwxMmVOZzlWVmU5V1lYTUgxLVo5QW1PaXowZkFjQnBURm1RanFvZE1waE94eUtQSmQzQUxXUkJwcHk0SjJrZjVVRmxxSlBIVUVWTktfVUhvbGV6ZWVqWlhEOTcxRXNDX2JReUpxYWVZVjl2RzI4eG1nOUYyenVkbDhjRGEwdW5iLUFpNDZ2MEdINWo5MDZiZTB6N29EU01Z?oc=5",
     "domain": "Kashmir Life",
@@ -25,7 +46,7 @@
     "domain": "Deccan Herald",
     "seendate": "Sat, 26 Dec 2026 16:48:21 GMT",
     "source": "google_news",
-    "sentiment": -0.657,
+    "sentiment": -0.655,
     "date": "2026-12-26",
     "districts": [
       "Jammu"
@@ -34,42 +55,16 @@
       "Fresh",
       "Gurez"
     ],
-    "source_count": 69,
+    "source_count": 91,
     "also_reported_by": [
       "ANI News",
       "Arab News",
       "Asianet Newsable",
-      "Bold News",
+      "Brighter Kashmir",
       "Connected to India",
       "DNA India",
       "DNP India",
       "Daijiworld"
-    ]
-  },
-  {
-    "title": "Heavy rain, snowfall disrupt life in Jammu and Kashmir",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZ25SODVoSUdkS091S1BTeDh5ZWxZbzNvSW9RQll1ZHRIS1NFT0FaWjhMWnhROUd4Z1BqQW4ySDlYNlp2UXRIMVMzTDd4T1ppZEJDdFV3WXAtdGZWbWxhTjlmQ01vSENZXzJwWmZrdnhJWjE3a0lBRGtHTzV4aUJYSXBxOW9SdGxUVjg4RThnTQ?oc=5",
-    "domain": "The News Mill",
-    "seendate": "Sat, 26 Dec 2026 19:47:27 GMT",
-    "source": "google_news",
-    "sentiment": -0.168,
-    "date": "2026-12-26",
-    "districts": [
-      "Jammu"
-    ],
-    "keywords": [
-      "Heavy"
-    ],
-    "source_count": 20,
-    "also_reported_by": [
-      "Business Standard",
-      "Curly Tales",
-      "Greater Kashmir",
-      "JK News Today",
-      "Kashmir Convener",
-      "Kashmir Independent Media Service",
-      "Kashmir Indepth",
-      "Kashmir Life"
     ]
   },
   {
@@ -78,7 +73,7 @@
     "domain": "The Economic Times",
     "seendate": "Sat, 26 Dec 2026 18:26:05 GMT",
     "source": "google_news",
-    "sentiment": 0.302,
+    "sentiment": 0.053,
     "date": "2026-12-26",
     "districts": [
       "Jammu"
@@ -86,9 +81,16 @@
     "keywords": [
       "Railways"
     ],
-    "source_count": 2,
+    "source_count": 10,
     "also_reported_by": [
-      "The Statesman"
+      "Bold News",
+      "Brighter Kashmir",
+      "Business Standard",
+      "Kashmir Convener",
+      "Kashmir Independent Media Service",
+      "Moneycontrol.com",
+      "The Week",
+      "WION"
     ]
   },
   {
@@ -97,23 +99,19 @@
     "domain": "The Hindu",
     "seendate": "Sat, 26 Dec 2026 07:57:48 GMT",
     "source": "google_news",
-    "sentiment": -0.487,
+    "sentiment": -0.577,
     "date": "2026-12-26",
     "districts": [],
     "keywords": [
       "Eight",
       "Ladakh"
     ],
-    "source_count": 11,
+    "source_count": 5,
     "also_reported_by": [
-      "Daily Excelsior",
-      "Early Times",
       "India Today",
-      "Mathrubhumi English",
-      "Press Trust of India",
       "The Economic Times",
-      "The Northlines",
-      "The Statesman"
+      "The Statesman",
+      "Zoom News"
     ]
   },
   {
@@ -122,7 +120,7 @@
     "domain": "Telegraph India",
     "seendate": "Sat, 26 Dec 2026 08:23:46 GMT",
     "source": "google_news",
-    "sentiment": -0.839,
+    "sentiment": -0.706,
     "date": "2026-12-26",
     "districts": [
       "Jammu"
@@ -131,16 +129,16 @@
       "Seven",
       "Ladakh"
     ],
-    "source_count": 12,
+    "source_count": 13,
     "also_reported_by": [
-      "ANI News",
-      "Deccan Chronicle",
+      "Daily Excelsior",
       "Deccan Herald",
       "KNS – Kashmir News Service",
       "Kashmir Independent Media Service",
-      "Rising Kashmir",
-      "Telangana Today",
-      "The Kashmir Images Newspaper"
+      "NDTV",
+      "News On AIR",
+      "NewsBytes",
+      "PTC News"
     ]
   },
   {
@@ -166,7 +164,7 @@
   },
   {
     "title": "Winter fury in Kashmir: Omar Abdullah rushes to Srinagar by train to monitor situation",
-    "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNUW5HeTBKek9qS05jakpCOHhWVkpGcVgtRzhSVTh3Nks4T2VJR2J0clZ1RmU1LTVPUmVxX3cwQ3ZMczVOZlI3WjZaWWs0ekpGZS0tbk11amVSTUJLUHVRQWJHT0JkcEhqQ0ttX2k4R05jZUNUY01aZS1xSzl3eWZlRGMyb2FYZ281clVOazRMYkwzbmZMMTJERndWY1NMQW1kSUdiUGFqQ01XOXlQWnY4M0NPRElCSUVJX1BTZVNZSTFacmhvRUM4M1lmTzFCZGtiVENjdDFNa2FfYzBIdDZLMVdnSXZSSk5uQ0Nka0pmUmxXX251UUFGX2pTbVRDcUZwMF9zVHRtSEw4SGNXa0Rqdk1jQUR2NGJsalIwQmp4YVA3dlVDcGRwWDJBR2txTzVJQjFiZlRhZUrSAe4BQVVfeXFMUDlCWVI0UGxIRFJNcC1HWDFUb3doamwwc0kxUkgwcEFNNGlCQ2lTa09lQklOajh5eWllZzRIekFMVTY5M19aNkJsdEdOQWNMNjV3LTUzYk9aMF9kVVF6WjlKX1Q4LUYwZS1ncDZScHM3MTYxbTZtUkQ0aDFTVHNXaGpZcnRRV1NJVUQyX09JQlRRTHhTN29mQm9OcGtyZkNZdmFKZlFETXBCUG5fczlyVDRQOXZiaENqdk42QkFoV2l0QVBCb2hzWWVoaVlDcWk0dGZUUWs0UWdYdTQtSk42Z3pkWU9GU2dlSGUzazc2dw?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPR1NvZW9kRERjNVFaNHVSdjlWR2c2R1k3dm9jZWR1NUNUeU1lbFpvNUllVVpBWERXODM2bld6MFE2em44SC0zQXdaa2c4ckpaZHhjRTBQVThqOHBFUFpWazdWdkhsV0FkT1JYc3lHVmh3aldXZEdPdW5fT05LUFNMX3I2RmpqaHE0S3ZDWkFSaFpZUU1mdmtSUEpCZlJ5X2lZOU9WYW55NHptUEVNSEdndFlhczFETWJxM0NZVFFveXFmYVRUMmI1Z0dzNzBkZDlac2VVQWpteVltZlJJOU9uZzN3aVJUY2kx0gHuAUFVX3lxTFA5QllSNFBsSERSTXAtR1gxVG93aGpsMHNJMVJIMHBBTTRpQkNpU2tPZUJJTmo4eXlpZWc0SHpBTFU2OTNfWjZCbHRHTkFjTDY1dy01M2JPWjBfZFVRelo5Sl9UOC1GMGUtZ3A2UnBzNzE2MW02bVJENGgxU1RzV2hqWXJ0UVdTSVVEMl9PSUJUUUx4UzdvZkJvTnBrcmZDWXZhSmZRRE1wQlBuX3M5clQ0UDl2YmhDanZONkJBaFdpdEFQQm9oc1llaGlZQ3FpNHRmVFFrNFFnWHU0LUpONmd6ZFlPRlNnZUhlM2s3Nnc?oc=5",
     "domain": "The Times of India",
     "seendate": "Sat, 26 Dec 2026 16:52:00 GMT",
     "source": "google_news",
@@ -185,12 +183,32 @@
     ]
   },
   {
+    "title": "Jammu & Kashmir CM Issues Travel Advisory As Heavy Snowfall & Rain Disrupt Roads And Flights",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOY21fM1NvRTBGSG9EY1NBblI3aW1ELUE2OE5fSGd0MjU3THZZSXlkclFIcXFQeWhLT3RWMWtiQk12bmlHRG1yZ013TjBjR3dQb21VUUZzVW5YLXhEVllIUlpNM3pWSERBUjRjVjJteC1sMjhDN0RQcWczclZkampoWEZkaUQ1M3RPQjlSUGdWNGZBWXA3czlDcms5dlY2RWRsb1hkdkpEdWhtMzdwdmdFZ2Y1ZFhKWnZZck52RDNqRzlpLS1ySFHSAcsBQVVfeXFMT2hVZkQ1c1c5TUFaRWtJUXc0TmFfQ3FwalZOaDVTU0F1M25CWkxDMEo2eDlxOUZGZFpHUVgtVTM3RTJYb3JneUw3S3N3UWpJLXRfZ3FrSC1rTTFIRXRSYk9Nd3hzeTBxb1Q3VEJ1bWtrZ2owZWo4bXNFakk1c2h4N0UyNk5EY0tDR045YUNmdEJRU0ZmdUpTTWZnX01yMDMycVM3YVp4VlFsSDVGR0FPeFI0YWZFRTZrLXZVbmVza3MtWU54TUtaejJfTnM?oc=5",
+    "domain": "Curly Tales",
+    "seendate": "Sat, 26 Dec 2026 14:41:22 GMT",
+    "source": "google_news",
+    "sentiment": 0.0,
+    "date": "2026-12-26",
+    "districts": [
+      "Jammu"
+    ],
+    "keywords": [
+      "Kashmir CM Issues Travel",
+      "Advisory Heavy Snowfall",
+      "Rain Disrupt Roads",
+      "Flights"
+    ],
+    "source_count": 1,
+    "also_reported_by": []
+  },
+  {
     "title": "4 from Odisha crushed under boulder while heading to Jammu from Kashmir",
     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRnVXZzdPU1BxOFUydkp0VHdnNmpwV0RiSWtvbWI4ZnQwUUhlOEtNLUtKZXFBNXFRNVZxWjZXc241WVlXdkRaeFRRaGRkcFZJUzR3SFdOX3NiVkJnWjl6WHR4R2cxdFBOdXRob20yRkhkZ3FrcmtJOG9rVWNtdDRaRFp0MmRUc2hMVWJfbVlYNVFxVkFGQTZDMlRZNm9uN0R5SEpKc0doMWU4MTFBVnV4S0xnUklFNjM4QWw4TmozaGhiUdIByAFBVV95cUxOS3BBcExMU2xrX3JmV2JzNWdEMnRMdUlEVldaUGkyUW5DOFBrWHgtNjVQVVBXbWE5S0dKc0dWcFI4U2lzMnF5WDFVUjdsSENvOF9fZFhrYVhnNW9IZ1M3Rl8yWVpBbWJBVk5WVWZjOGIzZ2VxcGpNYzRDT3BaMUVhR05BcmlubkxaVEdCVk1jRUpVaEExSHRpU2RPY0NWdzJWRHZnSFFnMU1qZ3JlRkVnVFZHWUdhZjNpcUJxRE4yOTRCejhyMEJUUg?oc=5",
     "domain": "The Indian Express",
     "seendate": "Sat, 26 Dec 2026 06:15:03 GMT",
     "source": "google_news",
-    "sentiment": -0.672,
+    "sentiment": -0.638,
     "date": "2026-12-26",
     "districts": [
       "Jammu"
@@ -198,31 +216,28 @@
     "keywords": [
       "Odisha"
     ],
-    "source_count": 5,
+    "source_count": 4,
     "also_reported_by": [
-      "ANI News",
       "India's News.Net",
       "The News Mill",
       "The Pioneer"
     ]
   },
   {
-    "title": "Jammu Kashmir Govt To Fast-Track Reconstruction of Seven Houseboats Gutted in Dal Lake Fire",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOUZHaFFjUlF5SFJKV04wRzY4MjdNM0dic3JfRzdTRVZNQ3NnZ0tmMjE4OG5GdVNPOUlHNUR3U3MxREFiVjBhQkw5aURUNFVPTDljenoyTnotZlJmeUpXYXZlM29HUEFDYXAwRm0tZnA2YWVDZDJXZ2RZc2FnSU4yM21BdVcyYUdtS2hNWDhZU2JqbGpoSGQzaE82aXJhODM2U0tlSzVZakx6Ml81LU1uSGlzR2VNS3F2UGQ3d3BNNzc?oc=5",
+    "title": "Jammu Kashmir Finance Department Notifies Retirement Of 20 Accounts Service Officials",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOb2VmSVpxeU9DeTducGVtLWdXXzRzOXI4OFhkdlhpTWlxLXNyX2luMXFNcl9PMlZ1MFNGSEpvVXR5QzVwYmFiam80cDg4ekNZbGZtT2o3MVQ0aTBmRWRZaHpxVG5CRWE1UkNSbk1LZmdKV2tNdkNCRWRoZF9qSnBCdGJheUZQTUd2dmVyaE0ycWU2d1FWUUYzZTFCRkFEeVNKS2dSNHV0R2g0RDR1TXZzTzVFVEcyTWtz?oc=5",
     "domain": "Kashmir Life",
-    "seendate": "Sat, 26 Dec 2026 13:56:15 GMT",
+    "seendate": "Sat, 26 Dec 2026 10:18:23 GMT",
     "source": "google_news",
-    "sentiment": -0.34,
+    "sentiment": 0.0,
     "date": "2026-12-26",
     "districts": [
       "Jammu"
     ],
     "keywords": [
-      "Jammu Kashmir Govt",
-      "Fast",
-      "Track Reconstruction",
-      "Seven Houseboats Gutted",
-      "Dal Lake Fire"
+      "Jammu Kashmir Finance Department",
+      "Notifies Retirement",
+      "Accounts Service Officials"
     ],
     "source_count": 1,
     "also_reported_by": []
@@ -248,6 +263,23 @@
     ]
   },
   {
+    "title": "Congress, PDP demand opening of Zojila Tunnel for stranded civilians in Ladakh, Kashmir",
+    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNUnJsazZzY2FiNXdXQml3NURVeVVEZnpLOEEzaUFkeldzN3pEUWpPVXNScmZfcFljdkt5b0lZeDFTT2FOYlNRWjBkWDFjM1ZkUDBSYmRwSVAxMUJUbndmb19uTlNLU3R2cS0zVm9YZGRabE84a1E5Q3kwbXpfYTQwU2Z1Rnd3dUpNX29WVWNDUG1pTlFVZW1UVmd1NlBTVDFPZTR0TlhBTXRnVmdCZWp2aTBiWUduOXlDNnNXU0NQQVlKRWRYbjhpVUViT09NOGVhNFRTeFNhUXB3LWN4azc2SmhTaTZoaUg5OWpzaTVIWGNMMnRT0gH7AUFVX3lxTE02S3o4Vk10NXd1cTNNcU5oM0lCNEM5UC1laS02UU9QNGd1ams2dVhUaXJ0UEs3Sm94MmFZem1YV29iQ3Q1UlRnV2Y5TzYydkMzVTZLdDVaemtFclpwTS1uU2V1ZzV5SzNtTmx5X1dwMTJpQnNlRG5oUzNOdHdGOXRHZEliZ2YxU0puSnhVTXlPN0lVdmtoZTlLV01STkJwcS1meVloVkZjSjZBZ1hPank4Um14QmNpUXpIN2Y2bk9tY3pKZjVpdWR0T1A0cHoyV2RrRGljTkduaDRlQUo0QTRuaTMzM0FyVm9HWmxpQlRDTTJocWd6eF9kTDVV?oc=5",
+    "domain": "The Hindu",
+    "seendate": "Sat, 26 Dec 2026 22:20:00 GMT",
+    "source": "google_news",
+    "sentiment": -0.128,
+    "date": "2026-12-26",
+    "districts": [],
+    "keywords": [
+      "Congress",
+      "Zojila Tunnel",
+      "Ladakh"
+    ],
+    "source_count": 1,
+    "also_reported_by": []
+  },
+  {
     "title": "Jammu & Kashmir News | J&K Police Rescue 2 Pregnant Women, 14-Year-Old Girl Amid Snowfall",
     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZVYtN2FJa2JQN09fN2toTlk5UDZfZWc0OE5ZdERGZU5URDJxTk1icEZoSnFQZDRhQTdKLU5aU3NpdVh5RWNHcnpycnJWa0E4dVVMeXlyTWVvWWhadjVJMWM4dnRteFMwVHk0czhDZXVBZzhkSmY1aVBHQ0wyMHNwTFJpdHBwNkRkT2ZqQ2JuWHg3Wk02V01qZ1M3anpKZXNpd3VXb2dZVm5ZN2NrWWx6Tk5iSmZud012bWZRcA?oc=5",
     "domain": "NDTV",
@@ -268,75 +300,12 @@
     "also_reported_by": []
   },
   {
-    "title": "At least four tourists killed as boulder crushes cab on Jammu-Srinagar highway",
-    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOUGhnXzU1X012LVhFWm5lN3hVQVFyWUlOWkpzQldTNE5wdUhWdWR5YXN5bk5wR0xQS2REcG95SDZtVkhCa3lYMW1lTUJvYkljWGREYkg0SUZ0RlJwaXYxaWpaRGNtblJudkRLX1ZFQnBYbmhlaFFzZ29kWFNVdVN4UWlTekw1Smd2WXpvRjkyVGpjdlNqTkg0bDZmTTdra3d4TWVVS0NSUUNtMEFZbUZRaF9JYl9MeUZmRVN3TmF3UXJWYTNDSGlWTGFFOWVjZEZKdlJfYTRfT2tmdWJObF9XZm5nTlVzWmpKM3p30gHyAUFVX3lxTE5GRnZZV1VhTnRPNjRiZ0FkVENYYUhVVHQ2dlBOcDNUbFVhcFR1R0FyYXNkZTRKclNRZURaelQtVm5ma0NRTmVFdVRXc3pMLWdscG5IMEVSYXpySDJPOTRYcFVkT0w3LXVDZndKU0x5ZXh5ZE9nWHR5RHllMUlhOVZWYjQ2aTZMN1JLc1V0TjVmUkZka0ZCZl9ILUxsd3M3ZkhhbmRORWc0V3IzTVdJZlV0T3ZId3RuMXlGQTJqRHdDT1JFWENoc1htMXZVMExkbmd6VDYwbWctdV9EbVpDTmd3dFgxajhvSUZwZlVJY292N1NB?oc=5",
-    "domain": "The Hindu",
-    "seendate": "Sat, 26 Dec 2026 03:01:02 GMT",
-    "source": "google_news",
-    "sentiment": -0.782,
-    "date": "2026-12-26",
-    "districts": [
-      "Srinagar",
-      "Jammu"
-    ],
-    "keywords": [],
-    "source_count": 8,
-    "also_reported_by": [
-      "Deccan Chronicle",
-      "Free Press Kashmir",
-      "Greater Kashmir",
-      "Kashmir Life",
-      "Pragativadi",
-      "Republic World",
-      "The New Indian Express"
-    ]
-  },
-  {
-    "title": "At least 3 killed, one missing after avalanche in Jammu and Kashmir’s Bandipora",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaDg1NUZLS2lzUGNHazVIUEQ3VGZxblBsRlBqNFA4cnAweTV5THlyVjRMbGVKc080UXNyaWxmdWdZYWJteVJMbVpPMG15U1dNMWhPR0FaNlNVdG1BaXpCcWR6NWc2TkN6RUg5UGh3RXVhQnp5cTFTeXZ6VW5SYU9sZ0J5dHZVOUpuY1lfaWdMclVlLWpqWFMtVEY2cVdKV1FHWmdYeDRDa0pjWDNrTDhFT2I2LXM2YVMwWHpQUjN5dDdfam5yNVHSAcwBQVVfeXFMTlAzRy02Q1JoNkNjR3BITWRmN1phZzhCaEQ2RHJEbkdmM2RFWEd2Q21BZGlNbmtGX2RNOW82NFltVVp6R3A3Y3Q1SzFZQ1VBTmc0ZjNEUHZiSk1acnlSMTNLaGtsdklzbXNfMkVxMFFrMnhxUU9MRkVRLUY3QkJONXB2R1ZIbS1wNnB6T3ZFV1BuUnE0YURMVElqbXZfbTdXWV9URHFaMmFvajJpa0I5YjZWN3htVXdPQTBxWUt1YnVKRDZNbWVmYVpnMU1i?oc=5",
-    "domain": "The Indian Express",
-    "seendate": "Sat, 26 Dec 2026 05:49:52 GMT",
-    "source": "google_news",
-    "sentiment": -0.86,
-    "date": "2026-12-26",
-    "districts": [
-      "Bandipora",
-      "Jammu"
-    ],
-    "keywords": [],
-    "source_count": 4,
-    "also_reported_by": [
-      "NDTV",
-      "National Herald",
-      "The Hindu"
-    ]
-  },
-  {
-    "title": "Jammu Kashmir Finance Department Notifies Retirement Of 20 Accounts Service Officials",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOb2VmSVpxeU9DeTducGVtLWdXXzRzOXI4OFhkdlhpTWlxLXNyX2luMXFNcl9PMlZ1MFNGSEpvVXR5QzVwYmFiam80cDg4ekNZbGZtT2o3MVQ0aTBmRWRZaHpxVG5CRWE1UkNSbk1LZmdKV2tNdkNCRWRoZF9qSnBCdGJheUZQTUd2dmVyaE0ycWU2d1FWUUYzZTFCRkFEeVNKS2dSNHV0R2g0RDR1TXZzTzVFVEcyTWtz?oc=5",
-    "domain": "Kashmir Life",
-    "seendate": "Sat, 26 Dec 2026 10:18:23 GMT",
-    "source": "google_news",
-    "sentiment": 0.0,
-    "date": "2026-12-26",
-    "districts": [
-      "Jammu"
-    ],
-    "keywords": [
-      "Jammu Kashmir Finance Department",
-      "Notifies Retirement",
-      "Accounts Service Officials"
-    ],
-    "source_count": 1,
-    "also_reported_by": []
-  },
-  {
     "title": "High-Danger Avalanche Warning Issued for Seven Jammu Kashmir Districts",
     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNaVdzRFdOcW5OSG10MFhFS2pfdmNkYzRVUDhjMlgwS2NiQmRVbEl2NWlwZHZMTEJiM1BmdGFUMEFqTnJlanFSRW9KZDd5bkxpdkN3Y1VONHQ3c1hqekRQQmZKTkN2ZDhlWWRzS2IyY1NibXJrbGk1ZldzN3RqcmE2MEpaR1RheEg0YlN2aGNkTkxiUEJIYUlfNGNGRWo0YXFNMy1URA?oc=5",
     "domain": "Kashmir Life",
     "seendate": "Sat, 26 Dec 2026 12:32:36 GMT",
     "source": "google_news",
-    "sentiment": -0.69,
+    "sentiment": -0.638,
     "date": "2026-12-26",
     "districts": [
       "Jammu"
@@ -348,30 +317,31 @@
     ],
     "source_count": 10,
     "also_reported_by": [
+      "Brighter Kashmir",
       "Business Standard",
       "Daily Excelsior",
       "Kashmir Independent Media Service",
-      "NewsBytes",
-      "OrissaPOST",
       "The Economic Times",
-      "The Statesman"
+      "The Hans India"
     ]
   },
   {
-    "title": "Jammu Kashmir Boxer Mohd Yasser Receives Pradhan Mantri Rashtriya Bal Puraskar",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPLXk4cWtyeXFNQ1dHR19SdWVxb2wxMDRIY1pULUVjYnlPWElkNzNKODI0U3FLd0V1cFRQdEdqaDIweVcxaktKMjZNbDREX2hnbGMxY0lwTkotS3dETzJFaFNhRjhwUTJySnRDTFBwMTdLTzhhdGp4NFQ0WFUtaE1PX3Z3N2RDMXFWZkNRQl9NaVhqUjhseWJSWURsVU1KekViLUp1VEVDUk5EYUhkeDg0?oc=5",
+    "title": "Jammu Kashmir Govt To Fast-Track Reconstruction of Seven Houseboats Gutted in Dal Lake Fire",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOUZHaFFjUlF5SFJKV04wRzY4MjdNM0dic3JfRzdTRVZNQ3NnZ0tmMjE4OG5GdVNPOUlHNUR3U3MxREFiVjBhQkw5aURUNFVPTDljenoyTnotZlJmeUpXYXZlM29HUEFDYXAwRm0tZnA2YWVDZDJXZ2RZc2FnSU4yM21BdVcyYUdtS2hNWDhZU2JqbGpoSGQzaE82aXJhODM2U0tlSzVZakx6Ml81LU1uSGlzR2VNS3F2UGQ3d3BNNzc?oc=5",
     "domain": "Kashmir Life",
-    "seendate": "Sat, 26 Dec 2026 13:35:12 GMT",
+    "seendate": "Sat, 26 Dec 2026 13:56:15 GMT",
     "source": "google_news",
-    "sentiment": 0.0,
+    "sentiment": -0.34,
     "date": "2026-12-26",
     "districts": [
       "Jammu"
     ],
     "keywords": [
-      "Jammu Kashmir Boxer Mohd",
-      "Yasser Receives Pradhan Mantri",
-      "Rashtriya Bal Puraskar"
+      "Jammu Kashmir Govt",
+      "Fast",
+      "Track Reconstruction",
+      "Seven Houseboats Gutted",
+      "Dal Lake Fire"
     ],
     "source_count": 1,
     "also_reported_by": []
@@ -397,6 +367,45 @@
     "also_reported_by": []
   },
   {
+    "title": "Jammu Kashmir Boxer Mohd Yasser Receives Pradhan Mantri Rashtriya Bal Puraskar",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPLXk4cWtyeXFNQ1dHR19SdWVxb2wxMDRIY1pULUVjYnlPWElkNzNKODI0U3FLd0V1cFRQdEdqaDIweVcxaktKMjZNbDREX2hnbGMxY0lwTkotS3dETzJFaFNhRjhwUTJySnRDTFBwMTdLTzhhdGp4NFQ0WFUtaE1PX3Z3N2RDMXFWZkNRQl9NaVhqUjhseWJSWURsVU1KekViLUp1VEVDUk5EYUhkeDg0?oc=5",
+    "domain": "Kashmir Life",
+    "seendate": "Sat, 26 Dec 2026 13:35:12 GMT",
+    "source": "google_news",
+    "sentiment": 0.0,
+    "date": "2026-12-26",
+    "districts": [
+      "Jammu"
+    ],
+    "keywords": [
+      "Jammu Kashmir Boxer Mohd",
+      "Yasser Receives Pradhan Mantri",
+      "Rashtriya Bal Puraskar"
+    ],
+    "source_count": 3,
+    "also_reported_by": [
+      "Daily Excelsior",
+      "KNS – Kashmir News Service"
+    ]
+  },
+  {
+    "title": "Newborn among 22 stranded persons rescued in J&K's Udhampur",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOdHJYNnJEUl82UDkzX1ZWcmdwZkIwLVMwclhWSGY5SGpuS2tEdmtFNllRaEYzMS1zdTFIRnVKWGhPdC1ya3RBa3B3ZGlsQjU2XzBJNGJSQVBNbW5oeHlrVEZTaHpQRWRqd3RpT2VGRVhQOTZCaG1xNWctSUFTazZIajB2WnRCSG16LVJsU1l4TXpNanQ1bm1kVkE2NlJxUVlGRlhRVk9UUnlzMUg4YXVDbGF1VUdNUG1XdEYtV19vVmZXN1lFeUdtbDlQOUNHbGPSAdYBQVVfeXFMTmZLRUVSNi1jaW1IQmhGT0xvdHphcS1VX21QbUpKQkRhdG9IbWdMLTNiVl93VUJjREZCTkRLUTNwQjN2T200aWtBQUlDN0dUeGRqd3RDM01lSERWZklMWkVsREJTZGdyaFQ0bjRacHhJczhMSm1WeTROc0hMNXN5MS1tdk5lVHdxbm1OUzVHZzZiOUZELUVtRlpzemx5WWtlLTJUMTMtUUhlRlFuVUdIMlpTOHJkMk9fNDRJQzlFOWFlbk5wM1RCWEFidEFxXzZJbHVad1otdw?oc=5",
+    "domain": "The Hindu",
+    "seendate": "Sat, 26 Dec 2026 21:20:00 GMT",
+    "source": "google_news",
+    "sentiment": 0.4215,
+    "date": "2026-12-26",
+    "districts": [
+      "Udhampur"
+    ],
+    "keywords": [
+      "Newborn"
+    ],
+    "source_count": 1,
+    "also_reported_by": []
+  },
+  {
     "title": "Digital Upgrades Alone Cannot Drive Jammu Kashmir Bank Efficiency Without Employee Support, Study Finds",
     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNmdvUzZNTU5oTmZaMkI1WWZ0MFFrdGtmUjVhNzR4dFhPcVNaWXd6VjBrMjZMd0pOak5JUkdRalZEQWtQVnlHWVVzTnllYXN6eGp5ZTU0bkoyZl9uRFBfQTlSd1FDZFdyOFVmVmxHRUpjVE93MkdtTktXekY0UnJMeDRRMUxtSlEtb2JEVnFvZVR0Y1FqQWdla044bzZJaXRDcG5LVjlzbVVoYWxGNTU3MkEwY2trOTA5STJRUTJMaGYzTFVCUnc4ZmNtYk1ERkk?oc=5",
     "domain": "Kashmir Life",
@@ -417,27 +426,21 @@
     "also_reported_by": []
   },
   {
-    "title": "Police in Jammu & Kashmir's Kulgam rescue 22 people after house damaged by snowfall",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTW1XTmtYT3E3d1JUbGZkQnhpc0VMWnF4ZEVYb2VBVml0U2wzM2JiR29WVFg2NDZMRjJoZ3ZiazBHZmNMNE5aUktUSXdpdTNsZTlpTEZVb2FIOTA4UjFqUm50dmpHOHZRRGV5aURaTUVFN3laMERJLVZWYmtZdGV5X0NDY2MtN1k?oc=5",
-    "domain": "Deccan Herald",
-    "seendate": "Sat, 26 Dec 2026 19:35:39 GMT",
+    "title": "Five dead, several trapped as fresh avalanches hit J&K, Ladakh; rescue ops underway",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVmU5OG9yc0FQRzNFUXZod3BUeV9qbHFvR2Z4bjgwSXdMdHM3bHFZZTJ6dHhZdFFEQkpoUi1IQXR6Zk5TODZDdFpsbVcyd3V0bWc2NFlWb0pjVmR5Mk4xN3BrVEZOS3ZYUDRCLVl0TjRKanpUelZoVVVmX0ljSXZHMnZvRnVVYm00R0JLbWFOaXpnQklidVpUQ1JYeFBlOFRydFI0WVdKdHlKMjROZkh2WXVqUEdYYWZucGlEOEJzRjlRc1B6T0hJaG1n0gHXAUFVX3lxTE1KVEV6UkZaNmVlaTVDYVJRYmpZOFZ1SmxiZkE0bGthWlhlZERleWJJYzJPVXFTQ1ptZVB2M0FHNW5wMHdSaUh6ZXVkdUVLck9qMnRpbmExUkJTeFdKZVNENEw5WjFGSW1MaVdBZkJnT0c4WnY3blpxdUZQMV9PUWpBbDVzbEpEM0VhTzM0Tk1nczRSdmxsYktNV0txVjE3UHJEUUZRZjJMOHRGcWhFQ1IwN3lPYTNmU2s5T0F5dndGaF9VaWxIbzZyeENXNklQLXRTNnBHSDlj?oc=5",
+    "domain": "The New Indian Express",
+    "seendate": "Sat, 26 Dec 2026 20:38:47 GMT",
     "source": "google_news",
-    "sentiment": -0.144,
+    "sentiment": -0.617,
     "date": "2026-12-26",
-    "districts": [
-      "Kulgam",
-      "Jammu"
-    ],
+    "districts": [],
     "keywords": [
-      "Police"
+      "Five",
+      "Ladakh"
     ],
-    "source_count": 8,
+    "source_count": 2,
     "also_reported_by": [
-      "Business Upturn",
-      "Daily Excelsior",
-      "Greater Kashmir",
-      "Kashmir Life",
-      "Kashmir News Observer"
+      "Deccan Chronicle"
     ]
   },
   {
@@ -462,12 +465,72 @@
     "also_reported_by": []
   },
   {
+    "title": "At least 3 killed, one missing after avalanche in Jammu and Kashmir’s Bandipora",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaDg1NUZLS2lzUGNHazVIUEQ3VGZxblBsRlBqNFA4cnAweTV5THlyVjRMbGVKc080UXNyaWxmdWdZYWJteVJMbVpPMG15U1dNMWhPR0FaNlNVdG1BaXpCcWR6NWc2TkN6RUg5UGh3RXVhQnp5cTFTeXZ6VW5SYU9sZ0J5dHZVOUpuY1lfaWdMclVlLWpqWFMtVEY2cVdKV1FHWmdYeDRDa0pjWDNrTDhFT2I2LXM2YVMwWHpQUjN5dDdfam5yNVHSAcwBQVVfeXFMTlAzRy02Q1JoNkNjR3BITWRmN1phZzhCaEQ2RHJEbkdmM2RFWEd2Q21BZGlNbmtGX2RNOW82NFltVVp6R3A3Y3Q1SzFZQ1VBTmc0ZjNEUHZiSk1acnlSMTNLaGtsdklzbXNfMkVxMFFrMnhxUU9MRkVRLUY3QkJONXB2R1ZIbS1wNnB6T3ZFV1BuUnE0YURMVElqbXZfbTdXWV9URHFaMmFvajJpa0I5YjZWN3htVXdPQTBxWUt1YnVKRDZNbWVmYVpnMU1i?oc=5",
+    "domain": "The Indian Express",
+    "seendate": "Sat, 26 Dec 2026 05:49:52 GMT",
+    "source": "google_news",
+    "sentiment": -0.874,
+    "date": "2026-12-26",
+    "districts": [
+      "Bandipora",
+      "Jammu"
+    ],
+    "keywords": [],
+    "source_count": 4,
+    "also_reported_by": [
+      "ANI News",
+      "NDTV",
+      "The Hindu"
+    ]
+  },
+  {
+    "title": "Avalanches, landslides ravage J&K, 4 tourists among 9 dead",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSVRremFMeXdKYmtVM19CTWZPRW9iX2YtTmhjcXBSS2ROLWN2ZE8tbHpvblBuU2tDWEtYU2Y2TjVRUnVSS2liM2x3TTd0RFVTZ3dFdDhJT3hsVDJrMXdxY1FZUGllcUVPTWw1QTc4bHFzc250dFFuSHdvYktUcHNPaEtaeVFyYTU3S2k2VUtvSjlnbmt2b1FacDYxdjZPNXY2ckhlQkNOOGhBblRXdGk2Z1BiNWlHYWszNkhDRHRTUFjSAcYBQVVfeXFMTVFmWDNDQUIyMlNGeU12N1NTdmZTWVJBYWs3MlVHWTFUaDA4NGpnYm9CbkVJTWJZRmlqNTRBcEZ0WU9xZlU1THJNQ0c4eDVBbWdsazRmU0Z3ZDNuU0hyOE5ReEczc0ROY0dwN0xDbVFFbGtmSkZYWVgwWkpuM0dBQ0NPaTgxRU1qVFhZcXI5VnpsdGxHQ0xiaURmRmtnbm9zVW9VQkZQSWVKYjhubjNHTWMzLWxqNGZjRnBFS1hiTng4TmJDTERR?oc=5",
+    "domain": "The Times of India",
+    "seendate": "Sat, 26 Dec 2026 20:53:00 GMT",
+    "source": "google_news",
+    "sentiment": -0.6486,
+    "date": "2026-12-26",
+    "districts": [],
+    "keywords": [
+      "Avalanches"
+    ],
+    "source_count": 1,
+    "also_reported_by": []
+  },
+  {
+    "title": "Police in Jammu & Kashmir's Kulgam rescue 22 people after house damaged by snowfall",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTW1XTmtYT3E3d1JUbGZkQnhpc0VMWnF4ZEVYb2VBVml0U2wzM2JiR29WVFg2NDZMRjJoZ3ZiazBHZmNMNE5aUktUSXdpdTNsZTlpTEZVb2FIOTA4UjFqUm50dmpHOHZRRGV5aURaTUVFN3laMERJLVZWYmtZdGV5X0NDY2MtN1k?oc=5",
+    "domain": "Deccan Herald",
+    "seendate": "Sat, 26 Dec 2026 19:35:39 GMT",
+    "source": "google_news",
+    "sentiment": -0.066,
+    "date": "2026-12-26",
+    "districts": [
+      "Kulgam",
+      "Jammu"
+    ],
+    "keywords": [
+      "Police"
+    ],
+    "source_count": 11,
+    "also_reported_by": [
+      "Business Upturn",
+      "Daily Excelsior",
+      "Greater Kashmir",
+      "Kashmir Life",
+      "Kashmir News Observer",
+      "kashmirreader.com"
+    ]
+  },
+  {
     "title": "CM Omar Abdullah Deploys Dy CM, Ministers Across Jammu Kashmir To Monitor Weather Situation",
     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYURzUTI5VEhHY01YRnNRNFh6WVdZOE5ZamMyWGpsXzBRTHFka0ZwWW5hWXlNcnctUUlicERtM3pRNnVMZ1VxcE1KQURWMnlkaUVkWXU4YVhPeHlUaElrZXRfTW9yelQ3cS1Ua3cyU3FDUVBTWUhVTGM2ZU81Umk2MHdrVDd3VFF2U0oxR0FTb3U5OHd0bEM0dDd1TnBWenZKLWMxWWxyeEFSaFhGRnA0RDNma0tQS1cwc056cUZUOA?oc=5",
     "domain": "Kashmir Life",
     "seendate": "Sat, 26 Dec 2026 08:20:35 GMT",
     "source": "google_news",
-    "sentiment": 0.005,
+    "sentiment": 0.004,
     "date": "2026-12-26",
     "districts": [
       "Jammu"
@@ -478,12 +541,135 @@
       "Ministers Across Jammu Kashmir",
       "Monitor Weather Situation"
     ],
-    "source_count": 4,
+    "source_count": 5,
     "also_reported_by": [
       "Brighter Kashmir",
       "Daily Excelsior",
       "KNS – Kashmir News Service"
     ]
+  },
+  {
+    "title": "MeT Warns of Heavy to Very Heavy Snowfall, Rain in Jammu Kashmir",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVXhyX0M5VkhkSXQ1b2EwWVc3Y045N1pUandnQXAtTW9vTzFQd3VKVVRNVGxvUU9wRWtPVG9DbTVremF5aG9sc3VVU3dybnV1bG85dlh3LWZKUnFvWExGU1BHbWllNGxIUTV0RGZkNkw4MzlNdThBbXJBOUJWTEJndHhpVXlUeDlrWVAyNmZ0NU9kc2hZYnloRWM2aw?oc=5",
+    "domain": "Kashmir Life",
+    "seendate": "Sat, 26 Dec 2026 06:17:03 GMT",
+    "source": "google_news",
+    "sentiment": -0.103,
+    "date": "2026-12-26",
+    "districts": [
+      "Jammu"
+    ],
+    "keywords": [
+      "MeT Warns",
+      "Heavy",
+      "Very Heavy Snowfall",
+      "Rain",
+      "Jammu Kashmir"
+    ],
+    "source_count": 2,
+    "also_reported_by": [
+      "The Global Kashmir"
+    ]
+  },
+  {
+    "title": "At least four tourists killed as boulder crushes cab on Jammu-Srinagar highway",
+    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOUGhnXzU1X012LVhFWm5lN3hVQVFyWUlOWkpzQldTNE5wdUhWdWR5YXN5bk5wR0xQS2REcG95SDZtVkhCa3lYMW1lTUJvYkljWGREYkg0SUZ0RlJwaXYxaWpaRGNtblJudkRLX1ZFQnBYbmhlaFFzZ29kWFNVdVN4UWlTekw1Smd2WXpvRjkyVGpjdlNqTkg0bDZmTTdra3d4TWVVS0NSUUNtMEFZbUZRaF9JYl9MeUZmRVN3TmF3UXJWYTNDSGlWTGFFOWVjZEZKdlJfYTRfT2tmdWJObF9XZm5nTlVzWmpKM3p30gHyAUFVX3lxTE5GRnZZV1VhTnRPNjRiZ0FkVENYYUhVVHQ2dlBOcDNUbFVhcFR1R0FyYXNkZTRKclNRZURaelQtVm5ma0NRTmVFdVRXc3pMLWdscG5IMEVSYXpySDJPOTRYcFVkT0w3LXVDZndKU0x5ZXh5ZE9nWHR5RHllMUlhOVZWYjQ2aTZMN1JLc1V0TjVmUkZka0ZCZl9ILUxsd3M3ZkhhbmRORWc0V3IzTVdJZlV0T3ZId3RuMXlGQTJqRHdDT1JFWENoc1htMXZVMExkbmd6VDYwbWctdV9EbVpDTmd3dFgxajhvSUZwZlVJY292N1NB?oc=5",
+    "domain": "The Hindu",
+    "seendate": "Sat, 26 Dec 2026 03:01:02 GMT",
+    "source": "google_news",
+    "sentiment": -0.781,
+    "date": "2026-12-26",
+    "districts": [
+      "Srinagar",
+      "Jammu"
+    ],
+    "keywords": [],
+    "source_count": 5,
+    "also_reported_by": [
+      "Deccan Chronicle",
+      "Pragativadi",
+      "Republic World",
+      "The New Indian Express"
+    ]
+  },
+  {
+    "title": "Building Aspirtional J&K In 2027",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9EczVJQlpHMmZSVDRjNE5QWHJXWmQwRlVFdUJnMEdBMEwxZS1Qc2U3RkZ3VGJ5QTA5TWszbkd5MGpQTHVoVFlWZi1sbGU4a1NKMEs3Ti1McUxsQnNmUE1LWVNXcXc0X1l6UF9zX1RNVUNwUTJrYVBBQXRQak9XZw?oc=5",
+    "domain": "The Kashmir Horizon",
+    "seendate": "Sat, 26 Dec 2026 22:08:28 GMT",
+    "source": "google_news",
+    "sentiment": 0.0,
+    "date": "2026-12-26",
+    "districts": [],
+    "keywords": [
+      "Building Aspirtional"
+    ],
+    "source_count": 1,
+    "also_reported_by": []
+  },
+  {
+    "title": "Odia tourist died in Jammu & Kashmir.",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBFZnNUMWNTU21JWHN0OUd4RmlScHhMN1ZXeEpFMTZmeGUwVDQxZ1h2YWNuekd1Uk9Ta3pURE1CemJHTXMyWVpOQUc2T2tZYUh5M2hhZDRBSWVRUXpZV3c?oc=5",
+    "domain": "AIMA Media",
+    "seendate": "Sat, 26 Dec 2026 21:12:16 GMT",
+    "source": "google_news",
+    "sentiment": -0.5574,
+    "date": "2026-12-26",
+    "districts": [
+      "Jammu"
+    ],
+    "keywords": [
+      "Odia"
+    ],
+    "source_count": 1,
+    "also_reported_by": []
+  },
+  {
+    "title": "IMD issues red colour warning for heavy to very heavy rainfall and snowfall over J&K till tomorrow",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTnZMMlNhSTNiZkxWcm1KVHA1TGZOaENvbXpWVzMyaElQTjdUSG1oS0dEWHhxdlFzMzBZOXVKUlhPQkNpUjgyV25fVTJ3elM2LUd1MlowdkRFV2NKUTBoWU1Xd1BpU1Fja2N1LU54a2ZMX1BiRXNIZHBiYTJIMG8tMXVWTHJrRnpZTXBrc09BN1pjXzNKNkZjV1lkUVRySndLaTZqbWhKV0dHT1pOa1ZhRA?oc=5",
+    "domain": "News On AIR",
+    "seendate": "Sat, 26 Dec 2026 08:43:24 GMT",
+    "source": "google_news",
+    "sentiment": -0.34,
+    "date": "2026-12-26",
+    "districts": [],
+    "keywords": [],
+    "source_count": 1,
+    "also_reported_by": []
+  },
+  {
+    "title": "Cultural Round-Up 2026 A Year of Cultural Vibrancy",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcURMTldLby1hTGRFeEZvQ1FFcG9LX3RZa3E1LUVmWUVTMVFUSkMxSkpvV0p3cXhaR0Z6ZmZ6Y25RYV9VX0RJZGIwc0pPTE12QnZzUm10QWw4RDFRZEU5eUNVU2dIX1F2RTFMWnVRNzlQbXc3MTRoVW13aWRsZHNYRXNNYnNRWnMwRmfSAY4BQVVfeXFMUDlXNTNNLVVXMHNiOVNJaXpUdjBHa2pJdHdka09EZW5COHFoTHlncEtHY3Y5aXRrUlVtcjEzZWlUZXFoblFBZXJmWXIyODVkZG9XVF8wRS11U21qVnZRRGFPdFY2SkRHRGEtYU1pV2RTVlVFTzVCRnhsRUZOelpVVUtUVmwtQjZZaUNiZmJqZw?oc=5",
+    "domain": "Daily Excelsior",
+    "seendate": "Sat, 26 Dec 2026 22:30:58 GMT",
+    "source": "google_news",
+    "sentiment": 0.0,
+    "date": "2026-12-26",
+    "districts": [],
+    "keywords": [
+      "Cultural Round",
+      "Year",
+      "Cultural Vibrancy"
+    ],
+    "source_count": 1,
+    "also_reported_by": []
+  },
+  {
+    "title": "Snow cuts off Kashmir Valley, Ladakh, 10 dead",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1iQWNJY3hxU295UjdObi1sZGJoZkpMM0dPTXkweGtqODNQN0N3dmNFNkJmUlJjN0ZLLTctc0xsUjdzcGV4eS1KUF85SENNMmYwMFJJTl93MWJFb1FfU181WlhRNDRETC1ZMDNQVm1GMUdLeVVLY2FqeDJrT0RQNGvSAYwBQVVfeXFMUFdZbGdyN193b0gzQk45MHN1NVhQbTd3bjI2OEw3Tm9JcXhXcnFvZXNRVTNuVHg2RjJFVmRZTVBnQWk5N3Z2WVVla3N1d2I2Vm42X19PRXRWcWZnWWlCOXBNWmNkNl9xYlFnaTZVMzA4S2pudGZsNDk3UDY2MDMxWFJzMTZ6OFNXakVZNlU?oc=5",
+    "domain": "The Pioneer",
+    "seendate": "Sat, 26 Dec 2026 21:21:15 GMT",
+    "source": "google_news",
+    "sentiment": -0.7579,
+    "date": "2026-12-26",
+    "districts": [],
+    "keywords": [
+      "Snow",
+      "Kashmir Valley",
+      "Ladakh"
+    ],
+    "source_count": 1,
+    "also_reported_by": []
   },
   {
     "title": "Heavy Snowfall in J&K and Ladakh: 9 Dead, Avalanche Alert Issued, Flights Cancelled",
@@ -505,17 +691,25 @@
     "also_reported_by": []
   },
   {
-    "title": "IMD issues red colour warning for heavy to very heavy rainfall and snowfall over J&K till tomorrow",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTnZMMlNhSTNiZkxWcm1KVHA1TGZOaENvbXpWVzMyaElQTjdUSG1oS0dEWHhxdlFzMzBZOXVKUlhPQkNpUjgyV25fVTJ3elM2LUd1MlowdkRFV2NKUTBoWU1Xd1BpU1Fja2N1LU54a2ZMX1BiRXNIZHBiYTJIMG8tMXVWTHJrRnpZTXBrc09BN1pjXzNKNkZjV1lkUVRySndLaTZqbWhKV0dHT1pOa1ZhRA?oc=5",
-    "domain": "News On AIR",
-    "seendate": "Sat, 26 Dec 2026 08:43:24 GMT",
+    "title": "J&K snow havoc: 22 rescued in Udhampur, Army carries patient for 1 km in Kupwara",
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPZC1xdmNCc0tGOHRZZjVfWVRTdk1UWFczRDRCdldlU2ZWWUhSWm4wZWpBTTR6NmZNdEJzWnNQcWtTbmJlV3YydG1PRkxWdVpKUzk4Y090S1dpb3JjMjIwYXIyM2NWU09iaFVRXzJUanlVXy1leENKSndpVG5yVGZRaHhrcmdUNVRkUm1NcVlGR3hlUkxWU1JZZkQ3bzM2S1J0cVNFcWJnTV8tdXZOZ00xYm92OEw0Z0ZfcHpuMDBFRUpPWjZvTjlvM1FjRDBuelR0Y0x6M1BTNlB2OHcweVHSAeMBQVVfeXFMTmdfa0xBanpMUnI1QUNod2swYnd2ZUJCWWJtNDFVWC1kX0d2Y09WNXJaTlUyMjVob0FCV2M0OVBaRWQ3ZURqZ2hNZFFtSnlaTzFsM1EzY2tTRl84dXBtYjRJblI4N1FKNzR6b3dFY0FySHlCVGhzQlFxYjNBdWRhd0RsX2IwTWNrdmoxdkRjN1NrMklGZmRlbUVIYnB5amlLUUpDZEFiR1lOS1VDNV9ITGFocU5MQTZybnEtR1N5NTdzY2FvVG5TZ3FWbVdWbWJuNkpKQU5GVEdjX3JYSUZKN2J1ZlU?oc=5",
+    "domain": "The Times of India",
+    "seendate": "Sat, 26 Dec 2026 17:58:00 GMT",
     "source": "google_news",
-    "sentiment": -0.34,
+    "sentiment": -0.091,
     "date": "2026-12-26",
-    "districts": [],
-    "keywords": [],
-    "source_count": 1,
-    "also_reported_by": []
+    "districts": [
+      "Kupwara",
+      "Udhampur"
+    ],
+    "keywords": [
+      "Army"
+    ],
+    "source_count": 3,
+    "also_reported_by": [
+      "Daily Excelsior",
+      "Morning Kashmir"
+    ]
   },
   {
     "title": "Deadly winter fury hits J&K hard; 4 tourists among 9 killed, 7 missing",
@@ -523,14 +717,16 @@
     "domain": "Kashmir News Observer",
     "seendate": "Sat, 26 Dec 2026 15:54:59 GMT",
     "source": "google_news",
-    "sentiment": -0.8885,
+    "sentiment": -0.883,
     "date": "2026-12-26",
     "districts": [],
     "keywords": [
       "Deadly"
     ],
-    "source_count": 1,
-    "also_reported_by": []
+    "source_count": 2,
+    "also_reported_by": [
+      "The Kashmir Horizon"
+    ]
   },
   {
     "title": "Eyewitnesses Named Another Driver, Jammu Kashmir HC Quashes Eight-Year-Old Accident Case Against Man",
@@ -552,6 +748,86 @@
     ],
     "source_count": 1,
     "also_reported_by": []
+  },
+  {
+    "title": "Kashmir Records Heaviest Snowfall Since 2021; Sonamarg Gets 10 Feet",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNX013eXhweWgtRFdKdEpOLVlxNHdJN0VZMmdjTndsanlKY0ZsemNRZGx4dGFNVEJ1Y1NkbUdyZms4Y3RqRERjV09MRnE1VFozUFZzd2JrNWl0Y0RBbWlOSFgyZ0d5Vmo1QXd5QWpkR3Z0NmhRY2xzOWNqUHVnNV9vQ3hJQnE2WDQ5cThaXzN6Y3dZSUg2bHhvYTNJQUM?oc=5",
+    "domain": "The Global Kashmir",
+    "seendate": "Sat, 26 Dec 2026 16:32:26 GMT",
+    "source": "google_news",
+    "sentiment": 0.0,
+    "date": "2026-12-26",
+    "districts": [],
+    "keywords": [
+      "Kashmir Records Heaviest Snowfall",
+      "Since",
+      "Sonamarg Gets",
+      "Feet"
+    ],
+    "source_count": 4,
+    "also_reported_by": [
+      "Kashmir Life",
+      "Kashmir News Observer",
+      "The Kashmir Horizon"
+    ]
+  },
+  {
+    "title": "SCERT Jammu concludes 5-day training workshop",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUlo0TndXZ09SSFFCdnVyNHU3aTZyUGZSUmRlVDQtMXBicEtlYkFSSnVmRXNQc2taZlJVMDZtUGNsZjVaTE03cTBPN0RKX1BlcGtwV3pkUnl5ZUNld25wSjNFdmFITWRlbW4wQ25ORkxZWG1wV25iVHpMY0lRWkYxdDdLONIBhwFBVV95cUxNSElhOElMcFVyWjIwVTNlajJ1c3E1ZXBEY0o2dGx1YWI4Mm9rTDYwZmhEblM3NW9OUkpJWVFmNzBodURkbHc3cl9Pd2xkUnNVYU9BZXdJMWs3RXczYzVibFBnVU5DYm9GSGxyX3NpSXR3VkNyTGdrMkRhSlBSVkFRRmhJUUMtakU?oc=5",
+    "domain": "Daily Excelsior",
+    "seendate": "Sat, 26 Dec 2026 23:08:11 GMT",
+    "source": "google_news",
+    "sentiment": 0.0,
+    "date": "2026-12-26",
+    "districts": [
+      "Jammu"
+    ],
+    "keywords": [
+      "SCERT Jammu"
+    ],
+    "source_count": 1,
+    "also_reported_by": []
+  },
+  {
+    "title": "Sat Sharma inaugurates UT Powerlifting C’ship",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOYk9oajdxQVh3UVhab1pKS1hraFdVX0prZzE0SGZaTk5tWGRScWk0WWphQVlnU0cwVWNRMlpUOXp0aEhTV2ZIbVJMQlEzMnAyUS1YSTRfQmdSNGxFbmRqOXRBSjFpU2JoV0FkQlVSSmxKNkRvc2hOUGlhUDUxczVtM1pB0gGGAUFVX3lxTFBYUzFZSVFId0lwajY2ZGNpMVhldjFPalN4bm51QXlwbTFISzRaVHRhSlpvZ0Jiajkybm1WbU1fTnJhcWZBVzV3bXRUeEp1TUNvUng4R1p0cUVsSHdtTGxneWZ1c29fbUxKdmZtWDF5bUphdGd1TG5qOHJMdlB3MGt0VE1CWHFn?oc=5",
+    "domain": "Daily Excelsior",
+    "seendate": "Sat, 26 Dec 2026 23:00:10 GMT",
+    "source": "google_news",
+    "sentiment": 0.3612,
+    "date": "2026-12-26",
+    "districts": [],
+    "keywords": [
+      "Sat Sharma",
+      "UT Powerlifting"
+    ],
+    "source_count": 1,
+    "also_reported_by": []
+  },
+  {
+    "title": "Northern Railway to run special train from Srinagar to Katra amid highway closure, flight cancellations",
+    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNdlZQRzZ5YXRHVW92RFhzTVlhb0FJOTJYSmFCeTZJQmNBNjdoVU5NZF9Xb3YyR181aEktZU9GbUlENTZQcU01eHZ0WTZrdjJtUGlueVRIWjR1c2hkRzhGYmJYMHVhNFdhYkt0NWdlYXBiNDR5SXZrbncyaTRoLXhXNGV3Mk9McTdsUE8tUS1lVkpXYUl1Ymtyd3B6LUMyMUNIUkdLT042ZjJ3cHM3bS15N09NOTkwb3FnczZsR09jMUFTSVlqWG90ZENNVHJ1OHMyRFRGNk5yVzNJZ1ZyV0ktU1RRZ2ZUb0dzRjdIa9IB8gFBVV95cUxNVXBxQzJ4ZXpteHlnRE9kaGxYOEJkb2ZIcXZVZUVBUUpqdi1QSERLWFhFM19yY1M1YlcxMTluNXNxVVpZQTJNdTJPRFp5SGpsUldQUjhiaXFUVmJtMkY0MGpqNW1UcERWTHBZbkVvNExuY1hlTl9VTUpQdmd4Nm5xdlo1VmxLaURucDJIUU9WVFBrV1UwQ283VlhfZGdlcHNlbG1lcFFjanZXd05QSDF0b2FxM3B4Ul90WkhNdWF3em15VXozU25mWWtOeTRwZE5yRFRhRy16clRnNnhrSHRyQmdVZWtHbk8wS09CZFBWV1hJZw?oc=5",
+    "domain": "Greater Kashmir",
+    "seendate": "Sat, 26 Dec 2026 09:03:00 GMT",
+    "source": "google_news",
+    "sentiment": 0.208,
+    "date": "2026-12-26",
+    "districts": [
+      "Srinagar"
+    ],
+    "keywords": [
+      "Northern Railway",
+      "Katra"
+    ],
+    "source_count": 9,
+    "also_reported_by": [
+      "Daily Excelsior",
+      "Kashmir Life",
+      "Rising Kashmir",
+      "The Economic Times",
+      "The Global Kashmir",
+      "ThePrint"
+    ]
   },
   {
     "title": "JKSSB Opens Recruitment for 274 Sub-Inspector Posts",
@@ -591,29 +867,21 @@
     "also_reported_by": []
   },
   {
-    "title": "Northern Railway to run special train from Srinagar to Katra amid highway closure, flight cancellations",
-    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNdlZQRzZ5YXRHVW92RFhzTVlhb0FJOTJYSmFCeTZJQmNBNjdoVU5NZF9Xb3YyR181aEktZU9GbUlENTZQcU01eHZ0WTZrdjJtUGlueVRIWjR1c2hkRzhGYmJYMHVhNFdhYkt0NWdlYXBiNDR5SXZrbncyaTRoLXhXNGV3Mk9McTdsUE8tUS1lVkpXYUl1Ymtyd3B6LUMyMUNIUkdLT042ZjJ3cHM3bS15N09NOTkwb3FnczZsR09jMUFTSVlqWG90ZENNVHJ1OHMyRFRGNk5yVzNJZ1ZyV0ktU1RRZ2ZUb0dzRjdIa9IB8gFBVV95cUxNVXBxQzJ4ZXpteHlnRE9kaGxYOEJkb2ZIcXZVZUVBUUpqdi1QSERLWFhFM19yY1M1YlcxMTluNXNxVVpZQTJNdTJPRFp5SGpsUldQUjhiaXFUVmJtMkY0MGpqNW1UcERWTHBZbkVvNExuY1hlTl9VTUpQdmd4Nm5xdlo1VmxLaURucDJIUU9WVFBrV1UwQ283VlhfZGdlcHNlbG1lcFFjanZXd05QSDF0b2FxM3B4Ul90WkhNdWF3em15VXozU25mWWtOeTRwZE5yRFRhRy16clRnNnhrSHRyQmdVZWtHbk8wS09CZFBWV1hJZw?oc=5",
-    "domain": "Greater Kashmir",
-    "seendate": "Sat, 26 Dec 2026 09:03:00 GMT",
+    "title": "Jammu and Kashmir avalanche: Three killed, child missing as multiple avalanches hit Jammu and Kashmir",
+    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNN3hzejhDdDNrc2dkeWZJY0lHLTdPRUFkeGZwbG56N0VuNDRsNzdDUG8wU25kcUZGcnZnT2lCY0JEVW5PRGt6U0tCVnJCNFBaOFp6WXRLcjNBeDlWSnBmbGFnZlZqMWJnQ2hCZV9uWklJcFBqTVBGd2xHVnFtNzhaX3U0Q1dORUVQSWdLajh6N2s4QVdFVW9tT1VLUkVtbjhjWEs5cXRtaG44RmNRdTBJc0hUNFNEMkl1Mk5GTjF0SlFVbkZ0SEtTVHhXU3hZYlhIME5DRE9oNTVFazI3aXJLaVoyRENYQ3Jr?oc=5",
+    "domain": "Mid-Day",
+    "seendate": "Sat, 26 Dec 2026 11:11:00 GMT",
     "source": "google_news",
-    "sentiment": 0.224,
+    "sentiment": -0.8625,
     "date": "2026-12-26",
     "districts": [
-      "Srinagar"
+      "Jammu"
     ],
     "keywords": [
-      "Northern Railway",
-      "Katra"
+      "Three"
     ],
-    "source_count": 8,
-    "also_reported_by": [
-      "Daily Excelsior",
-      "Kashmir Life",
-      "Rising Kashmir",
-      "The Economic Times",
-      "The Global Kashmir",
-      "ThePrint"
-    ]
+    "source_count": 1,
+    "also_reported_by": []
   },
   {
     "title": "CM Omar appeals to people to avoid unnecessary travel amid inclement weather; urges strict adherence to safety advisories",
@@ -635,53 +903,19 @@
     ]
   },
   {
-    "title": "Jammu and Kashmir avalanche: Three killed, child missing as multiple avalanches hit Jammu and Kashmir",
-    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNN3hzejhDdDNrc2dkeWZJY0lHLTdPRUFkeGZwbG56N0VuNDRsNzdDUG8wU25kcUZGcnZnT2lCY0JEVW5PRGt6U0tCVnJCNFBaOFp6WXRLcjNBeDlWSnBmbGFnZlZqMWJnQ2hCZV9uWklJcFBqTVBGd2xHVnFtNzhaX3U0Q1dORUVQSWdLajh6N2s4QVdFVW9tT1VLUkVtbjhjWEs5cXRtaG44RmNRdTBJc0hUNFNEMkl1Mk5GTjF0SlFVbkZ0SEtTVHhXU3hZYlhIME5DRE9oNTVFazI3aXJLaVoyRENYQ3Jr?oc=5",
-    "domain": "Mid-Day",
-    "seendate": "Sat, 26 Dec 2026 11:11:00 GMT",
-    "source": "google_news",
-    "sentiment": -0.8625,
-    "date": "2026-12-26",
-    "districts": [
-      "Jammu"
-    ],
-    "keywords": [
-      "Three"
-    ],
-    "source_count": 1,
-    "also_reported_by": []
-  },
-  {
-    "title": "Kashmir Records Heaviest Winter Snowfall Since 2021",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUHEzajZIeU5TdTNVb1dXeHhVdnhWWXpaNVVRbXFrdTQ2SHhiRkV6eVJxOW9JTGVKZURGdWllVUlzbjNpNDB4aVFfN0RoZU5FSjFEdUNYb3oyRi1hWVpXaGZhTGUtdVQtUlpXYWc3ZDBJQS12MFZQWGVCSFlYbExKNU9xUU5wMVc3NkJV?oc=5",
-    "domain": "Kashmir Life",
-    "seendate": "Sat, 26 Dec 2026 16:47:18 GMT",
+    "title": "K H Snippets : Defining Moments Of The Week",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeW9SRV8ycWhKWXNFbVFzS1Z4ZVdnb2dhUm5iZGlDSUpHNGpYQ1JxVXVwWDQzaVVlODdobGVhcl9WdFZVUGtCUV9ZU0pSSnlaeE5tQTFMcDhHa2FQb29lMlI5QVIwRDdoMXhJWGg0VzZIVjVneXVHMDZDUEpEWHhIUTVCUjdPYkhNLVFQM3NjZw?oc=5",
+    "domain": "The Kashmir Horizon",
+    "seendate": "Sat, 26 Dec 2026 22:18:57 GMT",
     "source": "google_news",
     "sentiment": 0.0,
     "date": "2026-12-26",
     "districts": [],
     "keywords": [
-      "Kashmir Records Heaviest Winter",
-      "Snowfall Since"
+      "Snippets",
+      "Defining Moments",
+      "Week"
     ],
-    "source_count": 3,
-    "also_reported_by": [
-      "Kashmir News Observer",
-      "The Global Kashmir"
-    ]
-  },
-  {
-    "title": "Jammu and Kashmir: 85 km of new service roads planned to ease congestion on NH-44",
-    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPd3Uxd0ozVC1vR2t6SjZma2IyX3ZCYkRyQXJlNTM5RE1YWWRhYUZqSjE3UUIxaHo3U2RtSk5BYThtY1JTZ0NUZ21KdFA0alVMaFFhdWRLR2Rxa2Y4ZjBKUXJlS1daU3VhbG00RVdFcEhVU0ptclZMX0MwdW9mUFdZSldfR2dCUlMwTzZHajRUZWtqRS1fdkh6bGs5M19ORFk5cy1JaXRlZHhPbi1xNWs5Nl85OTdzdXQxLUNPNlFLVnZuVmtnOTlBS2FMMVFDV283dWt5WlFjONIB3gFBVV95cUxNVXo4bGIwTEY1MHFWeHhBX2NjcnVfTnBnc3lKWDh6ZVRqTFd0Yy1tODhSd1A5WjlHVmNHUUVwM1lqQ2RjTWZHdUdZUTZ5cTJncG1ISEFhTTc5bDdiZFdMN1ZTdE4zOVZoZmdiTWdNQWM4dk1IMF84ZUZwU2VnVm1VVTctOERJd2NZYVhwWl9BbDRpX29CRFZsR05uV1ZXckp6eXdCQmdFYVFEdWNudW92ekRtREhnYnlYN1V2R25Da29Md0ZqREctdC1WVWk2VER6OUp2UXg2MkYzSDVsM1E?oc=5",
-    "domain": "The Financial Express",
-    "seendate": "Sat, 26 Dec 2026 04:16:16 GMT",
-    "source": "google_news",
-    "sentiment": 0.3612,
-    "date": "2026-12-26",
-    "districts": [
-      "Jammu"
-    ],
-    "keywords": [],
     "source_count": 1,
     "also_reported_by": []
   },
@@ -703,6 +937,21 @@
     "also_reported_by": []
   },
   {
+    "title": "Jammu and Kashmir: 85 km of new service roads planned to ease congestion on NH-44",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPd3Uxd0ozVC1vR2t6SjZma2IyX3ZCYkRyQXJlNTM5RE1YWWRhYUZqSjE3UUIxaHo3U2RtSk5BYThtY1JTZ0NUZ21KdFA0alVMaFFhdWRLR2Rxa2Y4ZjBKUXJlS1daU3VhbG00RVdFcEhVU0ptclZMX0MwdW9mUFdZSldfR2dCUlMwTzZHajRUZWtqRS1fdkh6bGs5M19ORFk5cy1JaXRlZHhPbi1xNWs5Nl85OTdzdXQxLUNPNlFLVnZuVmtnOTlBS2FMMVFDV283dWt5WlFjONIB3gFBVV95cUxNVXo4bGIwTEY1MHFWeHhBX2NjcnVfTnBnc3lKWDh6ZVRqTFd0Yy1tODhSd1A5WjlHVmNHUUVwM1lqQ2RjTWZHdUdZUTZ5cTJncG1ISEFhTTc5bDdiZFdMN1ZTdE4zOVZoZmdiTWdNQWM4dk1IMF84ZUZwU2VnVm1VVTctOERJd2NZYVhwWl9BbDRpX29CRFZsR05uV1ZXckp6eXdCQmdFYVFEdWNudW92ekRtREhnYnlYN1V2R25Da29Md0ZqREctdC1WVWk2VER6OUp2UXg2MkYzSDVsM1E?oc=5",
+    "domain": "The Financial Express",
+    "seendate": "Sat, 26 Dec 2026 04:16:16 GMT",
+    "source": "google_news",
+    "sentiment": 0.3612,
+    "date": "2026-12-26",
+    "districts": [
+      "Jammu"
+    ],
+    "keywords": [],
+    "source_count": 1,
+    "also_reported_by": []
+  },
+  {
     "title": "Results without Answers",
     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9Od1hXNGpTd2FPY0JfUGkzM0RfY20xMFJ5ZTVTTHNFa3JRamZRc0NfejE4QWdaaFROVGszZzA4djAweWhpSWlJYUhkQkhiWkdpUmFvRWMtSHJ3WnN2dXA0UXI4X3p6aFVpXzhWMmVXaFNqREhWVTlFZzJaVQ?oc=5",
     "domain": "Kashmir Life",
@@ -719,49 +968,12 @@
     "also_reported_by": []
   },
   {
-    "title": "Sonamarg witnesses rare December snowfall, situation under control: CM Omar",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOeVlLSzVLemZ2OEJZQXZFbTd3Sm5BRjFTa1lLREJiTng3UWFULW10STgwbi13Q0VtT2pLbW1hOE1qQlI3ZkZUZHF6R2lZR01GdEc1bm95SDcxeTlyc2ZUSW4wZ3NYcllyeHlxakNiNXVMNm9CUkF0Q3Q1aTdpUmNvSnByTE5YcWpZQkJzdzhadF9xNlU5eEZCWkNBM2hzdGtJV3hvRGQyTFpoQmJMc1M1YWxYa3gxYnhTaW1LQ2VCM0RlczJpbFAwcEJaY3M?oc=5",
-    "domain": "Kashmir News Observer",
-    "seendate": "Sat, 26 Dec 2026 16:25:02 GMT",
-    "source": "google_news",
-    "sentiment": 0.0,
-    "date": "2026-12-26",
-    "districts": [],
-    "keywords": [
-      "Sonamarg",
-      "December",
-      "CM Omar"
-    ],
-    "source_count": 2,
-    "also_reported_by": [
-      "Daily Excelsior"
-    ]
-  },
-  {
-    "title": "Waheed Para Seeks Centre’s Intervention to Rescue Hundreds Stranded Near Meenamarg",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbVc0V0RhZVFMWGtKd09PZlNkN2tfd0JyT0xWV01UOWt5WnRjd25rdGNZdEdJRG1YeTBWenBGNGVlYjJrcnpPeDhnM1A1cjUyZTlidk43VVF2UXRnMWJjeFAyRm5zSWgwUWhpcmo2UEs4SEVYZFRXaDNHTGNiZDMzMnQ0eFVZbEk0MUoyeE04SnR1Zk84S2s1UktHdjc5Vy1kLUZCdlZUN3BtaERLNnhiTmZ3QQ?oc=5",
-    "domain": "Kashmir Life",
-    "seendate": "Sat, 26 Dec 2026 15:11:44 GMT",
-    "source": "google_news",
-    "sentiment": 0.5106,
-    "date": "2026-12-26",
-    "districts": [],
-    "keywords": [
-      "Waheed Para Seeks Centre",
-      "Intervention",
-      "Rescue Hundreds Stranded Near",
-      "Meenamarg"
-    ],
-    "source_count": 1,
-    "also_reported_by": []
-  },
-  {
     "title": "SPO Honorarium Hike Reflects PM Modi’s Concern for J&K",
     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1IcHV6c0ZwREpvYTk4dnlpaGtiZlhMOGZtWnVIYURlZDUzOGdlV1N5WHpRdXZ5ZGVYd3BSM0dEOWhPcUJFdms3TUZHNTN4OEZQMU05bmVYVEdnNHYybVYyMmRTdzJ2dEo1?oc=5",
-    "domain": "www.newsage.in",
+    "domain": "https://www.newsage.in/",
     "seendate": "Sat, 26 Dec 2026 16:32:41 GMT",
     "source": "google_news",
-    "sentiment": 0.244,
+    "sentiment": 0.1779,
     "date": "2026-12-26",
     "districts": [],
     "keywords": [
@@ -769,13 +981,57 @@
       "PM Modi",
       "Concern"
     ],
-    "source_count": 5,
-    "also_reported_by": [
-      "Daily Excelsior",
-      "Pragativadi",
-      "Press Information Bureau",
-      "The Hans India"
-    ]
+    "source_count": 1,
+    "also_reported_by": []
+  },
+  {
+    "title": "Heritage Under Encroachment",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBQSEhKb2FmVXBWTlhyc19iNlpjcWUtNXh0RGtDR1dYRzNDU0hDN1c3c1EzNEpzYXZEdTNzbDJTN0VtejFieGNFeEk5bEIyeWtxUVVrZVVwVXN2dm9saUp0dGFqbDY4R2lPd2pN0gFvQVVfeXFMUEt0NmZuRERVWXBFMFFzSnd3TkdtV0Jad3BDOVBJNVJBcHFSZHFFSXdjb1lscFJCbnhlVmRfdEJjZVQtajgxTFlweC03Q0VQdmdiblBnYm5vSVBmcjhPbzBscENtNkNRVXJQZklFQmQ4?oc=5",
+    "domain": "Daily Excelsior",
+    "seendate": "Sat, 26 Dec 2026 22:50:33 GMT",
+    "source": "google_news",
+    "sentiment": 0.0,
+    "date": "2026-12-26",
+    "districts": [],
+    "keywords": [
+      "Heritage Under Encroachment"
+    ],
+    "source_count": 1,
+    "also_reported_by": []
+  },
+  {
+    "title": "Rather mourns seven deaths in weather incidents",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeWZnWjgxVURSSEJHbHpQbmhOX2ZsRW1CXzNVY0I2bno1QnpsSHNsZGhDQWlLMWV6TkMtclRjSmpBX1VMYTQ2Y0ZyZUhkUFlISWd1dkdOSlhlUWVqUDI3a3JsYXh4bERHaGkyZ1VuRXMwc3IyZFlxemFZRkp1dTI5ZUFpSUN4ZUdRZGtwTWNUbmJINzQzSHc?oc=5",
+    "domain": "Rising Kashmir",
+    "seendate": "Sat, 26 Dec 2026 20:11:37 GMT",
+    "source": "google_news",
+    "sentiment": -0.5267,
+    "date": "2026-12-26",
+    "districts": [],
+    "keywords": [
+      "Rather"
+    ],
+    "source_count": 1,
+    "also_reported_by": []
+  },
+  {
+    "title": "J&K Chief Secretary Directs Departments To Fast-Track Circular Economy Policy, Sets 2035 Targets For Zero Landfills",
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNdjdSWk8tek9JLXhydmk5VEowWUhieFJnWGZSYlJoRW10UndQclhNUi1yTU1TNlVSN1Zpd2pxNzhmRnNHRFBvTFlWTE5ESmQ2c2NNQUdEeW5aYWVEUUVhN0RrcFNXZGxfWk5fR1RkLUZYanMwNnVnTlloemtNUjhzenY1QVJKSzNYeUU0VWFFbU45SWpTYTVCTlNqd3VETlhDVGRRTDlJQzQ0aEJwbkd2SXpEVFFGV0laZjdENUVBMTVxLVN5UW9JSkZyZWdQcFpEaTJuMXhVaHRZWVk?oc=5",
+    "domain": "The Global Kashmir",
+    "seendate": "Sat, 26 Dec 2026 09:48:46 GMT",
+    "source": "google_news",
+    "sentiment": 0.0,
+    "date": "2026-12-26",
+    "districts": [],
+    "keywords": [
+      "Chief Secretary Directs Departments",
+      "Fast",
+      "Track Circular Economy Policy",
+      "Sets",
+      "Targets Zero Landfills"
+    ],
+    "source_count": 1,
+    "also_reported_by": []
   },
   {
     "title": "Kashmir Human Shield Case: J&K High Court Stays NHRC Order, Directs Govt To Deposit Rs 5 Lakh For Victim",
@@ -816,9 +1072,81 @@
     "also_reported_by": []
   },
   {
+    "title": "Ashwani Kumar gets honorary doctorate",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9nd0NyVnUwNlJ1RWhKWExKVFZwVV91dzJTMFZpa1dHMUh3NjNVcHEyZjh1YTYwWkRVOW9CSHc5VGt1NHdISFFJZ0thTTlfVHlCQ3lsendCZzEyVEZpSE4ycVkyZl9Sc0t3elZaTldRc19MY1p1TkNiVdIBfEFVX3lxTFBvR2lBeUhCSm9ZdGJLcklObUR1Q1I1bUxqQ0JickltUVNWdHZGZmtGRnBhRm9OWjQ2Y0pJMTBPeWtIN01MelZiMmYtXzJMNC0xNy1kbkZjazZ5ZG9lWWhZZG90UlZ2LXJlUFhYdnFSY2piUVRucUt1WVdKUEg?oc=5",
+    "domain": "Daily Excelsior",
+    "seendate": "Sat, 26 Dec 2026 22:50:33 GMT",
+    "source": "google_news",
+    "sentiment": 0.34,
+    "date": "2026-12-26",
+    "districts": [],
+    "keywords": [
+      "Ashwani Kumar"
+    ],
+    "source_count": 3,
+    "also_reported_by": [
+      "Brighter Kashmir",
+      "Scoop News"
+    ]
+  },
+  {
+    "title": "Waheed Para Seeks Centre’s Intervention to Rescue Hundreds Stranded Near Meenamarg",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbVc0V0RhZVFMWGtKd09PZlNkN2tfd0JyT0xWV01UOWt5WnRjd25rdGNZdEdJRG1YeTBWenBGNGVlYjJrcnpPeDhnM1A1cjUyZTlidk43VVF2UXRnMWJjeFAyRm5zSWgwUWhpcmo2UEs4SEVYZFRXaDNHTGNiZDMzMnQ0eFVZbEk0MUoyeE04SnR1Zk84S2s1UktHdjc5Vy1kLUZCdlZUN3BtaERLNnhiTmZ3QQ?oc=5",
+    "domain": "Kashmir Life",
+    "seendate": "Sat, 26 Dec 2026 15:11:44 GMT",
+    "source": "google_news",
+    "sentiment": 0.5106,
+    "date": "2026-12-26",
+    "districts": [],
+    "keywords": [
+      "Waheed Para Seeks Centre",
+      "Intervention",
+      "Rescue Hundreds Stranded Near",
+      "Meenamarg"
+    ],
+    "source_count": 1,
+    "also_reported_by": []
+  },
+  {
+    "title": "Sonamarg witnesses rare December snowfall, situation under control: CM Omar",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOeVlLSzVLemZ2OEJZQXZFbTd3Sm5BRjFTa1lLREJiTng3UWFULW10STgwbi13Q0VtT2pLbW1hOE1qQlI3ZkZUZHF6R2lZR01GdEc1bm95SDcxeTlyc2ZUSW4wZ3NYcllyeHlxakNiNXVMNm9CUkF0Q3Q1aTdpUmNvSnByTE5YcWpZQkJzdzhadF9xNlU5eEZCWkNBM2hzdGtJV3hvRGQyTFpoQmJMc1M1YWxYa3gxYnhTaW1LQ2VCM0RlczJpbFAwcEJaY3M?oc=5",
+    "domain": "Kashmir News Observer",
+    "seendate": "Sat, 26 Dec 2026 16:25:02 GMT",
+    "source": "google_news",
+    "sentiment": 0.0,
+    "date": "2026-12-26",
+    "districts": [],
+    "keywords": [
+      "Sonamarg",
+      "December",
+      "CM Omar"
+    ],
+    "source_count": 3,
+    "also_reported_by": [
+      "Daily Excelsior",
+      "kashmirreader.com"
+    ]
+  },
+  {
+    "title": "J&K Kalarippayattu team secures rankings at KIYG",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQLTNOY3VlUkJNN1R5OENuZTVQUnRSZFptVW5MYWJWNU1UcnREelhoZl8zYmNLaWtmTGF1T1pBNlZGeDUwUzZEM2llWkFZbVNQT3V6OTVBNHgwZ2lIWEMxRTkxZVJnMWlsYzBYMTJYYXhpdTJJbktHNC1EZGNCSUphQXpNZ0trdw?oc=5",
+    "domain": "Daily Excelsior",
+    "seendate": "Sat, 26 Dec 2026 22:50:58 GMT",
+    "source": "google_news",
+    "sentiment": 0.3182,
+    "date": "2026-12-26",
+    "districts": [],
+    "keywords": [
+      "Kalarippayattu",
+      "KIYG"
+    ],
+    "source_count": 1,
+    "also_reported_by": []
+  },
+  {
     "title": "Snow, showers lash Kashmir for second day",
     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRmJ0YjZ6ay1iWFg4dmJaVkFSLXd0SVBCcGpIeG9yZ1lYUW95ai1ETkF0eXY0UEgzVjNOM2FoRTgwckY1WmtUOWs2d1B5d0d3RTRDNzk2OThhRHp1clpZaHJ2QUxCeUdtdTRRNVRWb0pva3VyaXdxdVlkSmkweWdabmVDTHpSc1NW?oc=5",
-    "domain": "thekashmirimages.com",
+    "domain": "The Kashmir Images Newspaper",
     "seendate": "Sat, 26 Dec 2026 18:37:29 GMT",
     "source": "google_news",
     "sentiment": 0.0,
@@ -834,63 +1162,76 @@
     ]
   },
   {
-    "title": "J&K Chief Secretary Directs Departments To Fast-Track Circular Economy Policy, Sets 2035 Targets For Zero Landfills",
-    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNdjdSWk8tek9JLXhydmk5VEowWUhieFJnWGZSYlJoRW10UndQclhNUi1yTU1TNlVSN1Zpd2pxNzhmRnNHRFBvTFlWTE5ESmQ2c2NNQUdEeW5aYWVEUUVhN0RrcFNXZGxfWk5fR1RkLUZYanMwNnVnTlloemtNUjhzenY1QVJKSzNYeUU0VWFFbU45SWpTYTVCTlNqd3VETlhDVGRRTDlJQzQ0aEJwbkd2SXpEVFFGV0laZjdENUVBMTVxLVN5UW9JSkZyZWdQcFpEaTJuMXhVaHRZWVk?oc=5",
-    "domain": "The Global Kashmir",
-    "seendate": "Sat, 26 Dec 2026 09:48:46 GMT",
+    "title": "Special train ferries 1,100 passengers from Srinagar to Katra amid bad weather",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZkE1RExWRGozZ28yRUNTbXJBSWtJNWJ4RTlIdW0tVDhpV2NxbFZ3dk1aR0hwcFVaWWpqUWw5MkRsdDh2U1RoZkFLUEd2eTFfRGFvdE5QRlFGQktoTmV4NmVaVDNzOUF3Yy03Q2k1Ym1fX3dPVXBBY1RwNnZ5VnVqR0dfQThRbkYtUXFPNEh5TGExamxhZE1wbmt1dXVBOERFbWdQR3VWS0t1N2FERlZRaklXMGNSUjdxbFlONGNfV2p1b0R3aXVvY1JXNNIB0AFBVV95cUxPNTBNT1ByekQxbTh5WWFMdFJNNDktTUlHQjRuMy1PbkkteW5fbWJvUjkyU3l1ZUp4eGVoVDZkYjNEU3ltZFMzaVhuYXprZW85VlBiaVM2cm43R25uaUZEbEIxdXNaQ0RISExzRkVVeUNJTU0zcHlvV0hnb19JeTRDVDJobDNOSk9KeV9WTS16UllnakI1WjlmZXhHSFR1eW9ZeVh4MHZmZU9kMGg3WmU4MnR1WW1jQ0tnblNhZ2lKMzlmLUZxa1podFRmR05vWlps?oc=5",
+    "domain": "Greater Kashmir",
+    "seendate": "Sat, 26 Dec 2026 12:32:41 GMT",
+    "source": "google_news",
+    "sentiment": -0.114,
+    "date": "2026-12-26",
+    "districts": [
+      "Srinagar"
+    ],
+    "keywords": [
+      "Special",
+      "Katra"
+    ],
+    "source_count": 3,
+    "also_reported_by": [
+      "Kashmir Age",
+      "Vartha Bharati"
+    ]
+  },
+  {
+    "title": "NLU Jammu movement to intensify as 10-day deadline expires; Coordination Committee constitutes seven specialised panels",
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQdDdkSG16b0pkbW1NeHdmUm94ODdOT2s3X3kwWEFpUjlQNkJfMndmM1gydWRvM3hiY01ob2pHeHN4SFRGQlBjTlNzbm5xNkVKTW9nVWpkSERaZTFvUThsaVR4dFZISHpocWhuWlF3VDRxWmphMC0tRk9rS0FYbm51Z2FfXzQ3MmZXQ3dsTktpeFdVajhjT3hlYWRwM0RSbzNRUTZMYlpYbWs4b2ZPckJiUUFwWE85RFAtaV9xSmRyY09FTDZJaFFKSHE4Qk5XclZqNXkzV2NFaUE?oc=5",
+    "domain": "Statetimes",
+    "seendate": "Sat, 26 Dec 2026 19:47:29 GMT",
     "source": "google_news",
     "sentiment": 0.0,
     "date": "2026-12-26",
-    "districts": [],
+    "districts": [
+      "Jammu"
+    ],
     "keywords": [
-      "Chief Secretary Directs Departments",
-      "Fast",
-      "Track Circular Economy Policy",
-      "Sets",
-      "Targets Zero Landfills"
+      "NLU Jammu",
+      "Coordination Committee"
     ],
     "source_count": 1,
     "also_reported_by": []
   },
   {
-    "title": "J&K snow havoc: 22 rescued in Udhampur, Army carries patient for 1 km in Kupwara",
-    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOZ19rTEFqekxScjVBQ2h3azBid3ZlQkJZYm00MVVYLWRfR3ZjT1Y1clpOVTIyNWhvQUJXYzQ5UFpFZDdlRGpnaE1kUW1KeVpPMWwzUTNja1NGXzh1cG1iNEluUjg3UUo3NHpvd0VjQXJIeUJUaHNCUXFiM0F1ZGF3RGxfYjBNY2t2ajF2RGM3U2sySUZmZGVtRUhicHlqaUtRSkNkQWJHWU5LVUM1X0hMYWhxTkxBNnJucS1HU3k1N3NjYW9UblNncVZtV1ZtYm42SkpBTkZUR2NfclhJRko3YnVmVdIB4wFBVV95cUxOZ19rTEFqekxScjVBQ2h3azBid3ZlQkJZYm00MVVYLWRfR3ZjT1Y1clpOVTIyNWhvQUJXYzQ5UFpFZDdlRGpnaE1kUW1KeVpPMWwzUTNja1NGXzh1cG1iNEluUjg3UUo3NHpvd0VjQXJIeUJUaHNCUXFiM0F1ZGF3RGxfYjBNY2t2ajF2RGM3U2sySUZmZGVtRUhicHlqaUtRSkNkQWJHWU5LVUM1X0hMYWhxTkxBNnJucS1HU3k1N3NjYW9UblNncVZtV1ZtYm42SkpBTkZUR2NfclhJRko3YnVmVQ?oc=5",
-    "domain": "The Times of India",
-    "seendate": "Sat, 26 Dec 2026 17:58:00 GMT",
+    "title": "J&K 2026: Sinha, Omar’s Dual Engine",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9mc3U1U3ZxbWtpTDZSTTVUT2x4X3M3anJhazlwRk44U1JnZk9RTk5OVVo2ZE94eF9Zald1ODhsRmlvOEZ6WkRXY2hfWUtKUlNoUHlxTTJqU1ZlMW5tOGgzYVI1QWJPZnRySGJBRlRYcWFiODVndHJ3VVdUT0R6Zw?oc=5",
+    "domain": "The Kashmir Horizon",
+    "seendate": "Sat, 26 Dec 2026 22:21:15 GMT",
     "source": "google_news",
-    "sentiment": -0.068,
-    "date": "2026-12-26",
-    "districts": [
-      "Kupwara",
-      "Udhampur"
-    ],
-    "keywords": [
-      "Army"
-    ],
-    "source_count": 4,
-    "also_reported_by": [
-      "Daily Excelsior",
-      "Morning Kashmir"
-    ]
-  },
-  {
-    "title": "Kashmir University Postpones All December 28 Examinations",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWjVORDNHV0w5SEVqazYtUURvVUJUQ3IwVnF1OTF6WDI5UTZXRzN4aFozbndTOUwxc05KR0d6VHlKVlJ3ZmNSaEJqNFk1eVJvWU50b1BTZWhEejJwdUpYbVNsRUJZSWhhMzRCNFI4REtiMG1rNWl5Tndjd3R1MFhQaF8tYXlMU0thWWVudkhyendHMkE?oc=5",
-    "domain": "Kashmir Life",
-    "seendate": "Sat, 26 Dec 2026 10:22:52 GMT",
-    "source": "google_news",
-    "sentiment": -0.273,
+    "sentiment": 0.0,
     "date": "2026-12-26",
     "districts": [],
     "keywords": [
-      "Kashmir University Postpones All",
-      "December",
-      "Examinations"
+      "Sinha",
+      "Omar",
+      "Dual Engine"
     ],
-    "source_count": 2,
-    "also_reported_by": [
-      "The Global Kashmir"
-    ]
+    "source_count": 1,
+    "also_reported_by": []
+  },
+  {
+    "title": "J&K 2026: LG Sinha’s Pivot",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1uM3Ffa1lFQ0E1SHRnei1vaWtUZHJCSHQtX1gzUUI5cTdlNV8wWmcySGpkNktfaDFVc2QzSGZkSXlYNDQ1a2o5a3dhTlZxTm5GckVQSWRVQkEwRFBmdHZxYWM5cjdXZXBYZ3JYWXFBUzVmcE0?oc=5",
+    "domain": "The Kashmir Horizon",
+    "seendate": "Sat, 26 Dec 2026 22:11:26 GMT",
+    "source": "google_news",
+    "sentiment": 0.0,
+    "date": "2026-12-26",
+    "districts": [],
+    "keywords": [
+      "LG Sinha",
+      "Pivot"
+    ],
+    "source_count": 1,
+    "also_reported_by": []
   },
   {
     "title": "Rana flags off 65-member J&K contingent for inter-state tribal exchange",
@@ -898,16 +1239,88 @@
     "domain": "thekashmirimages.com",
     "seendate": "Sat, 26 Dec 2026 18:15:24 GMT",
     "source": "google_news",
-    "sentiment": 0.194,
+    "sentiment": 0.0,
     "date": "2026-12-26",
     "districts": [],
     "keywords": [
       "Rana"
     ],
+    "source_count": 3,
+    "also_reported_by": [
+      "The Kashmir Horizon",
+      "The Tribune"
+    ]
+  },
+  {
+    "title": "Snowfall in Kashmir | Winter wonderland for tourists, a test of gritty survival for locals",
+    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOVkxWNTk4b3lpU1Z5eVc1WXVrRjlrWm9QYVhMaVhNRWhaQWZCLUsyaW8za3EyU0VzMGpPSmFKM3ltWUloaU91dWRSMTNURVVtOFRLdzlkeWxXV0lOQk1fcnRMaVNWUjAtSC1PSHRVN2t4b1U4UnY3X2tnZjZvTzBMM29jcXd0STJDb1lGTUEwU0JsX0JfU1A2ci02T25hdzlnOEhLSTVTTGhwRzFVV2RiQmY5NUVPYzRtenpXc2lxZE92S0V4X1IwTjNuSFQ3cW9yRUllb0dwTFVwYVFTbHp6MDV3?oc=5",
+    "domain": "Deccan Herald",
+    "seendate": "Sat, 26 Dec 2026 11:43:20 GMT",
+    "source": "google_news",
+    "sentiment": -0.271,
+    "date": "2026-12-26",
+    "districts": [],
+    "keywords": [
+      "Snowfall",
+      "Winter"
+    ],
     "source_count": 2,
     "also_reported_by": [
-      "Kashmir Convener"
+      "Rising Kashmir"
     ]
+  },
+  {
+    "title": "Boulder, avalanche kill seven in Jammu and Kashmir",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBCRmRfT05zZ1QycVZEanRQeUQzMW1JUGxEeDRDOE5vaV9OQlNDdldTa1NMWl9hdlZwSUNmTDdHUmtnZ01NUU5fUERiVWplOHlzSEkwQ09LSGwzODN2YUFudDg3cG93eFl1OTJjaEdtWm1oTnU5QzZTc2dlNW3SAYIBQVVfeXFMTVoySi16U0FnaHNsRDViaW8zZFNMeWNUZjZmZHJJZGd3S1pfcFNMYUw1X3FQSlhNRHFWSU1ucEZZVTFrWUNvd1VrWXNkSG1PeTlwRzVsXzRsbS1YaUtwLXpWM1BuTkt4dGtUNGN3dGt3UmtOeXdXVjBwX1pLRno2Z2ZoQQ?oc=5",
+    "domain": "The Avenue Mail",
+    "seendate": "Sat, 26 Dec 2026 05:04:06 GMT",
+    "source": "google_news",
+    "sentiment": -0.836,
+    "date": "2026-12-26",
+    "districts": [
+      "Jammu"
+    ],
+    "keywords": [
+      "Boulder"
+    ],
+    "source_count": 1,
+    "also_reported_by": []
+  },
+  {
+    "title": "CS calls for time-bound implementation of J&K Circular Economy Policy",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNOVg1T0MtVGgzaVlUR0JfUU1qbW1mWFgzQkljMGpKaVZjTG9DUlRKMmk4ajNISnpreGxscFBnYzRkMVN6UUw3UEhRZkJwQl9raFFoMk1HQmplNmRZdnExWWhvSnZjcl9NUVhfNEZ5dHZLdnV6MmJuTkhNMUV6ZHZqVEJSUmUxYnh5WGxMTzRET0JxbGRrRXBuYlgtU0FndmFhUWJaQ3F6SjZBNXlJVVE?oc=5",
+    "domain": "The Kashmir Images Newspaper",
+    "seendate": "Sat, 26 Dec 2026 18:27:22 GMT",
+    "source": "google_news",
+    "sentiment": -0.306,
+    "date": "2026-12-26",
+    "districts": [],
+    "keywords": [
+      "Circular Economy Policy"
+    ],
+    "source_count": 3,
+    "also_reported_by": [
+      "Daily Excelsior",
+      "The Tribune"
+    ]
+  },
+  {
+    "title": "Modi committed to simultaneous ‘Vikas, Virasat,’ deeply sensitive towards J&K: Dr Jitendra",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOGlRdnJZUHVoWjVNdnhXd0lYRk1PZHl3MkVnU2tGdHc0RFJrUEZObGxFWXpvV1FOdUF6TTZRaVVjSER6Q0JLcFNUOTZXVmR2V0Z0RUVwNjJSWXZINnU3TXVBbUZJQmRTZU5SS3BNOVB6MFZpbFFmY0JNME52ZGRpZFRWYkJ5akRmN3dOeFJOQkd4SUs3ZVM5U3lvV0hIQmd5aXZraXJGU091dHRqVXBpM1JjVHF4VTjSAbsBQVVfeXFMT2VsTTVENVJxV3U5OGpSQmJzckpDNnBfZnhMeHpmaHhCdjRnV3pNVDk5MXFQQjhPV1NQYXozQUd3Nk5UY1lsd21pa1lQWU9sVGV6aFRHM1p3bzZfbU40LUVJLUg4aGhHVThmMjJaUUxOa2p4U2JYNkMxc3FlUkU1VlVnb2N4VHZrUGd3Ql85bnQ1c1l4dk85WVFOcjI2Q1RBTnNveDlBYkotYXg4THBlckE1cDVhakNqOFZLWQ?oc=5",
+    "domain": "Daily Excelsior",
+    "seendate": "Sat, 26 Dec 2026 23:00:31 GMT",
+    "source": "google_news",
+    "sentiment": 0.2732,
+    "date": "2026-12-26",
+    "districts": [],
+    "keywords": [
+      "Modi",
+      "Vikas",
+      "Virasat",
+      "Dr Jitendra"
+    ],
+    "source_count": 1,
+    "also_reported_by": []
   },
   {
     "title": "J&K admin steps up snowfall response, puts emergency teams on alert",
@@ -923,79 +1336,21 @@
     "also_reported_by": []
   },
   {
-    "title": "Special train ferries 1,100 passengers from Srinagar to Katra amid bad weather",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZkE1RExWRGozZ28yRUNTbXJBSWtJNWJ4RTlIdW0tVDhpV2NxbFZ3dk1aR0hwcFVaWWpqUWw5MkRsdDh2U1RoZkFLUEd2eTFfRGFvdE5QRlFGQktoTmV4NmVaVDNzOUF3Yy03Q2k1Ym1fX3dPVXBBY1RwNnZ5VnVqR0dfQThRbkYtUXFPNEh5TGExamxhZE1wbmt1dXVBOERFbWdQR3VWS0t1N2FERlZRaklXMGNSUjdxbFlONGNfV2p1b0R3aXVvY1JXNNIB0AFBVV95cUxPNTBNT1ByekQxbTh5WWFMdFJNNDktTUlHQjRuMy1PbkkteW5fbWJvUjkyU3l1ZUp4eGVoVDZkYjNEU3ltZFMzaVhuYXprZW85VlBiaVM2cm43R25uaUZEbEIxdXNaQ0RISExzRkVVeUNJTU0zcHlvV0hnb19JeTRDVDJobDNOSk9KeV9WTS16UllnakI1WjlmZXhHSFR1eW9ZeVh4MHZmZU9kMGg3WmU4MnR1WW1jQ0tnblNhZ2lKMzlmLUZxa1podFRmR05vWlps?oc=5",
-    "domain": "Greater Kashmir",
-    "seendate": "Sat, 26 Dec 2026 12:32:41 GMT",
+    "title": "Kashmir University Postpones All December 28 Examinations",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWjVORDNHV0w5SEVqazYtUURvVUJUQ3IwVnF1OTF6WDI5UTZXRzN4aFozbndTOUwxc05KR0d6VHlKVlJ3ZmNSaEJqNFk1eVJvWU50b1BTZWhEejJwdUpYbVNsRUJZSWhhMzRCNFI4REtiMG1rNWl5Tndjd3R1MFhQaF8tYXlMU0thWWVudkhyendHMkE?oc=5",
+    "domain": "Kashmir Life",
+    "seendate": "Sat, 26 Dec 2026 10:22:52 GMT",
     "source": "google_news",
-    "sentiment": -0.217,
-    "date": "2026-12-26",
-    "districts": [
-      "Srinagar"
-    ],
-    "keywords": [
-      "Special",
-      "Katra"
-    ],
-    "source_count": 4,
-    "also_reported_by": [
-      "Daily Excelsior",
-      "Kashmir Life",
-      "Vartha Bharati"
-    ]
-  },
-  {
-    "title": "CS calls for time-bound implementation of J&K Circular Economy Policy",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNOVg1T0MtVGgzaVlUR0JfUU1qbW1mWFgzQkljMGpKaVZjTG9DUlRKMmk4ajNISnpreGxscFBnYzRkMVN6UUw3UEhRZkJwQl9raFFoMk1HQmplNmRZdnExWWhvSnZjcl9NUVhfNEZ5dHZLdnV6MmJuTkhNMUV6ZHZqVEJSUmUxYnh5WGxMTzRET0JxbGRrRXBuYlgtU0FndmFhUWJaQ3F6SjZBNXlJVVE?oc=5",
-    "domain": "thekashmirimages.com",
-    "seendate": "Sat, 26 Dec 2026 18:27:22 GMT",
-    "source": "google_news",
-    "sentiment": -0.229,
+    "sentiment": -0.2732,
     "date": "2026-12-26",
     "districts": [],
     "keywords": [
-      "Circular Economy Policy"
-    ],
-    "source_count": 2,
-    "also_reported_by": [
-      "Daily Excelsior"
-    ]
-  },
-  {
-    "title": "Snowfall in Kashmir | Winter wonderland for tourists, a test of gritty survival for locals",
-    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOVkxWNTk4b3lpU1Z5eVc1WXVrRjlrWm9QYVhMaVhNRWhaQWZCLUsyaW8za3EyU0VzMGpPSmFKM3ltWUloaU91dWRSMTNURVVtOFRLdzlkeWxXV0lOQk1fcnRMaVNWUjAtSC1PSHRVN2t4b1U4UnY3X2tnZjZvTzBMM29jcXd0STJDb1lGTUEwU0JsX0JfU1A2ci02T25hdzlnOEhLSTVTTGhwRzFVV2RiQmY5NUVPYzRtenpXc2lxZE92S0V4X1IwTjNuSFQ3cW9yRUllb0dwTFVwYVFTbHp6MDV3?oc=5",
-    "domain": "Deccan Herald",
-    "seendate": "Sat, 26 Dec 2026 11:43:20 GMT",
-    "source": "google_news",
-    "sentiment": 0.0,
-    "date": "2026-12-26",
-    "districts": [],
-    "keywords": [
-      "Snowfall",
-      "Winter"
+      "Kashmir University Postpones All",
+      "December",
+      "Examinations"
     ],
     "source_count": 1,
     "also_reported_by": []
-  },
-  {
-    "title": "Boulder, avalanche kill seven in Jammu and Kashmir",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBCRmRfT05zZ1QycVZEanRQeUQzMW1JUGxEeDRDOE5vaV9OQlNDdldTa1NMWl9hdlZwSUNmTDdHUmtnZ01NUU5fUERiVWplOHlzSEkwQ09LSGwzODN2YUFudDg3cG93eFl1OTJjaEdtWm1oTnU5QzZTc2dlNW3SAYIBQVVfeXFMTVoySi16U0FnaHNsRDViaW8zZFNMeWNUZjZmZHJJZGd3S1pfcFNMYUw1X3FQSlhNRHFWSU1ucEZZVTFrWUNvd1VrWXNkSG1PeTlwRzVsXzRsbS1YaUtwLXpWM1BuTkt4dGtUNGN3dGt3UmtOeXdXVjBwX1pLRno2Z2ZoQQ?oc=5",
-    "domain": "The Avenue Mail",
-    "seendate": "Sat, 26 Dec 2026 05:04:06 GMT",
-    "source": "google_news",
-    "sentiment": -0.88,
-    "date": "2026-12-26",
-    "districts": [
-      "Jammu"
-    ],
-    "keywords": [
-      "Boulder"
-    ],
-    "source_count": 3,
-    "also_reported_by": [
-      "Oherald",
-      "The Statesman"
-    ]
   },
   {
     "title": "Historic First: Vande Bharat Trains Serve As Kashmir’s Sole Lifeline Amid Heavy Snowfall",
@@ -1016,82 +1371,36 @@
     "also_reported_by": []
   },
   {
-    "title": "‘Sonamarg, Other Areas Witnessed Unexpectedly Heavy Snowfall’: CM Omar Abdullah",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVkpjaVlWZVYzdFM4RkNjbi1lakQtRi00azR0cHNySnJKdE1iWHZmQkhLcWVjMGx1NldYRUthRlpRN1JRTXE1N3NrSUNhUjU5QUg3Q0loaU1hRzNKTlYxRXNOOG5zMGEtY2JLUENuVTBGRXB6X1c4T2t3VFJ2ZXA0anBMRzV6TlU4QU9Gcm50OWFCNXpNSkRKTjBWT3dDM0c5MTNuS3dNVzY4MzA?oc=5",
-    "domain": "Kashmir Life",
-    "seendate": "Sat, 26 Dec 2026 14:57:39 GMT",
-    "source": "google_news",
-    "sentiment": 0.0,
-    "date": "2026-12-26",
-    "districts": [],
-    "keywords": [
-      "Sonamarg",
-      "Other Areas Witnessed Unexpectedly",
-      "Heavy Snowfall",
-      "CM Omar Abdullah"
-    ],
-    "source_count": 1,
-    "also_reported_by": []
-  },
-  {
-    "title": "Jammus Fourth Tawi Bridge Safe, Minor Sliding Due To Ongoing Restoration Work: Dy CM",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMk5lNzVXbTk1M19BcnBDYm5ONXdFd09iRGdENTV6dE1RRk9EWE9UeWhROU9CY0x6THJrbl9PYVAwWnVEcmRvbGRlNzJTczlVSnVQNjgtMVczSlFDQmpfMF9QekNlR2xta3o5WnVYaEdoUmRmZkltUzAxZUV2UXhPWXBPYUpMYmlaelRYaU9vZERWVjRoc2lWOVkyU1dET0pwQXRQa25EVkhfSVlpUDNQZ1o1emLSAbgBQVVfeXFMTkVYdHNyZWNIUXk0ZHN6MGpBQVozUUZDbDM3ZHU1WHIyalk0OFBpajM3Sjk4NzlqMDlwUVNuQXNIa1RqYmlKaUxYQ2tYcVRDSjRMeXlWbVZaRlBQU3lFM0hzZW44cE1lWEx6cE1EWURVYXZKZDZyU3NSSmRHN2tmN21RVjlYOVZ1Um93YVVUb21NbXg3Y2p5MEw5TDA4cEtpcUlBZmJTdE1yNVpoclJaOEJkYmRvMGdCdA?oc=5",
-    "domain": "Daily Excelsior",
-    "seendate": "Sat, 26 Dec 2026 14:23:50 GMT",
+    "title": "Good Governance across J&K",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4zT3htRUVNTzdGbTNlcTJtZ0lZTXludmwyczZNcjVkeHVNZERaYzlkUnNUSU9IZXBKeHZqSUYwUzRqN0U0NHBZRW5hWGhPSC12SEhuNEhWUzFFUXhVN0d5UV9PUQ?oc=5",
+    "domain": "Bold News",
+    "seendate": "Sat, 26 Dec 2026 18:46:54 GMT",
     "source": "google_news",
     "sentiment": 0.4404,
     "date": "2026-12-26",
-    "districts": [
-      "Jammu"
-    ],
+    "districts": [],
     "keywords": [
-      "Jammus Fourth Tawi Bridge",
-      "Safe",
-      "Minor Sliding Due",
-      "Ongoing Restoration Work",
-      "Dy CM"
+      "Good Governance"
     ],
     "source_count": 1,
     "also_reported_by": []
   },
   {
-    "title": "Preserve Kashmiri Language, Cultural Heritage for Future Generations: MLA Rajinder Premi",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTDhRX3d1NTlfcTNPRUt5ekVJdkVaQktVOTMtWEJTc2lMcFJnVTJXYlhMcjJGZ3A1WHJuNmZSYmpHd0lmYnVYVVJqY0tUN2Y4UXd5aGhqa3dSMDhiTzdPLTExVExSYThLUVJUVjlWU3Q5eUJ5Q1RMTUxZcU5ENEN0WXhLNWtpc1R6X0Z1OUtBUl9naHE1VTdMdVFyNWZmQQ?oc=5",
-    "domain": "Only Kashmir",
-    "seendate": "Sat, 26 Dec 2026 15:10:15 GMT",
+    "title": "Balbir presents his book ‘Education’ to Kakkar",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPYzRhTGJCVjJCMWkxcXZxTVJKRVo4b241QWlJbUt4bXlUa1pIVEZjbGhnWl8xQnRqM0ZwejBicTZ6a0dlOUdnMmkyekVNdzhuVW9KZ2FsWF81SkFfbXBUbjcxRk94VzFEXzIxSXY0c2tmQmZmT2dYazgtcXhsOEFSWnpR0gGGAUFVX3lxTE5QUHZ4NG9iVTRORG9IOGp5Yjd0NUxLYzQzNkJBdFV6bFVoNFR4bWhPMV8ydFlIZ0paLUVTUGNpYVhBRERzenB2d1NBS2t1MWh5V2V5X1RzU1JxU19PbzJaZG4yREFqbXVuZGRjcUM0MkxFSXZ4aC05U1FqcURoc2Yzd1hJVDNR?oc=5",
+    "domain": "Daily Excelsior",
+    "seendate": "Sat, 26 Dec 2026 23:08:14 GMT",
     "source": "google_news",
     "sentiment": 0.0,
     "date": "2026-12-26",
     "districts": [],
     "keywords": [
-      "Preserve Kashmiri Language",
-      "Cultural Heritage",
-      "Future Generations",
-      "MLA Rajinder Premi"
+      "Balbir",
+      "Education",
+      "Kakkar"
     ],
     "source_count": 1,
     "also_reported_by": []
-  },
-  {
-    "title": "South Kashmir: Police Urges Residents Along Nallah Banks to Evacuate as Water Level Rises",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcTRiREIwXzRlSEk5RHUxWHdiMTVzVWdsdWJHVWlnRl9UMTFGaWdPNUdpWEk2WUhrM3pJVWNfd0ItMUNHb0hPUG5DdjJyTDR6MGpXN1N0NU9yUnQyNjh5THdKN0tNWFFiM2NLb1JSRndlblRUNWFrV3pXLWQtc1J4RFpjdDA3d3dzQWM1TTgxNmxkUTQ4cUllbUZnWDVWQWk5ZnVrMEIwTkZvc3ZwbG1pclU4RWthVkhVMzhtOA?oc=5",
-    "domain": "Kashmir Life",
-    "seendate": "Sat, 26 Dec 2026 14:26:45 GMT",
-    "source": "google_news",
-    "sentiment": 0.0,
-    "date": "2026-12-26",
-    "districts": [],
-    "keywords": [
-      "South Kashmir",
-      "Police Urges Residents Along",
-      "Nallah Banks",
-      "Evacuate",
-      "Water Level Rises"
-    ],
-    "source_count": 2,
-    "also_reported_by": [
-      "The Global Kashmir"
-    ]
   },
   {
     "title": "JKSSB Announces 274 Sub-Inspector Posts In Home Department; Online Applications From January 22",
@@ -1112,78 +1421,12 @@
     "also_reported_by": []
   },
   {
-    "title": "Seven People Die in Kashmir Within 24 Hours; Girl Still Missing After Bandipora Avalanche",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVS1ZN1NrdlhmbFdZdEZKZ25hU2V5NXBaVGdUelY0OTFTR2Z4N1IxNF9SY1pqMmlhSmNfck83c1E3RV90WFgySjk3WkZxZU51ZG16enAydGlYZ3FEYjhwc0hZSnJrdVAwUGk0N2tIZmVkNkdiSFM4VnExTE9WS1FTUlNPT3VVT2Fwdk9CRjFWd05rMEVEQkpzNFVSVnlnaGZ5UVJ5OHdTQWpZQzA1LXlIZDJXeE5QX05scmc?oc=5",
-    "domain": "The Global Kashmir",
-    "seendate": "Sat, 26 Dec 2026 15:03:43 GMT",
+    "title": "J&K announces weightlifting team for nationals",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNS0xuY0dmNUxJOXFWS21VT2dPd3h0NXNNNlZMSU5CbDhuQkdCZGRJS0NhQ3Azc3FfRkVkZ0EwRjVHZ25qMEVFQnBaRXRsaG94QU5rNWgxUkhHbjVnOFlDMGJYc3U4N3JIbnc4RW5peC1sbl9ZRFdza3YtTDhJekJ0b1d6b9IBhwFBVV95cUxNU2dqV2UyR1hBaTV4YlVOdFQ3aEcwaGtOVXREUnIyNldXYzN3dmM4N3ZRVWJuem9xQU5HYm5BWmJlY2JCcG5VR081N3VkelhwZV9jN3VSaHB0SjZYeURPRnQxcFZQZTNOdUdQSHR4ams4RkdGTWQ0VTVxRmFDYnFBSllWaUJBSlk?oc=5",
+    "domain": "Daily Excelsior",
+    "seendate": "Sat, 26 Dec 2026 22:50:08 GMT",
     "source": "google_news",
-    "sentiment": -0.8519,
-    "date": "2026-12-26",
-    "districts": [
-      "Bandipora"
-    ],
-    "keywords": [
-      "Seven People Die",
-      "Kashmir Within",
-      "Hours",
-      "Girl Still Missing",
-      "Bandipora Avalanche"
-    ],
-    "source_count": 1,
-    "also_reported_by": []
-  },
-  {
-    "title": "All Srinagar flights cancelled, Vaishno Devi yatra halted as J&K faces weather fury",
-    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZ25wR0V2NUF1R3VEU2RsUk5aWnR1TzRTcTJLT2xiblI4akxZUFVPYndIdW8zTkZxY0dKcklkaGRUMmlYc2w4NmozMlRqQzAzM0xVUVFjcWdUa3l3TTh6QTJzdlVrMEwzOW5CTmdqRUdTa3pEclRhR2JPWFh1UnRUNENncFVreGJvQU0wNzJUbGloWU1WSkhSUUZ3MmtrVldLRktNWWNGaG4wcExITlY3cjNzVWQtaXlqZ01GZXJYYlpjLThzTllWbUFLQ2hKaWZBWFZta9IB2gFBVV95cUxOVTJfTE1uZ1RYbUxPQ042MWl6cUJwcWh3ZnQyNUhYdTlsakNVcDNrSmJvd0tfa0p4ekJDcFk5Mms0V2k0LWFSaTBaZk9Uc2JVU1F4SWF1OVRycG84UGNCcUY3SkJZZTR4dXRudWVDRmtJYWQ2OEJhZ3VTaVVDaFNDTnc4LThmbG5TQUFSQTdfcUVBc0xtLXRYTE5rNWhRM1lOQndiYzZuQ3Q5X1RZaF8wbWNGU0JBZTV2cnJTcmVrSVpoZDZIOTdjRnFJMzJwbnBYUVZERkduSXJaQQ?oc=5",
-    "domain": "India Today",
-    "seendate": "Sat, 26 Dec 2026 03:44:57 GMT",
-    "source": "google_news",
-    "sentiment": -0.425,
-    "date": "2026-12-26",
-    "districts": [
-      "Srinagar"
-    ],
-    "keywords": [
-      "All Srinagar",
-      "Vaishno Devi"
-    ],
-    "source_count": 17,
-    "also_reported_by": [
-      "ABP Live English",
-      "Greater Kashmir",
-      "Kashmir Age",
-      "Kashmir Independent Media Service",
-      "Kashmir Life",
-      "Kashmir News Observer",
-      "Kashmir Observer",
-      "News On AIR"
-    ]
-  },
-  {
-    "title": "Centre hikes monthly honorarium of J&K special police officers by Rs 3,000",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRldKd1ZYaWd2QVVKbkxrSGdmblVma3docGtORFkxNWlHMG1XMThXVGJXTmpwYnRwNENsQnVxRjFvMjhwNEdKalBMamVKMU1yS1ZwNk5qamowNEllVkFFaTR4cThscFFPRFE2ZDVkdlNfV203Ui10cjV5T25Fcmk0SFRDX0I3MkRDbzdrYnVXMlFVRnc2SHd4VWVIX1pMSUV5UXBPb19OM3dpTHlTTWEtY1I2ZGgzWVZldjduVjF2cklGRFMw0gHKAUFVX3lxTE1Tci1KSDEyWjVXR1p1U19HWkdsTXBHYUpLZW9zVVc4MjlzbG00SmZheGhpaldqaURLdTY3amlGN1J6QW94cEtYU0hmaGllUmw5VjNpWXRWaXFOVjNJbUxRZjYtRmNqekJRSjdEQ2kxYWF3WkxOUFkyUjROQl80MDZIYXd4enpidGp1UjlnTndyT2JlMnUtQzZtVlpITl9pZmpFRC1SeTJqcVhfQi12SVc1SlRNYmJuQTFPbG9SbHpjNEU3c1FHUUhrY3c?oc=5",
-    "domain": "Telegraph India",
-    "seendate": "Sat, 26 Dec 2026 02:46:17 GMT",
-    "source": "google_news",
-    "sentiment": 0.41,
-    "date": "2026-12-26",
-    "districts": [],
-    "keywords": [
-      "Centre"
-    ],
-    "source_count": 3,
-    "also_reported_by": [
-      "Dailyhunt",
-      "Greater Kashmir"
-    ]
-  },
-  {
-    "title": "9 dead, 7 missing as snow paralyses Kashmir; flights cancelled, highway shut",
-    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQlRzWDA5ZWR1VVA0Q2dseDlVanBhYWFBRFQ2Mi1RQ2s3WkVRaHhtbklXb01wRGxUbzM2SEhVUXhZY3A1Zk44WW5ITTJOSmZib3g1dllEUXJMZlI1RjBSNzF3QU01bDRJR1lxY2NfQmNVeUdrVHRobHN0eTRMeXZfbk4tQkNBQUFNZmU5M0luaEhaMEdEZElyRUNIRHlWNHpkTWZwZHR6SGdOcVJiaFhFR0Mta3ZadHFNeWVFUTVxSFA0a2ZpeDlLaFVVNHBzNGc?oc=5",
-    "domain": "Deccan Herald",
-    "seendate": "Sat, 26 Dec 2026 08:56:57 GMT",
-    "source": "google_news",
-    "sentiment": -0.8176,
+    "sentiment": 0.0,
     "date": "2026-12-26",
     "districts": [],
     "keywords": [],
@@ -1191,42 +1434,34 @@
     "also_reported_by": []
   },
   {
-    "title": "Avalanche alert in 7 J-K districts after 3 deaths, rescues, travel chaos",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQR0hIRnJ6cDFIYTRVc1pYd3Y3SVB3dHl1WTRFSWhOa21lRERKZkpubF95NlZXdUlvSXNZekhDQndEMHN3QW9tOFFjYjQyME1ENTZoVVB2R0JoeFBDR3VURnVMeHJYckN2TGQ1eHJpQzlQUHVGWmJ3UHg4ZlJ3SGk4czRTUDBwZTZPWVp1cGNWbUZMTmxaSV9MSEFXTG5vb2hubGt1eW5oU2FRTWVJdHpVeHIxbXpoT05BRVdfSlVrYXJFTDB1LUVfRUN1MjA?oc=5",
-    "domain": "The Federal",
-    "seendate": "Sat, 26 Dec 2026 14:18:38 GMT",
+    "title": "Vaishno Devi Yatra suspended amid heavy rainfall, snowfall in J&K",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZ1poWjlRRGcyejRxLXUybElUYjdZcjJhOFVFUG5PaDk1QWxDWm85akNKOXZIZFFZRm1PVFdLdkx2c0F2aTRHRFl2cGkwekc5a1JkeDhoTFlBTlVXck0yMFpTLTJKWkJYcDdqdE5IN0d2UFJUWXZaNUtoOFZXT3hRNWR4OHJvVV9ScVg1MERfTDExczQ?oc=5",
+    "domain": "News On AIR",
+    "seendate": "Sat, 26 Dec 2026 11:08:45 GMT",
     "source": "google_news",
-    "sentiment": -0.5267,
+    "sentiment": -0.439,
     "date": "2026-12-26",
     "districts": [],
     "keywords": [
-      "Avalanche"
+      "Vaishno Devi Yatra"
     ],
-    "source_count": 1,
-    "also_reported_by": []
-  },
-  {
-    "title": "Rain and snowfall likely to continue in J&K till Dec 28",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSjh6UjBOR2FfeGxiX044TWVsUkhxSV9IaWJDdXVCelJNZmpPc2RPQkFNUnBESGRSTGxVMHhoeXRQUnRJUmdqQzRXUHFXeThGb3JKZDYzdFU0bjJKcmJXaEdUYUhnWXRWdVcxanRGWkNiXzU0TVlPY0ZXcHNSczBTd0RYaDdfRnc?oc=5",
-    "domain": "Revoi.in",
-    "seendate": "Sat, 26 Dec 2026 08:00:36 GMT",
-    "source": "google_news",
-    "sentiment": 0.0,
-    "date": "2026-12-26",
-    "districts": [],
-    "keywords": [
-      "Rain"
-    ],
-    "source_count": 2,
+    "source_count": 9,
     "also_reported_by": [
-      "Greater Kashmir"
+      "ABP Live English",
+      "Dailyhunt",
+      "Greater Kashmir",
+      "India Today",
+      "Kashmir Independent Media Service",
+      "Kashmir Life",
+      "Kashmir Observer",
+      "The Statesman"
     ]
   },
   {
     "title": "Why the National Conference Has a Valid Case Against J&K’s Nominated MLAs",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOd190cWUzVVBOMEJCSW1uT2p1ZU56WUN3X1BkSEloQkNWLV9IS0E4Z2RoRTlxQ09qR2EwamFUb2tDamotZ3ktcU9rc2FkN01Zam02Sm5LZTd2ZGt4clZHbkpIVF9SM3h0UzdBcWY3Z1JOVVlFV0RxZTlSVGtGRjA2VnpKekIwVG9NTlBUQVlHaVdKdC1JX0VabEpn0gGsAUFVX3lxTE0zWld0dE9WOURkcDEtRmtfM0pZTGlDeUhXcmxuVm9BU3k4cWhhYnZPQjJQby1TaFE0TUQzSXIyeFMxWmp5NV9sN3pCdEZQUnA2R3lmRTBzQXMxZVpmdHpXa1BReFJMeXRDaWFDTjEtX043VF9JR1lTTmVMMXRUS0d3UzQ0TEN3NkRRdlJQbkliVGxqUjJCZC11NWI5cW9EOUU5bWJ5QS0xQUxEZ2M?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSDBoaEVkOHBlSUFSaXVhcGJpZEU5Y1pSX3FJaFBGci11RkRySVIwTm9rS1V3NllpNVpqT0k1LUNvZjBYMk1JeGNPVGwxVlV2TnBFOU84YjhZWkxvMjhiZjJSZWY2U3h3T1BNcmw2d0VqdWR0dDlJTll4ZFdNenBWYTJKTDZYU21uVG5ab0FCZGxsZ01CbGU5YTZQNExGaHJvM2wxSHhVa9IBrAFBVV95cUxNM1pXdHRPVjlEZHAxLUZrXzNKWUxpQ3lIV3JsblZvQVN5OHFoYWJ2T0IyUG8tU2hRNE1EM0lyMnhTMVpqeTVfbDd6QnRGUFJwNkd5ZkUwc0FzMWVaZnR6V2tQUXhSTHl0Q2lhQ04xLV9ON1RfSUdZU05lTDF0VEtHd1M0NExDdzZEUXZSUG5JYlRsalIyQmQtdTViOXFvRDlFOW1ieUEtMUFMRGdj?oc=5",
     "domain": "TheWire.in",
-    "seendate": "Sat, 26 Dec 2026 04:02:20 GMT",
+    "seendate": "Sat, 26 Dec 2026 04:06:45 GMT",
     "source": "google_news",
     "sentiment": 0.0,
     "date": "2026-12-26",
@@ -1236,92 +1471,53 @@
       "Valid Case Against",
       "Nominated MLAs"
     ],
-    "source_count": 2,
-    "also_reported_by": []
-  },
-  {
-    "title": "Vaishno Devi Yatra Suspended Amid Rain, Snow; Hundreds of Pilgrims Stranded in Katra",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONmhIN2E3d0NGYlk2cVZlbHBmLUpOX0Q0Rk5SU0xCV2dsUEFXaFBxalR1ZGRjMDh6c3ZQNW9WaWstQmEwcjJnZ0dzUEJ5WHBXWVdZZDdwUjZZcUpSa0tBdGVEQ05ERjE4anExeU9RSndGS2JpRDloWWowaV94YkYyUkFaVXc0VXV1U251eEp2bFdzenZyZ0xFUkp6Zk8wRUJLSF9ObHd6Y1F3ODZqNUU5OUFR?oc=5",
-    "domain": "The Global Kashmir",
-    "seendate": "Sat, 26 Dec 2026 16:55:41 GMT",
-    "source": "google_news",
-    "sentiment": -0.4767,
-    "date": "2026-12-26",
-    "districts": [],
-    "keywords": [
-      "Vaishno Devi Yatra Suspended",
-      "Rain",
-      "Snow",
-      "Hundreds",
-      "Pilgrims Stranded",
-      "Katra"
-    ],
     "source_count": 1,
     "also_reported_by": []
   },
   {
-    "title": "No Immediate Flood Threat in Kashmir as Jhelum Levels Remain Stable: Official",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUTFtUnJxWG9Nb3l2bndXWnkzdTdOYmNiV3ZmcWZpQXNoak8wZ1hjZE9EVERPQl95a2RxWWtXb2FCZm4xNmxaVEJHS2VuQ0djZXpFR2ZWeW0xVGdRM3UybHU2ZEdlSUo3bGx4ZDNyNVM4bzBQNGprWVJ6TDRMcGFGcGdQYTd1MkxPZTB5ZFpGMUtjbVZlckZTRS1tcExZc3lvU1VrNm9CTXFseWdw?oc=5",
-    "domain": "Kashmir Life",
-    "seendate": "Sat, 26 Dec 2026 17:18:18 GMT",
+    "title": "Avalanches, Boulder Strike Claim Nine Lives Across J&K, Ladakh; 25 Rescued",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORTBZTjRycUYyOUdZb2RmQ284c00tcHNwLTVJTTJMcWFUdl9QNnpCb0hGYW5PWGtxSEllRjF4ZFI0ajRNbHdHeERtY3N2UlN0cGdhS3FVMG9ZMzNMdUJMclIwOEpEY2NpckVBem1sd2JhdWNFQVY1OUI3WHdUWWh2ZGw3bEI4UUlPT1NxYTRBeFM0aTA5ajlEbk1B0gGeAUFVX3lxTFBlS2YtSFY5OWpkT2llQUdBSFYyeWxFTFRpZ3pFMWhxa2hfc19IcmlqbmFmeTJMRVpfNE5SaHVYOXhHOU02dzVUaUZjeUp5UV93VzBqcnU5OVk1RHF2aHRBdFJlQjFRSC1LeWJ6RjBRSHEyaVJqWEVZUzN4RmtOckozUlJ0TW44WW1XVkE2SFlMNl9KcnhpclQ5SFR5REFn?oc=5",
+    "domain": "Daily Excelsior",
+    "seendate": "Sat, 26 Dec 2026 14:02:01 GMT",
     "source": "google_news",
-    "sentiment": -0.2311,
+    "sentiment": 0.2023,
     "date": "2026-12-26",
     "districts": [],
     "keywords": [
-      "No Immediate Flood Threat",
-      "Jhelum Levels Remain Stable",
-      "Official"
-    ],
-    "source_count": 1,
-    "also_reported_by": []
-  },
-  {
-    "title": "Why Did Thunderstorms Strike Kashmir During Chillai Kalan?",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMExpdmxENWcyM3RIcjFmMVBOYmlUXzZlYkN0LUZhSURWX0lkSjhESnIyWGhmRnpWRUhKM1JhQ0x3QmdNX0pjVG9yM2V0bFdkM3dKazJia2FfRWlBQ1RDM0V1NlVqc1o3ZU0tQklydk5KSUFkeExobmNqZ1Bpc2xxeENSZVhBbnFiRnd1aE03cw?oc=5",
-    "domain": "Kashmir Convener",
-    "seendate": "Sat, 26 Dec 2026 16:46:28 GMT",
-    "source": "google_news",
-    "sentiment": -0.25,
-    "date": "2026-12-26",
-    "districts": [],
-    "keywords": [
-      "Why Did Thunderstorms Strike",
-      "Kashmir During Chillai Kalan"
-    ],
-    "source_count": 1,
-    "also_reported_by": []
-  },
-  {
-    "title": "Nine Killed as Avalanches, Boulder Strike Wreak Havoc Across JK, Ladakh",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaGxCTDZHWWFfRzE0MjZHQXloM3lhNW1oV2FXNFVwa1lrdFcyYnhnMWlTempiWldBcXNyTUJSTUJ2ZVJmTVVEVG9XT2d2bmt0eUduLU84T2tHRVBwbW1tN0dwanlmZ0dyNWhjY1BySl9lRHFDZWFwRjdPNEZZdzIzMGIwaG5EdXpPdzJXRktVSXNFNTNuYjZDNGdmYXdxaHM?oc=5",
-    "domain": "Kashmir Convener",
-    "seendate": "Sat, 26 Dec 2026 17:53:17 GMT",
-    "source": "google_news",
-    "sentiment": -0.8779,
-    "date": "2026-12-26",
-    "districts": [],
-    "keywords": [
-      "Nine Killed",
       "Avalanches",
-      "Boulder Strike Wreak Havoc",
-      "Across JK",
-      "Ladakh"
+      "Boulder Strike Claim Nine",
+      "Lives Across",
+      "Ladakh",
+      "Rescued"
     ],
     "source_count": 1,
     "also_reported_by": []
   },
   {
-    "title": "Vande Bharat trains remain only link to Kashmir as snow disrupts connectivity",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRVJqSDJsM0ZWNVBRZW1DXzJKNTNUMFBtRS1kRTZTUmxheTBXZ0FheTNjMjI0enZ2VlY3bWVVdGFQMF9VWDJqajRIWTRmN2ozaUlVdHBXZWd6WndSSFJBUlBHN29EQkVSRWNBY3NXLWtoQ2VpblBaM1VqMFBKX0p4c1JFdHJvZU50UGZNZlZVMmw0VnBmX0hXUVd1dkFFWWxUUDlNcVJlNW40NnVXM0hMLVRUWDhDbEZGM3BmaNIBwAFBVV95cUxOOWxUeGVpeGd0am5SWTVEQ09DY2thc0pwd2Fqby05bUU2VVZUdkpzNXBNelNGTjlNWThVMTBwVktId1ZZY2s3LXVjRl9KRHU0WWxKSFR0OU5tTUdzLVowRUh5WExYVnE3NUxRTU51Smw0U2JVTy1SZUluUGtlaGRYVGdXdDRiME11aDM2VFRnN2lLNjdlVzFGNF9wMEhYSzczcndrNzhWdUdDa0pyc1loVjhIRlUzZDZYZzFNVFZvWFg?oc=5",
-    "domain": "The Tribune",
-    "seendate": "Sat, 26 Dec 2026 05:11:56 GMT",
+    "title": "J&K CM expresses grief over 7 deaths in avalanche, boulder strike incidents",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxON2RPemV3UmtMN2ZuWngtbmt1UGNJampXNTZIRnBrdXMtcElOMmFKMGFBMlRleGhiTW9KNUZBaWJFZndadmpaM0VPQ01tcTAzeEthejFJWXU3Wl9nZ0JmeFBDY3hXaGxnWnoxRnFEejg3Ri0tbDFxRk9iRUlSZ1V1b3JwZVhaeW1ObGRuZ2dlVm1KOWwyZDVWSEhZUkp1VEswNDJ5MEp4bjRrS29oNlIzYV91YzF1alNxS3I2OVc0T0NGOHBUMmRNbEg0cUbSAdMBQVVfeXFMUDBBM1lHSk16TzZhQkQwZXRHX0g0Ym1LR2ZhSHRFLUpCQWZ5azlYaTRZZXdvUU1UbDM0ZFduR0NjOFhwQ3hncUpBM2liRU9DclpKUHFtMmxuS0hWdjJFMTJGZEY0amhHbVlsRmY3OEQ5aTFwTHBuRXhCa1BBdlB2czVxRkxEcGFOQXFaczVyVG95b3BaUkRFdm1id2JaMk5hM3NrdFp5RlN0S1pFbThDWUtVanVXRVp5aUNTSmFnOWkyYXdSSmVGRThZQ3AtTEVrM1M3bw?oc=5",
+    "domain": "The Hindu",
+    "seendate": "Sat, 26 Dec 2026 08:41:45 GMT",
+    "source": "google_news",
+    "sentiment": -0.8126,
+    "date": "2026-12-26",
+    "districts": [],
+    "keywords": [],
+    "source_count": 1,
+    "also_reported_by": []
+  },
+  {
+    "title": "Judicial Academy organizes orientation prog on Cyber Laws",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRE10MEZoNFpoTElIdlFseWI4UXNFak5jd3R1ZXJyS01UZEhmZlhwRkpHX1dyb1hZbHI4cVhMYmdPWWhXNHAwb1RORHlCa2VLbVdIb3VHaXoxMUtZaHlXbHlpMV9pem1qX2FLN3l4YzZXeExseVBoUEtKV2VvWnptU1pSMERLNGJrcXNWakNrS3Z0TknSAZcBQVVfeXFMTzdJMnNkTVBqTjd3N0gwaXV2U1l1SW1HLW8tS3lwZkFCUG9Qcjl0NGdmNTFURUlNdlhELUZNdWdHQWdERGJpTXlON1VPRjcxNjZ4Y2t1RDVrOXVkLUZvQjZOUW1lYnZicEwycVZJYXVGM1paUE1mWlFBeXJ2QmllRlZtcWZENlNZZ1lvMHluMmI1UlVROGFGTQ?oc=5",
+    "domain": "Daily Excelsior",
+    "seendate": "Sat, 26 Dec 2026 23:05:37 GMT",
     "source": "google_news",
     "sentiment": 0.0,
     "date": "2026-12-26",
     "districts": [],
     "keywords": [
-      "Vande Bharat"
+      "Judicial Academy",
+      "Cyber Laws"
     ],
     "source_count": 1,
     "also_reported_by": []
@@ -1349,7 +1545,7 @@
     "domain": "Daily Excelsior",
     "seendate": "Sat, 26 Dec 2026 12:33:16 GMT",
     "source": "google_news",
-    "sentiment": 0.4588,
+    "sentiment": 0.318,
     "date": "2026-12-26",
     "districts": [],
     "keywords": [
@@ -1357,6 +1553,27 @@
       "Example PM",
       "Sensitivity Towards",
       "Dr Jitendra Singh"
+    ],
+    "source_count": 2,
+    "also_reported_by": [
+      "Press Information Bureau"
+    ]
+  },
+  {
+    "title": "J&K: Four died, 4 injured after massive shooting stone hits vehicle on Jammu-Srinagar Highway",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQll6SWVsZl91cHU3cl9NazdWV0RsZ1pqRmhWTGtqV2NFVkgyVUZPYktqc0RqN0trc2FwRmdGcWxEZTNFMjFwY2RTVVVxZUh2cEp3Y1ZuWGVuQkpJZGJPTVVySjRKRXd0X2FFZE9lSXQ1ckZuQWg2ZS1HSUR1RVdoZ3Z0RmVwbkQyNnhsUXh6ZWR5WC1GemNmTkZsMHlvVFdFMFJGazVWd0d3djVYc1UxOTNpY0h3MjA?oc=5",
+    "domain": "News On AIR",
+    "seendate": "Sat, 26 Dec 2026 08:18:18 GMT",
+    "source": "google_news",
+    "sentiment": -0.765,
+    "date": "2026-12-26",
+    "districts": [
+      "Srinagar",
+      "Jammu"
+    ],
+    "keywords": [
+      "Four",
+      "Srinagar Highway"
     ],
     "source_count": 1,
     "also_reported_by": []
@@ -1382,38 +1599,6 @@
     "also_reported_by": []
   },
   {
-    "title": "J&K: Four died, 4 injured after massive shooting stone hits vehicle on Jammu-Srinagar Highway",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQll6SWVsZl91cHU3cl9NazdWV0RsZ1pqRmhWTGtqV2NFVkgyVUZPYktqc0RqN0trc2FwRmdGcWxEZTNFMjFwY2RTVVVxZUh2cEp3Y1ZuWGVuQkpJZGJPTVVySjRKRXd0X2FFZE9lSXQ1ckZuQWg2ZS1HSUR1RVdoZ3Z0RmVwbkQyNnhsUXh6ZWR5WC1GemNmTkZsMHlvVFdFMFJGazVWd0d3djVYc1UxOTNpY0h3MjA?oc=5",
-    "domain": "News On AIR",
-    "seendate": "Sat, 26 Dec 2026 08:18:18 GMT",
-    "source": "google_news",
-    "sentiment": -0.765,
-    "date": "2026-12-26",
-    "districts": [
-      "Srinagar",
-      "Jammu"
-    ],
-    "keywords": [
-      "Four",
-      "Srinagar Highway"
-    ],
-    "source_count": 1,
-    "also_reported_by": []
-  },
-  {
-    "title": "J&K CM expresses grief over 7 deaths in avalanche, boulder strike incidents",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxON2RPemV3UmtMN2ZuWngtbmt1UGNJampXNTZIRnBrdXMtcElOMmFKMGFBMlRleGhiTW9KNUZBaWJFZndadmpaM0VPQ01tcTAzeEthejFJWXU3Wl9nZ0JmeFBDY3hXaGxnWnoxRnFEejg3Ri0tbDFxRk9iRUlSZ1V1b3JwZVhaeW1ObGRuZ2dlVm1KOWwyZDVWSEhZUkp1VEswNDJ5MEp4bjRrS29oNlIzYV91YzF1alNxS3I2OVc0T0NGOHBUMmRNbEg0cUbSAdMBQVVfeXFMUDBBM1lHSk16TzZhQkQwZXRHX0g0Ym1LR2ZhSHRFLUpCQWZ5azlYaTRZZXdvUU1UbDM0ZFduR0NjOFhwQ3hncUpBM2liRU9DclpKUHFtMmxuS0hWdjJFMTJGZEY0amhHbVlsRmY3OEQ5aTFwTHBuRXhCa1BBdlB2czVxRkxEcGFOQXFaczVyVG95b3BaUkRFdm1id2JaMk5hM3NrdFp5RlN0S1pFbThDWUtVanVXRVp5aUNTSmFnOWkyYXdSSmVGRThZQ3AtTEVrM1M3bw?oc=5",
-    "domain": "The Hindu",
-    "seendate": "Sat, 26 Dec 2026 08:41:45 GMT",
-    "source": "google_news",
-    "sentiment": -0.8126,
-    "date": "2026-12-26",
-    "districts": [],
-    "keywords": [],
-    "source_count": 1,
-    "also_reported_by": []
-  },
-  {
     "title": "Employment Down 62% in J&K Under VB-GRAMG",
     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBmRjF0X3JVRDVFcXViaDh4VHdueFF5bnZuRmFoMF9HaW5Db1ZLS1Rzai1JV0hkcVpDQjM3NUoxTy1YWUdLNUM5NWpCT1Jvd3FHa0c1d1dZMzRVUkhFQlUzSFotZXdDMVphVWJVc3lWeG82ZkkxZXc?oc=5",
     "domain": "Bold News",
@@ -1431,19 +1616,50 @@
     "also_reported_by": []
   },
   {
-    "title": "Nine Dead, Several Missing as Avalanches Hit J&K, Ladakh",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPMVJ0LWQtak0tR0ZiUnJVdzU0dzQzRV9vYzEtdFpqS2V4OFhIdHhFYllEdGs0cGcteVJlU2FTUFpjbjBiNVlDb3A5VnVsM1dYdG55UWZqcm5zdkhxNEI3a3dzZ1BzYVhFZC1TajVodVMybVJ1NzFFeDBXNktyano5cnlodFZraU01VUxmZkpCY2pHbTRaajRuX0wtNWQyNFFDZzNEUy15VHpqMHBQVFFlMXVWR3l5R3lhQ2lScWZRV1E5Ri1pbU5IVXVKNHfSAdIBQVVfeXFMUFppQmIxSkdISFJfMm51RjdGNnJDNlF3Sk8yLWZCMXJudWVVY3o0ZExySHczNF9XMkd0VC1TZDQzQ2VVX1UwNnh5VGM0eFpwWHN0OW9yN1NqckNwN3UwVHlFWWJXYnU3TXM5bjQ1QzhtRGFlLUpSNk9EeHZjenp1QjB1cG9GQVNiczJZYS1PY0xhZEE5NFpUb1lvd19JS3N2QW5XajZfa1Q5ZHBKTkEzRGllOXFVWURyT3VSUXZZRERiUUJ4SFdEV0hVSUlMWXctaTBB?oc=5",
-    "domain": "Deccan Chronicle",
-    "seendate": "Sat, 26 Dec 2026 13:42:12 GMT",
+    "title": "UT Table Tennis C’ship begins at MA Stadium",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1rai1GU3VvdzhabFJWRzMxTUk1RmxFZXJVZThYWkJOaThrRUlvN2J2MzZBeVdqTERiN0ZhTUk0cXdpRVB1NFF6cHptT19lbDQ1b1JuOWhPUnZ4SmwyV1dqeEVtVDBmU3FxekVjQXo2SGR4S3JDNFVKQlN1U0szMU3SAYMBQVVfeXFMUDVDSWZDU0toRzl1NThsek15RE4yVUJIYnR5Q2MzR1QwcTdFVnlDR002aFpxSTRqd1VIdVk2bXd6aHdaOGFqNkVxVzZvbzRJNmtqQUwwcVlNVERyS25aRzItYUpVdjNiX1FzX3RvQkotQ1ZjRkJVZEkzZ2VUSm5aZEtPR2s?oc=5",
+    "domain": "Daily Excelsior",
+    "seendate": "Sat, 26 Dec 2026 23:00:51 GMT",
     "source": "google_news",
-    "sentiment": -0.7579,
+    "sentiment": 0.0,
     "date": "2026-12-26",
     "districts": [],
     "keywords": [
-      "Nine Dead",
-      "Several Missing",
-      "Avalanches Hit",
-      "Ladakh"
+      "UT Table Tennis",
+      "MA Stadium"
+    ],
+    "source_count": 1,
+    "also_reported_by": []
+  },
+  {
+    "title": "Rain and snowfall likely to continue in J&K till Dec 28",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSjh6UjBOR2FfeGxiX044TWVsUkhxSV9IaWJDdXVCelJNZmpPc2RPQkFNUnBESGRSTGxVMHhoeXRQUnRJUmdqQzRXUHFXeThGb3JKZDYzdFU0bjJKcmJXaEdUYUhnWXRWdVcxanRGWkNiXzU0TVlPY0ZXcHNSczBTd0RYaDdfRnc?oc=5",
+    "domain": "Revoi.in",
+    "seendate": "Sat, 26 Dec 2026 08:00:36 GMT",
+    "source": "google_news",
+    "sentiment": 0.0,
+    "date": "2026-12-26",
+    "districts": [],
+    "keywords": [
+      "Rain"
+    ],
+    "source_count": 2,
+    "also_reported_by": [
+      "Greater Kashmir"
+    ]
+  },
+  {
+    "title": "4.48 Lakh Households Offered Rural Jobs in J&K",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1zU05iUHFoV0RXZXI4LURVS3VwZDc1eGdlbEdFejlFWWs0b2V3OVIwakhuQUZ3T3lpdEhNTi1oVDJUMFl4cVpOMDlNNWlQTGdGVk5vT014cnd2bF9mN01qOENqel9HUThhSWR6WTVEZ0JkcjdreVoyX0RkeGU?oc=5",
+    "domain": "Brighter Kashmir",
+    "seendate": "Sat, 26 Dec 2026 20:07:32 GMT",
+    "source": "google_news",
+    "sentiment": 0.0,
+    "date": "2026-12-26",
+    "districts": [],
+    "keywords": [
+      "Lakh Households Offered Rural",
+      "Jobs"
     ],
     "source_count": 1,
     "also_reported_by": []
@@ -1464,7 +1680,7 @@
       "Reasi Release Excess",
       "Water Heavy Rainfall"
     ],
-    "source_count": 3,
+    "source_count": 2,
     "also_reported_by": [
       "Social News XYZ"
     ]
@@ -1549,18 +1765,19 @@
     "also_reported_by": []
   },
   {
-    "title": "Inclement Weather Turns Deadly in J&K: Seven Dead in 24 Hours",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQa2t0M0NSMWNTVy1BLVRLaldFOGJKaVdUM2IyU0JlVURJZ1FNV3Zzd0lwOWFxSlE2TGZYQWx0NFRMMXB4R09ydFRtck8yMldabE9LcTE4TjIzX1RuMFA3ZDRSSmdnZDRfaVRaTklyRHE0ZlNZV21pdUhhYWV4cUlnWUhYQ0tURUVLQ2lFVURPVzZabV94WEZnVWdB?oc=5",
-    "domain": "Kashmir Age",
-    "seendate": "Sat, 26 Dec 2026 06:22:37 GMT",
+    "title": "Innovation, Research Vital to Strengthen Healthcare in J&K: Sakeena Itoo",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVWM1N2FfSV9ZMXBnQlBQb3VRMXRjSmx2NkZxSF9pbmwwM2szV0FpaldMM1pFM21hSFhmVWpidFFVblExWHRDNmRoYnh0c2p1SnB6amJZWmtuaXFKYkxDcUthUDlLZEtRTW5uUGJfSW1QZFEySFhCZmY1R0xDaVdZY1lQeVI1alN6eDBjTjZKS2wwbzJ3eXRac0RJeERiVElqWTBEQWdNU2JSWUJmd2oycw?oc=5",
+    "domain": "The Kashmir Horizon",
+    "seendate": "Sat, 26 Dec 2026 22:12:20 GMT",
     "source": "google_news",
-    "sentiment": -0.6486,
+    "sentiment": 0.7269,
     "date": "2026-12-26",
     "districts": [],
     "keywords": [
-      "Inclement Weather Turns Deadly",
-      "Seven Dead",
-      "Hours"
+      "Innovation",
+      "Research Vital",
+      "Strengthen Healthcare",
+      "Sakeena Itoo"
     ],
     "source_count": 1,
     "also_reported_by": []
@@ -1585,34 +1802,18 @@
     "also_reported_by": []
   },
   {
-    "title": "Avalanche, Landslide Disasters Kill Several Across J&K Amid Snow Fury",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbmNxbkxGZlpKR2ZUUGkxZS05WWNtZkFsaVJNRlBHYlVCb2s0eTFOV0dTNi1zQzJJbEExRXVvM2VkLW1zeUMxS1QzeV9NMW9UaHlNUHlkYUZpb0FjdU1yV1RCM1dsQllaM1lXQ3NEUmZaTzh1X0VrNWVnOXRBQ2VKY28zMUwtVzVyVHRXeFRrbmhfTWpLTG5zdzVxclhGQQ?oc=5",
-    "domain": "The Global Kashmir",
-    "seendate": "Sat, 26 Dec 2026 09:00:41 GMT",
+    "title": "Inclement Weather Turns Deadly in J&K: Seven Dead in 24 Hours",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQa2t0M0NSMWNTVy1BLVRLaldFOGJKaVdUM2IyU0JlVURJZ1FNV3Zzd0lwOWFxSlE2TGZYQWx0NFRMMXB4R09ydFRtck8yMldabE9LcTE4TjIzX1RuMFA3ZDRSSmdnZDRfaVRaTklyRHE0ZlNZV21pdUhhYWV4cUlnWUhYQ0tURUVLQ2lFVURPVzZabV94WEZnVWdB?oc=5",
+    "domain": "Kashmir Age",
+    "seendate": "Sat, 26 Dec 2026 06:22:37 GMT",
     "source": "google_news",
-    "sentiment": -0.9595,
+    "sentiment": -0.6486,
     "date": "2026-12-26",
     "districts": [],
     "keywords": [
-      "Avalanche",
-      "Landslide Disasters Kill Several",
-      "Across",
-      "Snow Fury"
-    ],
-    "source_count": 1,
-    "also_reported_by": []
-  },
-  {
-    "title": "New Year Gift : MHA raises J&K SPO honorarium by Rs 3,000",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZUcwaWlseUU1aDRQT2laanBYRWphWlFyQWFPNlFqYmZmZGVYNXNyRkhxWUFVVF9QLWZqaVdwNnFxZ2ZwQ0t3RE1XaWdyaW83RVdaa1Y1ZWZzSlRLSWtRbS00Q3V2bmQtcUR3TFVQMFpORU9LQXZVUV9JNjVuTE1sRklXeUxzRTNQM1FJdHpJcDcyQ01TUU9vQ2pSdTZMS3RsYUE?oc=5",
-    "domain": "Rising Kashmir",
-    "seendate": "Sat, 26 Dec 2026 03:29:46 GMT",
-    "source": "google_news",
-    "sentiment": 0.5574,
-    "date": "2026-12-26",
-    "districts": [],
-    "keywords": [
-      "Year Gift"
+      "Inclement Weather Turns Deadly",
+      "Seven Dead",
+      "Hours"
     ],
     "source_count": 1,
     "also_reported_by": []
@@ -1629,6 +1830,21 @@
     "keywords": [
       "Odia Tourists Killed",
       "Boulder Accident"
+    ],
+    "source_count": 1,
+    "also_reported_by": []
+  },
+  {
+    "title": "New Year Gift : MHA raises J&K SPO honorarium by Rs 3,000",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZUcwaWlseUU1aDRQT2laanBYRWphWlFyQWFPNlFqYmZmZGVYNXNyRkhxWUFVVF9QLWZqaVdwNnFxZ2ZwQ0t3RE1XaWdyaW83RVdaa1Y1ZWZzSlRLSWtRbS00Q3V2bmQtcUR3TFVQMFpORU9LQXZVUV9JNjVuTE1sRklXeUxzRTNQM1FJdHpJcDcyQ01TUU9vQ2pSdTZMS3RsYUE?oc=5",
+    "domain": "Rising Kashmir",
+    "seendate": "Sat, 26 Dec 2026 03:29:46 GMT",
+    "source": "google_news",
+    "sentiment": 0.5574,
+    "date": "2026-12-26",
+    "districts": [],
+    "keywords": [
+      "Year Gift"
     ],
     "source_count": 1,
     "also_reported_by": []
@@ -1655,6 +1871,24 @@
     "also_reported_by": []
   },
   {
+    "title": "Avalanche, Landslide Disasters Kill Several Across J&K Amid Snow Fury",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbmNxbkxGZlpKR2ZUUGkxZS05WWNtZkFsaVJNRlBHYlVCb2s0eTFOV0dTNi1zQzJJbEExRXVvM2VkLW1zeUMxS1QzeV9NMW9UaHlNUHlkYUZpb0FjdU1yV1RCM1dsQllaM1lXQ3NEUmZaTzh1X0VrNWVnOXRBQ2VKY28zMUwtVzVyVHRXeFRrbmhfTWpLTG5zdzVxclhGQQ?oc=5",
+    "domain": "The Global Kashmir",
+    "seendate": "Sat, 26 Dec 2026 09:00:41 GMT",
+    "source": "google_news",
+    "sentiment": -0.9595,
+    "date": "2026-12-26",
+    "districts": [],
+    "keywords": [
+      "Avalanche",
+      "Landslide Disasters Kill Several",
+      "Across",
+      "Snow Fury"
+    ],
+    "source_count": 1,
+    "also_reported_by": []
+  },
+  {
     "title": "J&K: Govt directs DCs to involve of MPs, MLAs in development plans",
     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSzJ0TldQZ1VkeFNsdDJnbjBHY296ZVVvSVpGWFp0THc2Ykt6dktpb1lHandkY1B2UTdMdkhfLXlhMks5d0JROVpVR3FZa3NMLWFtS3UyTWViOEd4b3hUV3BBNnViUXBKN3pQS3hWaXFyWXpOclZnc3dTNkJ4NDlSeHFkbHpmTG9rMFRQWFVFWUstaWM?oc=5",
     "domain": "Revoi.in",
@@ -1666,26 +1900,6 @@
     "keywords": [
       "Govt",
       "MLAs"
-    ],
-    "source_count": 1,
-    "also_reported_by": []
-  },
-  {
-    "title": "Rs 3,000 Monthly Hike For J&K SPOs: 27,666 Personnel Benefit; Families Thank Dr Jitendra Singh, Amit Shah",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQ1ZZT0pzZUFiMXZjUTdrUnZPVkIyNjJkM2M0aldxal9NRGZuR1VrcU53ZHY3cFAydGZYMWVWOTFmZ1JPSzlRQVRRbzhHTUFRQ0lOM3pQVkxnSGRDU1Uzd0FxQmxENE9yckhWbi1nSW1SbDY4R0NwT29qakVDR21Rcll3VUowMjVXQ1lXRm5vQ0xhYk9WOHBnZXRxUUxFNFdiMHN1bkN3Wkk1cERHOFM5cC1faGJuZ0FWVW4wTmQ0RHpNUdIBwgFBVV95cUxNQ1ZZT0pzZUFiMXZjUTdrUnZPVkIyNjJkM2M0aldxal9NRGZuR1VrcU53ZHY3cFAydGZYMWVWOTFmZ1JPSzlRQVRRbzhHTUFRQ0lOM3pQVkxnSGRDU1Uzd0FxQmxENE9yckhWbi1nSW1SbDY4R0NwT29qakVDR21Rcll3VUowMjVXQ1lXRm5vQ0xhYk9WOHBnZXRxUUxFNFdiMHN1bkN3Wkk1cERHOFM5cC1faGJuZ0FWVW4wTmQ0RHpNUQ?oc=5",
-    "domain": "News18",
-    "seendate": "Sat, 26 Dec 2026 17:27:32 GMT",
-    "source": "google_news",
-    "sentiment": 0.6705,
-    "date": "2026-12-26",
-    "districts": [],
-    "keywords": [
-      "Monthly Hike",
-      "SPOs",
-      "Personnel Benefit",
-      "Families Thank Dr Jitendra",
-      "Singh",
-      "Amit Shah"
     ],
     "source_count": 1,
     "also_reported_by": []
@@ -1724,7 +1938,7 @@
     "domain": "ThePrint",
     "seendate": "Sat, 26 Dec 2026 06:46:13 GMT",
     "source": "google_news",
-    "sentiment": -0.869,
+    "sentiment": -0.512,
     "date": "2026-12-26",
     "districts": [],
     "keywords": [
@@ -1732,174 +1946,18 @@
       "DyCM",
       "Odia"
     ],
-    "source_count": 2,
+    "source_count": 4,
     "also_reported_by": [
-      "CNBC TV18"
+      "CNBC TV18",
+      "Jammu Links News",
+      "Kashmir Life"
     ]
-  },
-  {
-    "title": "J&K DGP Nalin Prabhat Clears Property Attachment in Probe Against Six Pakistan-Based Accused",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYTFNalVBcWozQTdvX2Foc0pYVkdQNEtrT1dndGVuQjF1REdtcC1CVFVrYnZ3UHFsTE1wN181TmR4LVByakVka3JuV0RndmVJNmViaHZYN3hYWmxEdUdIb1lveW5CVmVGUWZaNm1fUVRQS1MzQjZCSndfVk01UkFRdFRNeTRTbHJFdmhXVzZWRUZXTVBx?oc=5",
-    "domain": "Indian Masterminds",
-    "seendate": "Sat, 26 Dec 2026 14:45:33 GMT",
-    "source": "google_news",
-    "sentiment": 0.0772,
-    "date": "2026-12-26",
-    "districts": [],
-    "keywords": [
-      "DGP Nalin Prabhat Clears",
-      "Property Attachment",
-      "Probe Against Six Pakistan",
-      "Based Accused"
-    ],
-    "source_count": 1,
-    "also_reported_by": []
-  },
-  {
-    "title": "J&K CM Condoles Loss Of Lives In Bandipora Avalanche, Banihal Boulder Strike",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRlhEVVlKN3dQck5tTFlaN29zTXdjSV9oTElmTlRKSGtZaFZDTzlTMTltZ1dpSWxzb3pxRFc4VzVjTU5CS2FOWWwwS3hQUmg3M3VTcmd0amNnYU12ZHBjRkptZ2s1R0E1QUgzRW1HalN3c3dlY2V3S2lLTW9SLUZGLXhLUGp1ZGVKX2NSdW9sVFB0bWM5YTBvRlBqNkdDajJxTG1Qcm5IQXRhc3hXYVpv?oc=5",
-    "domain": "KNS – Kashmir News Service",
-    "seendate": "Sat, 26 Dec 2026 05:41:47 GMT",
-    "source": "google_news",
-    "sentiment": -0.7579,
-    "date": "2026-12-26",
-    "districts": [
-      "Bandipora"
-    ],
-    "keywords": [
-      "CM Condoles Loss",
-      "Lives Bandipora Avalanche",
-      "Banihal Boulder Strike"
-    ],
-    "source_count": 1,
-    "also_reported_by": []
-  },
-  {
-    "title": "J&K’s MSME stress signal: Business closures surge 162% in a year",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOLW1xWmZoRUY5V0VHM3pTMWNiMUJ5bUc0aWlva1lQZUlsdmwtNmxJSXdWQVp5S3FBZjJXc3l3VUtTNTg5Q3lFUXJESkpKNGFWSlpremN6UzZ2d1ZMTVIxYV94OXYtd1lZZWs1Mjh1VVlTSng0dlBBRXhXaXBHMmpKOERKa1JOakFVcHVMVHBpeVJwUDdJTjIyN1JQWUFHOFhFbGczSk9ROHVOZ2JucXfSAbMBQVVfeXFMT0o3RVQ5OGJweEVmV2dOVktVS0dLZzAwZnp0LVJWQk9PamNmQW9ZM05ZSkg4WTd0Q3o4bTY3UXU0QzhqTGstbmJ4UEVWUExfbUdHYzdrbF9qMEo0R3dQdU4yRDZTWTRSM0FKQi13VWkyTTBOM0VMUW15T2pIQnYyV2VMMktLdHJwUE1ZYlQ1QmRfNHhWaV92LXkxZnluN1dKTG9QYjRXUnRkbW5naGVBM0YzVm8?oc=5",
-    "domain": "Greater Kashmir",
-    "seendate": "Sat, 26 Dec 2026 02:21:55 GMT",
-    "source": "google_news",
-    "sentiment": -0.4215,
-    "date": "2026-12-26",
-    "districts": [],
-    "keywords": [
-      "MSME",
-      "Business"
-    ],
-    "source_count": 1,
-    "also_reported_by": []
-  },
-  {
-    "title": "Row over nomination of five MLAs reaches High Court; NC challenges LG's decision",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaWZEQmlTMExDUnJiTDgzN1Y3YjBUbVpjUEs4S2RKdGpvOTk0ZFJvYnNmeTAtMHhqSHNyT0VqeEhzS3ctNWNpM0JRR2tuU0xRZDFWR3BnQU5iUnNFN3EzSlRMY05sUmtUVHQ2czFuVS1pNUhLRkVVWVlSMzJ6d3lOaTNEUE8yNV9wZEVQQ09idHRsbVJDVlNDT0piaFZKSGoyT0l6ejMxQnkwcWVE?oc=5",
-    "domain": "IBTimes India",
-    "seendate": "Sat, 26 Dec 2026 15:34:25 GMT",
-    "source": "google_news",
-    "sentiment": 0.128,
-    "date": "2026-12-26",
-    "districts": [],
-    "keywords": [
-      "MLAs",
-      "High Court"
-    ],
-    "source_count": 1,
-    "also_reported_by": []
-  },
-  {
-    "title": "Congress asks J&K Assembly Speaker not to swear in nominated members",
-    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOTUZqaVhhU3lLemZjczZWemdRelFLbG5WTHU3LWpCSHRFTjJJU21NYXZFN3ZrZlZEZTBkREhRUmpWVzJ0Yl96aXlObVlYdmxLSWtXVl8xNzhKRXlQYWdTVXBFRHZzem5MTHBma1U2dFN0UWpoSnNWYV9TeG9xMW01Nm10UUMweVJZZ1l4VWlvb2RIaFlLbERuMnRjaFVUS3RJbjBpRm1NQ1c0eWlaQXJyRW5pSUtqU1hCUWtXZWVHcFZxQnRleERLTXJ5Zk9YSWFV?oc=5",
-    "domain": "The Times of India",
-    "seendate": "Sat, 26 Dec 2026 01:22:00 GMT",
-    "source": "google_news",
-    "sentiment": 0.0382,
-    "date": "2026-12-26",
-    "districts": [],
-    "keywords": [
-      "Congress",
-      "Assembly Speaker"
-    ],
-    "source_count": 1,
-    "also_reported_by": []
-  },
-  {
-    "title": "'No One Came Forward': Qazi Touqeer Questions J&K Leadership",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQY2lPR3BiN2R4a2JxSGRmWThfSG4xY3BNd2NjaDVMUWQyalplUFlSV1lIaExrQUdGeTFBYUVmb19tYlloZHJ0OHpJMEJxcG96UC02X25wUVlZTS1jNTQ3U2ZCc25Ob2RXbXZEQW1rXzM4dlN6UXV1cVYtemZxbFFQeVhRSGJXUTFVc09FZlN4T0FvY09sczB5RQ?oc=5",
-    "domain": "NDTV",
-    "seendate": "Sat, 26 Dec 2026 08:50:56 GMT",
-    "source": "google_news",
-    "sentiment": 0.0,
-    "date": "2026-12-26",
-    "districts": [],
-    "keywords": [
-      "No One Came Forward",
-      "Qazi Touqeer Questions",
-      "Leadership"
-    ],
-    "source_count": 1,
-    "also_reported_by": []
-  },
-  {
-    "title": "J&K: Fresh Snowfall Blankets Bandipore As Heavy Snow Continues In Gurez And Tulail | Videos",
-    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSjNPSVV0RGdPRnRBSUQ5MFFaaUo2WmpLRWFrbVducmd2SFRTVW4weHhBNVVxSi04RlJTNHZ6OTFXT2thMWJQMHE4Qy1DSmJJem9BcVhhdzFqanB2WDV0WVlVNGFTV1lPdjVJdTB4YnRNVmZsbUw2eW5yNGdZY2xCcmhMbG9zZWxScEk1eWNISzZVNjMwc2taRjdIb2kxd1ZwTlYzeWozM3lOdXlnSjZkX1JtWUtZQTI5N25MZlFlOGpyT3F3VE56X2tMMGJOdFZ1ZUhHT1ZR0gHbAUFVX3lxTE9KUm90cUNxdjNlVnJKcjF1OEI3RGZDX1lDRnZHVEdySkdvbHNVaE5CT2VfVW5FV240aWpsT1h2OEdXMldkU2hOZHZWR2lPbnlFNzNzS2ZYSFQ5aUZ5cVZqYjd1bzQ0eWlfVVVFZXczcUdCX1d5RkFDWHF0c29vTlZ0YXkxSTBKajVmX0JCQTJSYW9LcFNBb3g3WVg1TmtwZnp6UTBwNFM5akc0SXVLSjVIbU5zRmFYelF6czFUbGE4dExIbzk1MUROOUV5bHI5OW8wYUxiazlBZjZSMA?oc=5",
-    "domain": "Hindustan Times",
-    "seendate": "Sat, 26 Dec 2026 07:27:07 GMT",
-    "source": "google_news",
-    "sentiment": 0.318,
-    "date": "2026-12-26",
-    "districts": [],
-    "keywords": [
-      "Fresh Snowfall Blankets Bandipore",
-      "Heavy Snow Continues",
-      "Gurez Tulail",
-      "Videos"
-    ],
-    "source_count": 2,
-    "also_reported_by": [
-      "NDTV"
-    ]
-  },
-  {
-    "title": "Minister Javed Ahmed Rana Directs Close Monitoring of Foodgrains, LPG Supplies Amid Inclement Weather in J&K",
-    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPb2pOeld3MmFOQmxwdkFCY3F4WTRzXzlZdlQzUC1SVUtmUnNtdFprQWNtSnNaandha19YVjdlX1BaUU5MNTI3LThGendYMHl6NHBOMFRVRWVkMWwwNW1pMmdnT25pWk5pTTgyTFNhUHFOcWJpSS1YZUUyUm5TM3Y5WkNSTzNVem5uSDV4bFptMEdXRnozRXFxRGNPNVVtM1lIRkNoZnhDaHNFU3BQUXgyRE4xTWt6cU1SVWVVZHZHV0s2WDJiRl9YTlRWWTlwU0U4ZVJLXzI3eXluTUZ6aFRSalpwZw?oc=5",
-    "domain": "Kashmir Indepth",
-    "seendate": "Sat, 26 Dec 2026 12:01:06 GMT",
-    "source": "google_news",
-    "sentiment": 0.0,
-    "date": "2026-12-26",
-    "districts": [],
-    "keywords": [
-      "Minister Javed Ahmed Rana",
-      "Directs Close Monitoring",
-      "Foodgrains",
-      "LPG Supplies Inclement",
-      "Weather"
-    ],
-    "source_count": 1,
-    "also_reported_by": []
-  },
-  {
-    "title": "J&K Boulder Tragedy: Four Deceased Odisha Tourists Identified",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRkdmT2xFbmluQWNveGZCNzVzd1duT0FwX2RSdEF5QWNJeWdGdF9VS0lZX3hVNTFSR1ZxNktVZTN5azM3RmFNRWJZVG1xaWpWaU9uNWR0RmhLYTh6X1NGZ2dGUU5UWHh2aDQweVVpUDFxQTZBQ0djZTM1d05QaDZ0MXc4WHBTeEFTLWtEeg?oc=5",
-    "domain": "Pragativadi",
-    "seendate": "Sat, 26 Dec 2026 11:55:55 GMT",
-    "source": "google_news",
-    "sentiment": -0.6597,
-    "date": "2026-12-26",
-    "districts": [],
-    "keywords": [
-      "Boulder Tragedy",
-      "Four Deceased Odisha Tourists",
-      "Identified"
-    ],
-    "source_count": 1,
-    "also_reported_by": []
   },
   {
     "title": "Gold Rate Today in Anantnag (26 Dec 2026)",
     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9odWlyMnY2UWRFNFBQM1k0VHZsSDRKNDQyanlEWXFZSk9HU1hTc3pMZU5BVmV0d2llV2VnRWItM3lxOUhtQnRkQnkzNHNhRGJzZjVjX0l6Wk9iSFdlN0RzS1ctYnZBNmFGaHJjVFhQYzVhZw?oc=5",
     "domain": "Kotak Neo",
-    "seendate": "Sat, 26 Dec 2026 11:03:53 GMT",
+    "seendate": "Sat, 26 Dec 2026 18:46:49 GMT",
     "source": "google_news",
     "sentiment": 0.0,
     "date": "2026-12-26",
@@ -1909,7 +1967,7 @@
     "keywords": [
       "Gold Rate Today"
     ],
-    "source_count": 3,
+    "source_count": 2,
     "also_reported_by": []
   },
   {
@@ -1918,7 +1976,7 @@
     "domain": "Kashmir Independent Media Service",
     "seendate": "Sat, 26 Dec 2026 14:02:44 GMT",
     "source": "google_news",
-    "sentiment": 0.0,
+    "sentiment": 0.101,
     "date": "2026-12-26",
     "districts": [
       "Anantnag"
@@ -1927,8 +1985,10 @@
       "Sakina Itoo",
       "DC Anantnag"
     ],
-    "source_count": 1,
-    "also_reported_by": []
+    "source_count": 2,
+    "also_reported_by": [
+      "Kashmir Dot Com"
+    ]
   },
   {
     "title": "India Weather Alert: Heavy Snowfall In Himachal, Kashmir; Delhi-NCR Awaits Rain",
@@ -2006,60 +2066,6 @@
     ]
   },
   {
-    "title": "Four chargesheeted in ‘ ₹1-cr land fraud case’ in Anantnag | Hindustan Times",
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPYXAwNzVNNVRYMDhCV2ZxNHMydERsNW85V2pGcjhDUmxGelJRejYxaFA1NmdVbmx6a1ZWQnlHbVM2cVRKb0gxUDRpSGs1cWNXai1RYXBXVExpRDViOUhNUlQxU3N6NzhNRm95YlJTTERKejJVRE9NWWU1Zm9qUXVlN0I3WlVwdFdjajdPOUkxWHFTQnpfSlFuM3UzR0oxNndWVTVwcktjb0FwNXZtS0x3Q09XMkNmVnNXV3BBTHczSm1nNkY5Qk5QV9IBzgFBVV95cUxQcUwyZHBpUmgxTEUyanpvRU1lanVYaURDc093cHNLUXBzUkdOVEpTU0ZUNXE2RUM0NlpYQ2pZMlNxdmpCeGhlSXhNZWxjUldoX1MwVThTOU5MSWxOZDJsM0QzODZzMnVjdDNqQ09sU1oxMFNFYWpGVzNQbGpCQkxCZkdMUmRmSVltMS1kYTZ4ZS1OMHZWSUVrZGlxcVhranAtMzJON05jV19SZkVqcDhfS2Vyd3NRN2p0MXR2bWhTaHh4NWdweU9LWjV1YVladw?oc=5",
-    "domain": "Hindustan Times",
-    "seendate": "Sat, 26 Dec 2026 02:00:30 GMT",
-    "source": "google_news",
-    "sentiment": -0.586,
-    "date": "2026-12-26",
-    "districts": [
-      "Anantnag"
-    ],
-    "keywords": [
-      "Four",
-      "Hindustan Times"
-    ],
-    "source_count": 2,
-    "also_reported_by": [
-      "The 420.in"
-    ]
-  },
-  {
-    "title": "DHS Kashmir Establishes 24x7 Winter Control Room to Monitor Health Emergencies",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMmF5TDNCY0NfMUF1cktpYnF4YlFSQkRTcjVzRlZoZ3VvN2lLQjIwUVJBaV9Ha25ETnA5YklIWjhUZmZXYlFDSGpwV1B2SURlMXl0OWFLUWpDbGJQWEtHQ3NHSW1CaXUwa2FCUTV0ZW1JUGtvSHZ6aTFma1BKMjg1dXVfVmY4aXU2SG1QR0s1TDZyRFJZRDYxM1RmUDZuTTFJWUNnMU1Oc2g1Zw?oc=5",
-    "domain": "Brighter Kashmir",
-    "seendate": "Sat, 26 Dec 2026 07:48:36 GMT",
-    "source": "google_news",
-    "sentiment": 0.0,
-    "date": "2026-12-26",
-    "districts": [],
-    "keywords": [
-      "DHS Kashmir Establishes",
-      "Winter Control Room",
-      "Monitor Health Emergencies"
-    ],
-    "source_count": 2,
-    "also_reported_by": [
-      "Kashmir Life"
-    ]
-  },
-  {
-    "title": "4 dead after stone falls on moving car in J&K: 5 feet of snow accumulates in Sonamarg; 179 roads closed in ...",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQzN1TXMtWDRoNndzRHR1d3pQUDhmanljWTdFdkhrT3V1cVQwVjU4ZWZGNnVGaUpaN2RMbGNLMWZRQXFOWFpoQnNWWWpWa2t4MlpQM2hLN0dDeEtwYU1fa1dscXYyYU5IajJoT1BWWng5M0ZvblRVTDBobnNYdkpkUWFiQl9CMndqa3YwbUszSFJMMTRHQXIyY3kxU0oxUXNpUmQ2dkV1V0RtdG8xZmw4M0hiVVB1OElDLTdraU9RYWTSAcYBQVVfeXFMUG5DUEpSN3Y1SFZlRTBYOEhoOGtMUWhfVzBBRzVycnBVT2RoTjNXb2IxSUxNdDZjUnI4QWpQOGRneUtxSUxOdnJpd2ZvbGhFcmgtTzl3QUhNRXlkTDBFYWNqb3JzMmszdU5RTjFlNEZlaFpod0xmd0VwSEt6MWlyMFVPb3RNaUZTVzlFWDZESEhHckN2T2lpa2Y5UVlCaVRYQkVXVEgxZWg1QUpBV1NWMXVOek1hdXpZSnd0RUJwc2UyM3I2dTVn?oc=5",
-    "domain": "Bhaskar English",
-    "seendate": "Sat, 26 Dec 2026 00:49:32 GMT",
-    "source": "google_news",
-    "sentiment": -0.6486,
-    "date": "2026-12-26",
-    "districts": [],
-    "keywords": [
-      "Sonamarg"
-    ],
-    "source_count": 1,
-    "also_reported_by": []
-  },
-  {
     "title": "Tourists Stranded in Kashmir After Heavy Snowfall; Calls for Rescue Intensify",
     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE80MlFUSk1xckdRQkJnMWdwS3M2X1VlMUVWQXlFZXhESkNiUVp3REx5SnhKLUZ4V1UwNWpTbWdSM1l5SG85SmFnUS1CRkJvbEI4cTJpNXBTNUpFZ1Z6RUE?oc=5",
     "domain": "AIMA Media",
@@ -2080,19 +2086,95 @@
     ]
   },
   {
-    "title": "Ali Mohammad Sagar reviews restoration works, snow clearance operations",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbDJaOHA0Z2g2b0NvdWRKYjJqQmp0OEJkRm9FQnl3NVdGclUxVmI5Wk1JZ1F1Zl9temZBSUZ1bFA2OHN3RzQtVjAxZGdocThMYnVuc3k3MlJDa1VaYktxRTBNejVLbnV6WUtnSGtRa2dpSHR1dzNvZk5YQ3FJNm91WUluVnMwcTlMTEc3RDUxWnhPN3B3MVktUDg5emhyUDl0dlluYjRzSWlIT3dUdDJwc1dHZEE1ME55WmliTDNB0gHDAUFVX3lxTE4waTB1MW81b05ua2Y1alZVNndNWVRQZGE2YkFpc3dKOW93MTZjOHBvVUpzUzNQVENCbGg4MnEzakI4MHFwWFBKbFBEc2ZxOXUzY2tIZnQ2bUtpdW13N1RjQ21lZHdoSER5NDRYcXNjcGRIQmVfbjY2RklseFJ4SjRTWmFJZnh4YjQxRVdCVkRqZ0xwTDlWTXV3bUJmblZ1Yk1TMl9UQk5RcmFtb0NSTm5CZHpoZE5DWlQzUzlLenpQX1pycw?oc=5",
-    "domain": "Greater Kashmir",
-    "seendate": "Sat, 26 Dec 2026 01:42:11 GMT",
+    "title": "Four chargesheeted in ‘ ₹1-cr land fraud case’ in Anantnag | Hindustan Times",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPYXAwNzVNNVRYMDhCV2ZxNHMydERsNW85V2pGcjhDUmxGelJRejYxaFA1NmdVbmx6a1ZWQnlHbVM2cVRKb0gxUDRpSGs1cWNXai1RYXBXVExpRDViOUhNUlQxU3N6NzhNRm95YlJTTERKejJVRE9NWWU1Zm9qUXVlN0I3WlVwdFdjajdPOUkxWHFTQnpfSlFuM3UzR0oxNndWVTVwcktjb0FwNXZtS0x3Q09XMkNmVnNXV3BBTHczSm1nNkY5Qk5QV9IBzgFBVV95cUxQcUwyZHBpUmgxTEUyanpvRU1lanVYaURDc093cHNLUXBzUkdOVEpTU0ZUNXE2RUM0NlpYQ2pZMlNxdmpCeGhlSXhNZWxjUldoX1MwVThTOU5MSWxOZDJsM0QzODZzMnVjdDNqQ09sU1oxMFNFYWpGVzNQbGpCQkxCZkdMUmRmSVltMS1kYTZ4ZS1OMHZWSUVrZGlxcVhranAtMzJON05jV19SZkVqcDhfS2Vyd3NRN2p0MXR2bWhTaHh4NWdweU9LWjV1YVladw?oc=5",
+    "domain": "Hindustan Times",
+    "seendate": "Sat, 26 Dec 2026 02:00:30 GMT",
+    "source": "google_news",
+    "sentiment": -0.586,
+    "date": "2026-12-26",
+    "districts": [
+      "Anantnag"
+    ],
+    "keywords": [
+      "Four",
+      "Hindustan Times"
+    ],
+    "source_count": 2,
+    "also_reported_by": [
+      "The 420.in"
+    ]
+  },
+  {
+    "title": "Min Itoo reviews health, power readiness in South Kashmir",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYlI4WTFDMzc1TFdtcVFDZHBBRVdBemYxamVuWW8tU3NrNFVHT3c5V29xUWRNaWlsZnlPUzVPNGFXMjBCRUdKN3hWbXNLa3RMNmxiSnNyRTVxcUxKb2IxZUZLRzF4dFhDWXZlOGUyX2FPMlQyeU5KZU9fd1JockV6REFaY0VFTG1aVzVBVmdQU3VNanNIZlMwUG5oYVY0X0VtRHlr?oc=5",
+    "domain": "Brighter Kashmir",
+    "seendate": "Sat, 26 Dec 2026 21:08:18 GMT",
+    "source": "google_news",
+    "sentiment": 0.25,
+    "date": "2026-12-26",
+    "districts": [],
+    "keywords": [
+      "Min Itoo",
+      "South Kashmir"
+    ],
+    "source_count": 1,
+    "also_reported_by": []
+  },
+  {
+    "title": "4 dead after stone falls on moving car in J&K: 5 feet of snow accumulates in Sonamarg; 179 roads closed in ...",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQzN1TXMtWDRoNndzRHR1d3pQUDhmanljWTdFdkhrT3V1cVQwVjU4ZWZGNnVGaUpaN2RMbGNLMWZRQXFOWFpoQnNWWWpWa2t4MlpQM2hLN0dDeEtwYU1fa1dscXYyYU5IajJoT1BWWng5M0ZvblRVTDBobnNYdkpkUWFiQl9CMndqa3YwbUszSFJMMTRHQXIyY3kxU0oxUXNpUmQ2dkV1V0RtdG8xZmw4M0hiVVB1OElDLTdraU9RYWTSAcYBQVVfeXFMUG5DUEpSN3Y1SFZlRTBYOEhoOGtMUWhfVzBBRzVycnBVT2RoTjNXb2IxSUxNdDZjUnI4QWpQOGRneUtxSUxOdnJpd2ZvbGhFcmgtTzl3QUhNRXlkTDBFYWNqb3JzMmszdU5RTjFlNEZlaFpod0xmd0VwSEt6MWlyMFVPb3RNaUZTVzlFWDZESEhHckN2T2lpa2Y5UVlCaVRYQkVXVEgxZWg1QUpBV1NWMXVOek1hdXpZSnd0RUJwc2UyM3I2dTVn?oc=5",
+    "domain": "Bhaskar English",
+    "seendate": "Sat, 26 Dec 2026 00:49:32 GMT",
+    "source": "google_news",
+    "sentiment": -0.6486,
+    "date": "2026-12-26",
+    "districts": [],
+    "keywords": [
+      "Sonamarg"
+    ],
+    "source_count": 1,
+    "also_reported_by": []
+  },
+  {
+    "title": "[ VALLEY DISPATCH ] Community & Civic Response Desk Nihama Police Post Coordinates Snow Clearance During Bereavement in Kulgam",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBqQlU4bUdzNDFlOUhWRjFhbkVSTzVCSFpNRk9lWTB6SXZOLWpicVFIZHNoSmYyZGM2TDV3UG56ekdaYTZ2OW1mbk4xUkVrcjIzQ3dOTmZPYTExQWMtLXc?oc=5",
+    "domain": "AIMA Media",
+    "seendate": "Sat, 26 Dec 2026 21:02:39 GMT",
+    "source": "google_news",
+    "sentiment": 0.0,
+    "date": "2026-12-26",
+    "districts": [
+      "Kulgam"
+    ],
+    "keywords": [
+      "VALLEY DISPATCH",
+      "Community",
+      "Civic Response Desk Nihama",
+      "Police Post Coordinates Snow",
+      "Clearance During Bereavement"
+    ],
+    "source_count": 1,
+    "also_reported_by": []
+  },
+  {
+    "title": "DHS Kashmir Establishes 24x7 Winter Control Room to Monitor Health Emergencies",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMmF5TDNCY0NfMUF1cktpYnF4YlFSQkRTcjVzRlZoZ3VvN2lLQjIwUVJBaV9Ha25ETnA5YklIWjhUZmZXYlFDSGpwV1B2SURlMXl0OWFLUWpDbGJQWEtHQ3NHSW1CaXUwa2FCUTV0ZW1JUGtvSHZ6aTFma1BKMjg1dXVfVmY4aXU2SG1QR0s1TDZyRFJZRDYxM1RmUDZuTTFJWUNnMU1Oc2g1Zw?oc=5",
+    "domain": "Brighter Kashmir",
+    "seendate": "Sat, 26 Dec 2026 07:48:36 GMT",
     "source": "google_news",
     "sentiment": 0.0,
     "date": "2026-12-26",
     "districts": [],
     "keywords": [
-      "Ali Mohammad Sagar"
+      "DHS Kashmir Establishes",
+      "Winter Control Room",
+      "Monitor Health Emergencies"
     ],
-    "source_count": 1,
-    "also_reported_by": []
+    "source_count": 2,
+    "also_reported_by": [
+      "Kashmir Life"
+    ]
   },
   {
     "title": "Day In Pics: December 26, 2026",
@@ -2116,7 +2198,7 @@
     "domain": "AIMA Media",
     "seendate": "Sat, 26 Dec 2026 06:39:53 GMT",
     "source": "google_news",
-    "sentiment": -0.2263,
+    "sentiment": -0.364,
     "date": "2026-12-26",
     "districts": [
       "Srinagar"
@@ -2125,8 +2207,16 @@
       "Srinagar Airport Cancels Flights",
       "Snowfall"
     ],
-    "source_count": 1,
-    "also_reported_by": []
+    "source_count": 9,
+    "also_reported_by": [
+      "Kashmir Age",
+      "Kashmir Independent Media Service",
+      "Kashmir Life",
+      "Kashmir News Observer",
+      "Telegraph India",
+      "The Indian Express",
+      "kashmirreader.com"
+    ]
   },
   {
     "title": "DC Anantnag inspects various Areas, Reviews Restoration of essential Services",
@@ -2163,8 +2253,10 @@
       "Sakeena Itoo",
       "GMC Anantnag"
     ],
-    "source_count": 1,
-    "also_reported_by": []
+    "source_count": 2,
+    "also_reported_by": [
+      "5 Dariya News"
+    ]
   },
   {
     "title": "Anantnag : City Blanketed In Snow",
@@ -2199,6 +2291,48 @@
       "Villages",
       "Dozens",
       "Roads Remain Blocked"
+    ],
+    "source_count": 1,
+    "also_reported_by": []
+  },
+  {
+    "title": "Seven People Die in Kashmir Within 24 Hours; Girl Still Missing After Bandipora Avalanche",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVS1ZN1NrdlhmbFdZdEZKZ25hU2V5NXBaVGdUelY0OTFTR2Z4N1IxNF9SY1pqMmlhSmNfck83c1E3RV90WFgySjk3WkZxZU51ZG16enAydGlYZ3FEYjhwc0hZSnJrdVAwUGk0N2tIZmVkNkdiSFM4VnExTE9WS1FTUlNPT3VVT2Fwdk9CRjFWd05rMEVEQkpzNFVSVnlnaGZ5UVJ5OHdTQWpZQzA1LXlIZDJXeE5QX05scmc?oc=5",
+    "domain": "The Global Kashmir",
+    "seendate": "Sat, 26 Dec 2026 15:03:43 GMT",
+    "source": "google_news",
+    "sentiment": -0.8519,
+    "date": "2026-12-26",
+    "districts": [
+      "Bandipora"
+    ],
+    "keywords": [
+      "Seven People Die",
+      "Kashmir Within",
+      "Hours",
+      "Girl Still Missing",
+      "Bandipora Avalanche"
+    ],
+    "source_count": 1,
+    "also_reported_by": []
+  },
+  {
+    "title": "Video | Winter Wonderland In Kashmir: Fresh Snowfall Blankets Bandipora, Heavy Snow In Gurez, Tulail",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVDhFVnJPamRiVlVIUVpqZ0I1LUJodGhyYnJOenJZaXYxMnhjbXJnOXcyUkNPeXBkRGh5clM1bEFFVUlWdmJ6MHFEVWU4Y2dxdkFqcFZHT2N3ZUFybGVuRkJpcmVud3ZaZjlka1JoY1B5M1c4cm1MOEpSeWo1dDlLcnUtem1iQ01hemkweDZKbmJUcm42YkNYSTVYUWdDMEY2aEt5eU03RnV2RjhLS2pvUk1OV0dIUk5vTm1VZ1FpT1NWdw?oc=5",
+    "domain": "NDTV",
+    "seendate": "Sat, 26 Dec 2026 10:34:07 GMT",
+    "source": "google_news",
+    "sentiment": 0.3182,
+    "date": "2026-12-26",
+    "districts": [
+      "Bandipora"
+    ],
+    "keywords": [
+      "Video",
+      "Winter Wonderland Kashmir",
+      "Fresh Snowfall Blankets Bandipora",
+      "Heavy Snow Gurez",
+      "Tulail"
     ],
     "source_count": 1,
     "also_reported_by": []
@@ -2301,6 +2435,24 @@
       "Rescue Teams Race",
       "Reach Avalanche",
       "Struck Angaikote"
+    ],
+    "source_count": 1,
+    "also_reported_by": []
+  },
+  {
+    "title": "Avalanche strikes Bandipora’s Angayikot village, three dead; heavy snowfall hampers rescue efforts",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQenFLMmFRa1l4bk5jdE8zZEZONDYzck1UWFFMVnRTXzBIa1NGQXdXWHpiNURCWXI5LWRCRWdXem1XSk84QUZ0OTZqNm8yRVo0OGVDUDhGYUlEY183SXpwTEsyMUZpc252al9RcDAwNGpoWHNkMWllcERFX0tqbEdkLUl6VmxYcEVta0VMLTU0bGpQc2NxUHIyNzE3bnRFN01ZWnh6dGlqTDR6cENTWkJoZ1ozR2YzM0pXRkHSAb8BQVVfeXFMUGYtbzR1M1hlalVidnBHRksyd2RtR1RtemNBbk1LNGF3UkZielFGMzVkbm41OWRVUVFaYkljTlYzNjU3SUhIb3BuWE1XakVhVVpGbm51ZEEyTmV5OEFxN0JFS2tLbE9XMzh5Qk9YY1hobGZSME1qLXJPVk5BNmlXbTV5SkVCRDU1SWs5ak5ORkd3VGFwVW5hWUxINjlUVE9rT3V1dnQ0ZHlmc0IxX3VMdFIybWNGeWFoaWlqZjN6TEk?oc=5",
+    "domain": "The Statesman",
+    "seendate": "Sat, 26 Dec 2026 02:32:00 GMT",
+    "source": "google_news",
+    "sentiment": -0.7717,
+    "date": "2026-12-26",
+    "districts": [
+      "Bandipora"
+    ],
+    "keywords": [
+      "Avalanche",
+      "Angayikot"
     ],
     "source_count": 1,
     "also_reported_by": []
@@ -2419,6 +2571,41 @@
     "also_reported_by": []
   },
   {
+    "title": "Bla emerges as key route in ₹3.63-cr Jio bank cyber fraud",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPd3JDUUQzUDlIUU1fT21ISTREUk82WVZSa3dObW1Bbmk1aXB3QkIxbzNZU1RjcEx5RFh3ZDY1cW01UnNZdU94bFNJa2xhMTIxRlBvd2FWZGtyaDlDNHZCR2k3X2NHeGtfZHhjWk53cXREdnJueU5ZZVVqNU9xV1F6QXlBc1FYQm1GMmhN?oc=5",
+    "domain": "Brighter Kashmir",
+    "seendate": "Sat, 26 Dec 2026 20:07:32 GMT",
+    "source": "google_news",
+    "sentiment": -0.5859,
+    "date": "2026-12-26",
+    "districts": [],
+    "keywords": [],
+    "source_count": 1,
+    "also_reported_by": []
+  },
+  {
+    "title": "Snowfall Disrupts Rail Services in Kashmir Valley; Northern Railway Cancels 16 Trains on Banihal–Baramulla Route",
+    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOVGNDYVJNandMVEctODZJbGs4ZXUtQTlJeFg0RmllaWR1aFdEVW5lR3lEVENZNE9KRWZoNU9LTWJaaGxIM3IxRHBDTl9LZ0VZVC1ZYk4zS21DZzhkT3BheGhIcVg4V2djQ3owMHdleGZtUlFsT2FTdUJVOGNVdnROSFBMNzk3d0FVUEpvZjliTXlPNU1HSktTSzV0cnJWY3I5SUJrcTYzR3RoSGI0eS1UaTlWX2ljUkF3RkhmVVZ4Y0p6TmFpWlFCUWR5TEZ4NUxTWVFrbkNjMTYzM2daVmc3T1RBaEpob3NoZEE?oc=5",
+    "domain": "KNS – Kashmir News Service",
+    "seendate": "Sat, 26 Dec 2026 03:08:58 GMT",
+    "source": "google_news",
+    "sentiment": -0.2263,
+    "date": "2026-12-26",
+    "districts": [
+      "Baramulla"
+    ],
+    "keywords": [
+      "Snowfall Disrupts Rail Services",
+      "Kashmir Valley",
+      "Northern Railway Cancels",
+      "Trains",
+      "Banihal",
+      "Baramulla Route"
+    ],
+    "source_count": 1,
+    "also_reported_by": []
+  },
+  {
     "title": "Snowfall In Kashmir: Day 2: Flights cancelled, highway closed, Vande Bharat trains keep Valley connected with country",
     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNZFM5dWNpRDI2WVNoSHBHeFpYWXN2T0xxQTE4OXNuRy1lZmlGSTVWalY5bWpEN1I5R0hFVlQ4cGNwOWM0dTF6VmJNM0xRQzV2ZS1YY2xpMGlvc0M2VU93R1dnZzFJMGg0MkVMQVEtMWRWYjFWeWNxWXZLNmtzQ3d1d0tmd0g1RXBfRkxMbmt1ME1rbVY5RzlTUjZQQkxweUg5cGlobW5BRldOT3RnTlVYcjhBT1ZVa0d0TjdiZk1WcFFBX0l5UExsLVRyb2ZHa3JEa0lVWlF4UFpNcXdFc2psLV9DOUt2Um5vN1JRUEhCeENBTUVIeXpiRE1Ra0Rta2NuR0E?oc=5",
     "domain": "Kashmir News Observer",
@@ -2449,28 +2636,6 @@
       "Kashmir Mule Accounts Figure",
       "Crore Jio Payments Bank",
       "Cyber Fraud"
-    ],
-    "source_count": 1,
-    "also_reported_by": []
-  },
-  {
-    "title": "Snowfall Disrupts Rail Services in Kashmir Valley; Northern Railway Cancels 16 Trains on Banihal–Baramulla Route",
-    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOVGNDYVJNandMVEctODZJbGs4ZXUtQTlJeFg0RmllaWR1aFdEVW5lR3lEVENZNE9KRWZoNU9LTWJaaGxIM3IxRHBDTl9LZ0VZVC1ZYk4zS21DZzhkT3BheGhIcVg4V2djQ3owMHdleGZtUlFsT2FTdUJVOGNVdnROSFBMNzk3d0FVUEpvZjliTXlPNU1HSktTSzV0cnJWY3I5SUJrcTYzR3RoSGI0eS1UaTlWX2ljUkF3RkhmVVZ4Y0p6TmFpWlFCUWR5TEZ4NUxTWVFrbkNjMTYzM2daVmc3T1RBaEpob3NoZEE?oc=5",
-    "domain": "KNS – Kashmir News Service",
-    "seendate": "Sat, 26 Dec 2026 03:08:58 GMT",
-    "source": "google_news",
-    "sentiment": -0.2263,
-    "date": "2026-12-26",
-    "districts": [
-      "Baramulla"
-    ],
-    "keywords": [
-      "Snowfall Disrupts Rail Services",
-      "Kashmir Valley",
-      "Northern Railway Cancels",
-      "Trains",
-      "Banihal",
-      "Baramulla Route"
     ],
     "source_count": 1,
     "also_reported_by": []
@@ -2533,6 +2698,26 @@
     "also_reported_by": []
   },
   {
+    "title": "JK Weather Update: All Flights Cancelled, Trains Suspended As Heavy Snowfall Disrupts Life In Kashmir",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQSktwSlZseTJEN2RqS0FhOG4yVWhjV2xfQmFqclkwNWswRVhOVGVmY0N0Y1lPNkpXVjlXM09lcS1oc2NoakE1cmt2Y3NsdGVRS1RlRlY5Q2VrTy13a2daWlQxbEdBeVc5eEptUzhUUGlhY1hnTGo5RFUwWlE1ZFc4Zjd1Tkw1cnFZOGs5NS1hOHVTcnJTNFphNW9VbS1Od1pMcEg2RWdMV0JJSkR2MFpSVHJ2aUk1TVM2TWtRWWpOdndha3NWa19iRGFTdnhwbXlESTZLNEFwbV9HQWh6WUxr0gHkAUFVX3lxTFBNZXY1c1l4U2J5a0VoZ1NnZHR5aVZMZEhRVDBnOENNeGRTcjdLS1JPQ3BfTmwxZm1aWkFhbWYtazZtaDg3MXpXbFh2eC1qdFBvMXFLS1hFWnRwU3BmWl96OXJaMFl4VXliaWJwRGN4Rl9PMURXOEgwMXIyRFBSbHZGQ2xqRU1YR3lMbnlaSmZ0ZkNYSHdwT2hsSGxpMzliOTc3VV9zOHg4bjZYOGwteTI5OHlnY3ZYeHBvdGlQOGdaY1dUaFJWZUhiRHNWNGl6Q3E3Wl9mVWlLV0tqbk5BRFFTZlVueA?oc=5",
+    "domain": "ETV Bharat",
+    "seendate": "Sat, 26 Dec 2026 03:52:09 GMT",
+    "source": "google_news",
+    "sentiment": -0.512,
+    "date": "2026-12-26",
+    "districts": [],
+    "keywords": [
+      "JK Weather Update",
+      "All Flights Cancelled",
+      "Trains Suspended Heavy",
+      "Snowfall Disrupts Life"
+    ],
+    "source_count": 2,
+    "also_reported_by": [
+      "The Assam Tribune"
+    ]
+  },
+  {
     "title": "DC Budgam assesses healthcare facilities, snow clearance operations",
     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNkp2Q1JEejF5cTVYRWNYYi1jT0NmSk9BWFI0VDZyQjVma2V1YmNNekI4aDJMSm94eGdlT3BTaXdSSGNydW56NnptSVVwck9DTG5IVWZNQkxpWG94a3ZYRDRmTVhDb1NJOFZ0N2dfbTFEb0JvRHVNeHozWTJZcXVGNHRhN0VtS0NtTTFaNlVtTmFOM3dZOWhaM3RfUV9SUkFfY3hobmMyOEFBOHNOOTEzbVBaU0RCNGxwMDhwOU5ZRlZ2amhfUG9KWVU1TU4?oc=5",
     "domain": "Rising Kashmir",
@@ -2550,24 +2735,6 @@
     "also_reported_by": [
       "Jammu Links News"
     ]
-  },
-  {
-    "title": "JK Weather Update: All Flights Cancelled, Trains Suspended As Heavy Snowfall Disrupts Life In Kashmir",
-    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQSktwSlZseTJEN2RqS0FhOG4yVWhjV2xfQmFqclkwNWswRVhOVGVmY0N0Y1lPNkpXVjlXM09lcS1oc2NoakE1cmt2Y3NsdGVRS1RlRlY5Q2VrTy13a2daWlQxbEdBeVc5eEptUzhUUGlhY1hnTGo5RFUwWlE1ZFc4Zjd1Tkw1cnFZOGs5NS1hOHVTcnJTNFphNW9VbS1Od1pMcEg2RWdMV0JJSkR2MFpSVHJ2aUk1TVM2TWtRWWpOdndha3NWa19iRGFTdnhwbXlESTZLNEFwbV9HQWh6WUxr0gHkAUFVX3lxTFBNZXY1c1l4U2J5a0VoZ1NnZHR5aVZMZEhRVDBnOENNeGRTcjdLS1JPQ3BfTmwxZm1aWkFhbWYtazZtaDg3MXpXbFh2eC1qdFBvMXFLS1hFWnRwU3BmWl96OXJaMFl4VXliaWJwRGN4Rl9PMURXOEgwMXIyRFBSbHZGQ2xqRU1YR3lMbnlaSmZ0ZkNYSHdwT2hsSGxpMzliOTc3VV9zOHg4bjZYOGwteTI5OHlnY3ZYeHBvdGlQOGdaY1dUaFJWZUhiRHNWNGl6Q3E3Wl9mVWlLV0tqbk5BRFFTZlVueA?oc=5",
-    "domain": "ETV Bharat",
-    "seendate": "Sat, 26 Dec 2026 03:52:09 GMT",
-    "source": "google_news",
-    "sentiment": -0.3542,
-    "date": "2026-12-26",
-    "districts": [],
-    "keywords": [
-      "JK Weather Update",
-      "All Flights Cancelled",
-      "Trains Suspended Heavy",
-      "Snowfall Disrupts Life"
-    ],
-    "source_count": 1,
-    "also_reported_by": []
   },
   {
     "title": "Ganderbal on Red Alert as Avalanche Threat Rises in Higher Reaches",
@@ -2615,7 +2782,7 @@
     "domain": "Greater Kashmir",
     "seendate": "Sat, 26 Dec 2026 10:40:46 GMT",
     "source": "google_news",
-    "sentiment": -0.153,
+    "sentiment": -0.1531,
     "date": "2026-12-26",
     "districts": [],
     "keywords": [
@@ -2623,10 +2790,8 @@
       "Uttar Pradesh",
       "Sonamarg"
     ],
-    "source_count": 2,
-    "also_reported_by": [
-      "The Chenab Times"
-    ]
+    "source_count": 1,
+    "also_reported_by": []
   },
   {
     "title": "DC Ganderbal inspects health facilities, reviews essential services amid inclement weather",
@@ -2683,6 +2848,29 @@
     "also_reported_by": []
   },
   {
+    "title": "Kulgam Police Urges Residents Along Verinag-Origin Nallah to Evacuate Amid Rising Water Level",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMmdnWTJ2S0ZrNDhyeVFVQndpY3JSd25aVWgyTHhhU0REM2FIaDhaUjlTQ2hVS3FXVlA1OUhtdF9yVHRqV2xCQmw1MzR5by1salhmZG8zWFE3a1JJdmYyMXdHNnZWZjZRY0FxUF9VS19nRk82eDNhanR1WjBqUzljNGQzTEhUUGZNVmQtYVVrR1ZGdS1KUnZQWFh3a0VjZTVmYXpiZDFGSmRObDNfcW9IYjhPekZLbnVuZjhjWUVCS2E?oc=5",
+    "domain": "The Global Kashmir",
+    "seendate": "Sat, 26 Dec 2026 14:06:56 GMT",
+    "source": "google_news",
+    "sentiment": 0.0,
+    "date": "2026-12-26",
+    "districts": [
+      "Kulgam"
+    ],
+    "keywords": [
+      "Kulgam Police Urges Residents",
+      "Along Verinag",
+      "Origin Nallah",
+      "Evacuate Rising Water",
+      "Level"
+    ],
+    "source_count": 2,
+    "also_reported_by": [
+      "Kashmir Life"
+    ]
+  },
+  {
     "title": "Flash Flood Threat: Evacuation underway in Kulgam's Devsar as Verinag origin Veth Vethru Nallah swells",
     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQWlk4c2VYYTRna1dvbGU0N3R0S0w2TWxwV1JKQmZSMlVlSUxaWTRPdk1YeWxENUY0T3NtRzFmb2ViWWZKWHN4R2VIRTVZdFdTUE4tYmxraTlkV3ExaURDdjBwa09lZzFpY0R6OXIzdzZPYnQzSzl1Q2I0cmxRWFVzTUFhUDlxdmYxT2dOcWNYVHVNN2tEVHFZRFY3VGp2OTVRQS12Z2k3TkJ5V3pJaGFHODBzYjY5N1ZCR0xCSmpBRjItdVBpekdzZGVqS1V2RTVoS2FuZFVaMUhfejRvZXpqcmZn0gHnAUFVX3lxTFBrWVhJVUZXUGMtLThMZGY0dFN2Rl91S1g2dTZrYWpUc2tiVlREXzVWUXVpR2NyN25jelBiMjNGY3ZKclBQR012eEdMVnNiTFljVG1ZNzkyWllxNzBuSnZFRGctT2JwdWZlaU9pbmxZY3BZV25VVXVZQUk5NXQwRDN2UFhNOUNpZzNfTHBNQ1hZclZ5emxDazFoMnJ6TldLZXM3eXFJSklYWmR0a040akJ0Q09kUmxKYW9hNHZ5ZW5lLTEzLUltQlEwdVpfWXRJc1RZSWRsV09MNGF6T3FqUVF5aHpsR3lrWQ?oc=5",
     "domain": "Greater Kashmir",
@@ -2721,6 +2909,25 @@
     "also_reported_by": []
   },
   {
+    "title": "22 members of four Gujjar families evacuated after house damaged by snowfall, rain in Kulgam",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQc25QZ0hYUURfZk1EZEtsTlMxYzhpdUduMHZWRE1feUMzQ2xnOF9EdEthd1kzMS1iZGE0TGUxX3dBMlUwQTdjVGs3TVo4SmpkcnRXVGwyMXdiQjlSMFBVY2Z4UTltYVJCcVNyZEFEak1lbTJlQmktTzhnR0ZEdG9xbkt3Y2pqdUEwV2R6a3Nkcnh0aFlQeEJRSWZCbElXRGRzZm9GOTNlUmhfb2ZXTDF6Y0hFRTBKODlZLU1uWnM2LXMzSC1Q?oc=5",
+    "domain": "KNS – Kashmir News Service",
+    "seendate": "Sat, 26 Dec 2026 11:17:15 GMT",
+    "source": "google_news",
+    "sentiment": -0.233,
+    "date": "2026-12-26",
+    "districts": [
+      "Kulgam"
+    ],
+    "keywords": [
+      "Gujjar"
+    ],
+    "source_count": 2,
+    "also_reported_by": [
+      "Oneindia"
+    ]
+  },
+  {
     "title": "Adequate Stocks of Essentials Available in Kulgam; Petrol for 6 Days, Diesel for 7.5 Days: DC Shahzad Alam",
     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPY21vbkRiUEx2QmE0MWJxajNGNV9oTHlhRXF5eDZQS09OWTNrM0RqZzVoSjZjN3ZvanZMcEpndkVtTDM3cERZb3Z1WDNzTktqaUR0QnJBMUFFXzBkTENiR2l4Y0cybTByVDZiNGZmekJLeC1jZWNOOVBjSkRFY1lHeWpNSjVLSVFEXzVCblJwVDZJT2hIYl8teWhPdGRQMFNHTEdrNzI2WGdDT2pTcmV5S3VMSG5ieWNZeDIxUGU4ZFk5SzBhNW82MW5iMGw0UQ?oc=5",
     "domain": "The Global Kashmir",
@@ -2738,25 +2945,6 @@
       "Days",
       "Diesel",
       "DC Shahzad Alam"
-    ],
-    "source_count": 1,
-    "also_reported_by": []
-  },
-  {
-    "title": "Kashmir Snowfall: 22 Rescued After Houses Damaged In Kulgam, 65 Families Evacuated",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSWlyR21IXzNrZzdjWS1lVTdKQ2xua2EzXzFEdEtSemVsSzJrdm9aRHdNdEpueUFhWDI1TnJBSWNEdlRqQzZHMUpibmd6M1BucUF1RFV0aXRtZW9ySXEzRUF5R2pBak5QT01SMTEtNUluYXB1dURWbWVaak1wOUpjaHZsWUVpVmlEcGhxVmNqYzdpVGN6MUEwWDBNcGg2ZWFON2hKcy1nT3VYdmV0V1hnV0I4OV96TmVQZ0ZJVHRKa01lQQ?oc=5",
-    "domain": "Oneindia",
-    "seendate": "Sat, 26 Dec 2026 17:13:18 GMT",
-    "source": "google_news",
-    "sentiment": -0.0258,
-    "date": "2026-12-26",
-    "districts": [
-      "Kulgam"
-    ],
-    "keywords": [
-      "Kashmir Snowfall",
-      "Rescued Houses Damaged",
-      "Families Evacuated"
     ],
     "source_count": 1,
     "also_reported_by": []
@@ -2841,22 +3029,21 @@
     "also_reported_by": []
   },
   {
-    "title": "Environmental activist Raja Muzaffar Bhat joins PDP",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcGFic0JyN1d4VlhtbXhENmw2clY0SThSeXByak9Dd3F2Z0JZNFRWT3d1aHlCTTZIS3FhNVJkQ3JZMnAxZ3lRWnRiOEVVUnJGZ1h0QV9MMmRwNF9VblRKNV93NXpFdk5UajZfVk9xVXVIMDc2MHNBY1haYUpiTnNhcVl0VzlIaHVxV19zOUhR?oc=5",
-    "domain": "KNS – Kashmir News Service",
-    "seendate": "Sat, 26 Dec 2026 07:52:39 GMT",
+    "title": "SDRF Teams Placed on High Alert Across Kashmir Amid Adverse Weather",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPLTd1ejRRM05wN2c3T0V2Z19kX0tFd1Z3U05DZ2hnRDIyRk9velZPRmpQbUx3cTBsMTFVczFPWE1YY0l0ZHZHd3J3RWlROHdEM21LY09SdGdSWUxtYk5SekVXZnJFQlpqVU43RHZLblc3ZWlJVmppMGo3akdPX2xyQXdaZ090U2Vibko2MmRnbHpNNkxna0doZkZ4RQ?oc=5",
+    "domain": "Brighter Kashmir",
+    "seendate": "Sat, 26 Dec 2026 08:03:42 GMT",
     "source": "google_news",
-    "sentiment": 0.0,
+    "sentiment": -0.0772,
     "date": "2026-12-26",
     "districts": [],
     "keywords": [
-      "Environmental",
-      "Raja Muzaffar Bhat"
+      "SDRF Teams Placed",
+      "High Alert Across Kashmir",
+      "Adverse Weather"
     ],
-    "source_count": 2,
-    "also_reported_by": [
-      "Kashmir Reader"
-    ]
+    "source_count": 1,
+    "also_reported_by": []
   },
   {
     "title": "MHED conducts snow clearance operations across Kashmir",
@@ -2869,6 +3056,55 @@
     "districts": [],
     "keywords": [
       "MHED"
+    ],
+    "source_count": 1,
+    "also_reported_by": []
+  },
+  {
+    "title": "Kashmiris welcome fresh snowfall, say adequate winter precipitation vital for agriculture, horticulture",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQTzBNVGdxdWoxUVB3SFJubHhnQVJGSFp0bkJOcVF6QWRONDNUM0lzM1JWczFYMEQ5VkllbERZbkJuM2lobnpMRnZqYm9nVU9fQUliS2VJTlpXbWFpRHNrN3ZWdXM5akFnNndCWkRma21KWVA0QWowWDh4NE9ROERvOEsyRHpKMkE0d21fekttTWtaOXdsQTNka3FfVXdoa3AteGM3RVBFWU1WTXd4dEhwNnI0SHRsOVJVdVVHYWZkaTFXRzhLYkJQVTVqQlVmRWIyeVRLXw?oc=5",
+    "domain": "Kashmir Vision",
+    "seendate": "Sat, 26 Dec 2026 20:40:59 GMT",
+    "source": "google_news",
+    "sentiment": 0.8126,
+    "date": "2026-12-26",
+    "districts": [],
+    "keywords": [
+      "Kashmiris"
+    ],
+    "source_count": 1,
+    "also_reported_by": []
+  },
+  {
+    "title": "Environmental activist Raja Muzaffar Bhat joins PDP",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcGFic0JyN1d4VlhtbXhENmw2clY0SThSeXByak9Dd3F2Z0JZNFRWT3d1aHlCTTZIS3FhNVJkQ3JZMnAxZ3lRWnRiOEVVUnJGZ1h0QV9MMmRwNF9VblRKNV93NXpFdk5UajZfVk9xVXVIMDc2MHNBY1haYUpiTnNhcVl0VzlIaHVxV19zOUhR?oc=5",
+    "domain": "KNS – Kashmir News Service",
+    "seendate": "Sat, 26 Dec 2026 07:52:39 GMT",
+    "source": "google_news",
+    "sentiment": 0.0,
+    "date": "2026-12-26",
+    "districts": [],
+    "keywords": [
+      "Environmental",
+      "Raja Muzaffar Bhat"
+    ],
+    "source_count": 3,
+    "also_reported_by": [
+      "Kashmir Dot Com",
+      "Kashmir Reader"
+    ]
+  },
+  {
+    "title": "SNOW PAINTS KASHMIR WHITE",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBWSEQ4Z0FJckE0OFNkSjI0bktDX1llWFZLOExIYURoV0JlUmNFSEd6am12Z2J1WmZQSS1yekVERXBqY05IelpUbVBUZTVMa0x5UlQtMWNyWUZaR2M0WUlVcmVQY3VJamtIZ2JxTVZPOE5hSGp0Y3BPQl8xLTc?oc=5",
+    "domain": "Rising Kashmir",
+    "seendate": "Sat, 26 Dec 2026 02:53:38 GMT",
+    "source": "google_news",
+    "sentiment": 0.0,
+    "date": "2026-12-26",
+    "districts": [],
+    "keywords": [
+      "SNOW PAINTS KASHMIR WHITE"
     ],
     "source_count": 1,
     "also_reported_by": []
@@ -2891,33 +3127,17 @@
     "also_reported_by": []
   },
   {
-    "title": "SDRF Teams Placed on High Alert Across Kashmir Amid Adverse Weather",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPLTd1ejRRM05wN2c3T0V2Z19kX0tFd1Z3U05DZ2hnRDIyRk9velZPRmpQbUx3cTBsMTFVczFPWE1YY0l0ZHZHd3J3RWlROHdEM21LY09SdGdSWUxtYk5SekVXZnJFQlpqVU43RHZLblc3ZWlJVmppMGo3akdPX2xyQXdaZ090U2Vibko2MmRnbHpNNkxna0doZkZ4RQ?oc=5",
+    "title": "Eight Kashmiri women shine in national Agri listings",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSkRIV01Ga2tNQ1lGQ2dTdkJuQjk1SGE1NnN0aGJBbHZldHktai1ibWtCT0NRUVlmY3VwRVNYdXNvMHh6akM3d0o4cjFtRlVGSjNZY1hDM1lsSmRUM1VscjdQWXJoQUdOR1hSTzZSaFJKVEFPNG9hSjhwSUVwVG1mbUVUOEJaVWs?oc=5",
     "domain": "Brighter Kashmir",
-    "seendate": "Sat, 26 Dec 2026 08:03:42 GMT",
-    "source": "google_news",
-    "sentiment": -0.0772,
-    "date": "2026-12-26",
-    "districts": [],
-    "keywords": [
-      "SDRF Teams Placed",
-      "High Alert Across Kashmir",
-      "Adverse Weather"
-    ],
-    "source_count": 1,
-    "also_reported_by": []
-  },
-  {
-    "title": "SNOW PAINTS KASHMIR WHITE",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBWSEQ4Z0FJckE0OFNkSjI0bktDX1llWFZLOExIYURoV0JlUmNFSEd6am12Z2J1WmZQSS1yekVERXBqY05IelpUbVBUZTVMa0x5UlQtMWNyWUZaR2M0WUlVcmVQY3VJamtIZ2JxTVZPOE5hSGp0Y3BPQl8xLTc?oc=5",
-    "domain": "Rising Kashmir",
-    "seendate": "Sat, 26 Dec 2026 02:53:38 GMT",
+    "seendate": "Sat, 26 Dec 2026 20:07:32 GMT",
     "source": "google_news",
     "sentiment": 0.0,
     "date": "2026-12-26",
     "districts": [],
     "keywords": [
-      "SNOW PAINTS KASHMIR WHITE"
+      "Eight Kashmiri",
+      "Agri"
     ],
     "source_count": 1,
     "also_reported_by": []
@@ -3067,6 +3287,23 @@
     ]
   },
   {
+    "title": "Winter Fury: Police Rescue Scores Across Kashmir Amid Heavy Snowfall",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNVQ0aW51MUozLXIxZ1N0aXM1X1ZXVDVKWUtrMmZiUS1DVmFic1lJckxualo5V29Ob2JXLTRLYk5fV2hZczNXeHpxVjVvX2xTR3V0UGsxVFZDV1BFMzY4dUpVMk5wRmQ3SHJzYUxIZXNrXzJYaDctZjM3TXRoREpoU1lKM3JlUXU2dHFFZGtoWVZ0TmdhZTRuZkRScy1VWEt4R25nd1RIWWZwYnVSRFE?oc=5",
+    "domain": "The Kashmir Horizon",
+    "seendate": "Sat, 26 Dec 2026 22:18:22 GMT",
+    "source": "google_news",
+    "sentiment": -0.1027,
+    "date": "2026-12-26",
+    "districts": [],
+    "keywords": [
+      "Winter Fury",
+      "Police Rescue Scores Across",
+      "Kashmir Heavy Snowfall"
+    ],
+    "source_count": 1,
+    "also_reported_by": []
+  },
+  {
     "title": "Jammu and Kashmir: Shopian Police Relocate Three Families Amidst Heavy Snowfall",
     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbnFvR3Jvby1FWWUwSUxYUE5kMWhSS0FxRDVFS0pFS19MWTR1Sndqd3dpbWVyWFZOcVBBaVdmR0ZkNUJmcFFGWWdHdXI3MDUwV1A4Y0NQRExqMXRlaXZSeUE5RHk5M2RWa3RtYXFJdDhhVzAyYkJ4OWJMN3hSTG8xbnlZN3NhOWlHOGUzR1dRRlJha0hTdk1kb3lacXZYZ2pLUmM1ZlVUMFh6Tm9UYjlKcVAyNkZvdjhB?oc=5",
     "domain": "The Chenab Times",
@@ -3090,7 +3327,7 @@
   {
     "title": "Administrative Claims Buried Under First Major Snowfall",
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZnhHVlZfdjNCSnpWd3JwNEt6MnpZUkl0VlByZGp0MC1pSDJualBzNkRYVzNYWGJwZ0Ztd0JZUTBzNWo4QTdLZkZ6QVVNVzFjZXd1TGhQZlBsY2VEWUVOcTRLcVlsUnlUVUNwbXFVaG5TNEJXbHd5Tkw2SzNPRjZIRDE5NzJhbW96emNXMFJ2aDFkMXBxUDhqemhaWC0?oc=5",
-    "domain": "thekashmirimages.com",
+    "domain": "The Kashmir Images Newspaper",
     "seendate": "Sat, 26 Dec 2026 18:40:16 GMT",
     "source": "google_news",
     "sentiment": 0.0,
@@ -3099,6 +3336,87 @@
     "keywords": [
       "Administrative Claims Buried Under",
       "First Major Snowfall"
+    ],
+    "source_count": 1,
+    "also_reported_by": []
+  },
+  {
+    "title": "Waterlogging exposes Srinagar civic woes , residents fume",
+    "url": "https://kashmirreader.com/2026/12/27/waterlogging-exposes-srinagars-civic-woes-residents-fume/",
+    "domain": "kashmirreader.com",
+    "seendate": "20261226T230000Z",
+    "source": "gdelt",
+    "sentiment": -0.681,
+    "date": "2026-12-26",
+    "districts": [
+      "Srinagar"
+    ],
+    "keywords": [
+      "Waterlogging"
+    ],
+    "source_count": 2,
+    "also_reported_by": [
+      "Kashmir News Observer"
+    ]
+  },
+  {
+    "title": "A Language Lives In The Things We Keep",
+    "url": "https://kashmirreader.com/2026/12/27/a-language-lives-in-the-things-we-keep/",
+    "domain": "kashmirreader.com",
+    "seendate": "20261226T230000Z",
+    "source": "gdelt",
+    "sentiment": 0.0,
+    "date": "2026-12-26",
+    "districts": [],
+    "keywords": [
+      "Language Lives",
+      "Things We Keep"
+    ],
+    "source_count": 1,
+    "also_reported_by": []
+  },
+  {
+    "title": "Advisory issued for orchardists",
+    "url": "https://kashmirreader.com/2026/12/27/advisory-issued-for-orchardists/",
+    "domain": "kashmirreader.com",
+    "seendate": "20261226T230000Z",
+    "source": "gdelt",
+    "sentiment": 0.0,
+    "date": "2026-12-26",
+    "districts": [],
+    "keywords": [
+      "Advisory"
+    ],
+    "source_count": 1,
+    "also_reported_by": []
+  },
+  {
+    "title": "A Cancer Hospital Close to Home",
+    "url": "https://kashmirreader.com/2026/12/27/a-cancer-hospital-close-to-home/",
+    "domain": "kashmirreader.com",
+    "seendate": "20261226T230000Z",
+    "source": "gdelt",
+    "sentiment": -0.6597,
+    "date": "2026-12-26",
+    "districts": [],
+    "keywords": [
+      "Cancer Hospital Close",
+      "Home"
+    ],
+    "source_count": 1,
+    "also_reported_by": []
+  },
+  {
+    "title": "Dir SDRF reviews deployment of rescue teams",
+    "url": "https://kashmirreader.com/2026/12/27/dir-sdrf-reviews-deployment-of-rescue-teams/",
+    "domain": "kashmirreader.com",
+    "seendate": "20261226T230000Z",
+    "source": "gdelt",
+    "sentiment": 0.5106,
+    "date": "2026-12-26",
+    "districts": [],
+    "keywords": [
+      "Dir SDRF"
     ],
     "source_count": 1,
     "also_reported_by": []
@@ -3144,29 +3462,12 @@
     "also_reported_by": []
   },
   {
-    "title": "Waterlogging exposes Srinagar's civic woes, residents fume",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdGNZV00wTl94TzMxYkpPMl9zLTdQeDlZT3FObTVLcnhfV21lMzhFZXJER0RWLS1FeEdocUJiMW9XazJDQnJ2bnBkX2l2TjlvWnFOeXZjM0JKNjYzVW4zOVYtZmRnSnhHeWFHRGZ1MXhaT0xyakdGcnFqenQzU1UxQkZNd1VaMDRIakg4aDlma3dYRVcxVEpFNU44WkhoS0FLQWNRVUJXWE9uWFBwUGhWcnJMdTZHWTA?oc=5",
-    "domain": "Kashmir News Observer",
-    "seendate": "Sat, 26 Dec 2026 15:09:54 GMT",
-    "source": "google_news",
-    "sentiment": -0.6808,
-    "date": "2026-12-26",
-    "districts": [
-      "Srinagar"
-    ],
-    "keywords": [
-      "Waterlogging"
-    ],
-    "source_count": 1,
-    "also_reported_by": []
-  },
-  {
     "title": "SMC Commissioner Reviews Dewatering Operations Across Srinagar",
     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSTNiSDlsckljN3QtWVhka1ZRay1aMVdEMDAteW43dWQ2aFprRHFfZ1pvZy1EUktGOFBFY2JwRjVYRlB3aWMweE5XTVhONldNeXBxWGNVYkZHdWI2WmllRk9iUDdzNDVtcHBKSHJycldDNjFGQi01TkFIdDVpSzZQSXFpeGM4bmVSZi1NR0IwaXdCNWp4dDcw?oc=5",
     "domain": "The Global Kashmir",
     "seendate": "Sat, 26 Dec 2026 11:43:33 GMT",
     "source": "google_news",
-    "sentiment": 0.184,
+    "sentiment": 0.0,
     "date": "2026-12-26",
     "districts": [
       "Srinagar"
@@ -3175,11 +3476,42 @@
       "SMC Commissioner Reviews Dewatering",
       "Operations Across Srinagar"
     ],
-    "source_count": 3,
+    "source_count": 2,
     "also_reported_by": [
-      "Kashmir Independent Media Service",
-      "Kashmir Indepth"
+      "Kashmir Independent Media Service"
     ]
+  },
+  {
+    "title": "Vande Bharat becomes Kashmir’s lifeline",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBZZ2FCaFlpbEJ5a2hDbkN5dHhEV1djV1RIWjU3VmhJRjFQX1RyN041VzRwT0hkZGNGWWpoNlFZQXE3elRRMDhBZmlBUXoxSzQ1VmtvOFZ6U1BDdjJnV0lMa2xUSEplWDhfUW5qTS1LbHFfellC?oc=5",
+    "domain": "Brighter Kashmir",
+    "seendate": "Sat, 26 Dec 2026 20:07:32 GMT",
+    "source": "google_news",
+    "sentiment": 0.0,
+    "date": "2026-12-26",
+    "districts": [],
+    "keywords": [
+      "Vande Bharat"
+    ],
+    "source_count": 2,
+    "also_reported_by": [
+      "The Tribune"
+    ]
+  },
+  {
+    "title": "Roads shut, skies grounded, railways carry Kashmir",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVmNjdC0wZEN0SGM0M0c0T3FXb1A4c0FvTjdEUGZjZ082SlRNS1BUOHdMcVFGZU1MVGNlNGVPRE83N05OdDNLNDBONG90Z2E2VzI3VVlmck5FOVpIQU4xTkZsRy0wU0xrY2gzVlVmOWs4c1FRai1hM0FESXFFelh4d2tMTVpyUi1rU2dLMA?oc=5",
+    "domain": "KNS – Kashmir News Service",
+    "seendate": "Sat, 26 Dec 2026 15:36:03 GMT",
+    "source": "google_news",
+    "sentiment": -0.125,
+    "date": "2026-12-26",
+    "districts": [],
+    "keywords": [
+      "Roads"
+    ],
+    "source_count": 2,
+    "also_reported_by": []
   },
   {
     "title": "Man Found Dead Under Mysterious Circumstances in Srinagar",
@@ -3211,23 +3543,8 @@
     "keywords": [],
     "source_count": 2,
     "also_reported_by": [
-      "thekashmirimages.com"
+      "The Kashmir Images Newspaper"
     ]
-  },
-  {
-    "title": "Roads shut, skies grounded, railways carry Kashmir",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVmNjdC0wZEN0SGM0M0c0T3FXb1A4c0FvTjdEUGZjZ082SlRNS1BUOHdMcVFGZU1MVGNlNGVPRE83N05OdDNLNDBONG90Z2E2VzI3VVlmck5FOVpIQU4xTkZsRy0wU0xrY2gzVlVmOWs4c1FRai1hM0FESXFFelh4d2tMTVpyUi1rU2dLMA?oc=5",
-    "domain": "KNS – Kashmir News Service",
-    "seendate": "Sat, 26 Dec 2026 15:36:03 GMT",
-    "source": "google_news",
-    "sentiment": -0.125,
-    "date": "2026-12-26",
-    "districts": [],
-    "keywords": [
-      "Roads"
-    ],
-    "source_count": 2,
-    "also_reported_by": []
   },
   {
     "title": "Video | Jammu-Srinagar National Highway Shut For 2nd Day After Deadly Boulder Crash Kills 4 In Ramban",
@@ -3292,44 +3609,6 @@
     "also_reported_by": []
   },
   {
-    "title": "Horticulture Dept Issues Advisory to Orchardists on Protecting Trees, Infrastructure",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZGpHT0Y3bWlRc2FpXzl6MjBkSFJyV2JrWnpFRVk0OHd1aFl3QmJUZ1NuaTRxckhxRTNDWEM4NkdMZzA3N1cxX0dGbW5rcmQ1WVFFYi1GR3BzR0FKaDBmSGoyb09sMXVzbzg2T2JsZ0JDTHAyaWtqcTl3RXhINmpWb3ozQUFtM2tyem40eV8tZ1ZBYkhsNXlGbWRDbjZNRDlQS0s5ZC1zLS1vYXJTYnV5MTRXamRDdw?oc=5",
-    "domain": "Kashmir Life",
-    "seendate": "Sat, 26 Dec 2026 16:56:47 GMT",
-    "source": "google_news",
-    "sentiment": 0.0,
-    "date": "2026-12-26",
-    "districts": [],
-    "keywords": [
-      "Horticulture Dept Issues Advisory",
-      "Orchardists",
-      "Protecting Trees",
-      "Infrastructure"
-    ],
-    "source_count": 1,
-    "also_reported_by": []
-  },
-  {
-    "title": "Prominent religious scholar Prof. Tayib Kamili passes away In Srinagar",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQmJraTE1SkhISFc0RE9aMmU4TTZwMno0UUhWUF91dlJfNmpHeXZmMlRUcXFVd2EtTVV4dEt1bE5LY25WWjRRd003VDduN0VjSTgxWFJ0UXp0YVVQZkQ4d05IenZWSmk2VkZVeVVtTEZaNlc5blRZQ2lqY1dWNUhhelk3eDBiYmkwaXhMQjFrcVViZmF1bml0a3FFY0E4eHdCQ1lLYzBZN1Rpek84WWw3cVR30gG3AUFVX3lxTE1LMi11aHEtaEZUUDI1bnhYTjR0UTBSS01JTUdhajBrb0pzVDJVc2U3RmZxd2czdGNZYTY3ZXlOeGV2MG52VU00RURkUHNic2JncWJfZVNfYUpwci13RkN5d3ZPRmJrMmRDcE5yWTAzSEE4RWxGUXhPVzZDS2lRektuZTNZY0ZBU19lQS1zSkhzTjVaa2dLWTlDS3Vadko0YkZLTVlpbG1DMUdOLWw2RnBLRmZwa3Q0TQ?oc=5",
-    "domain": "Greater Kashmir",
-    "seendate": "Sat, 26 Dec 2026 04:11:19 GMT",
-    "source": "google_news",
-    "sentiment": 0.318,
-    "date": "2026-12-26",
-    "districts": [
-      "Srinagar"
-    ],
-    "keywords": [
-      "Prominent",
-      "Prof. Tayib Kamili"
-    ],
-    "source_count": 2,
-    "also_reported_by": [
-      "Kashmir Life"
-    ]
-  },
-  {
     "title": "63 Rescued, Two Bodies Recovered After Multiple Avalanches Hit Minamarg in Drass",
     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVDdrN2FSNnF2MDFJZnNWQlRENTlnT2xDVnZuLVFnMzNaSHRodk5HdkhVb0VHaEo5YVB1WUROYUN4bmJHdDJ0ZjV0dXlOS3lyYzBabERWWWlUakVhODlkVkZYUVlaSjJCYlFyQXpjWFRMb2FtT25ZeTRTSEd3WWlsT1VLa1lxNWduYldxejFTLXo5WEZIYkJFQUduVjNiZDQwelBFTi1NbEM2eFUyMkpTeg?oc=5",
     "domain": "Kashmir Life",
@@ -3348,6 +3627,42 @@
     "also_reported_by": []
   },
   {
+    "title": "Prominent religious scholar Prof. Tayib Kamili passes away In Srinagar",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQmJraTE1SkhISFc0RE9aMmU4TTZwMno0UUhWUF91dlJfNmpHeXZmMlRUcXFVd2EtTVV4dEt1bE5LY25WWjRRd003VDduN0VjSTgxWFJ0UXp0YVVQZkQ4d05IenZWSmk2VkZVeVVtTEZaNlc5blRZQ2lqY1dWNUhhelk3eDBiYmkwaXhMQjFrcVViZmF1bml0a3FFY0E4eHdCQ1lLYzBZN1Rpek84WWw3cVR30gG3AUFVX3lxTE1LMi11aHEtaEZUUDI1bnhYTjR0UTBSS01JTUdhajBrb0pzVDJVc2U3RmZxd2czdGNZYTY3ZXlOeGV2MG52VU00RURkUHNic2JncWJfZVNfYUpwci13RkN5d3ZPRmJrMmRDcE5yWTAzSEE4RWxGUXhPVzZDS2lRektuZTNZY0ZBU19lQS1zSkhzTjVaa2dLWTlDS3Vadko0YkZLTVlpbG1DMUdOLWw2RnBLRmZwa3Q0TQ?oc=5",
+    "domain": "Greater Kashmir",
+    "seendate": "Sat, 26 Dec 2026 04:11:19 GMT",
+    "source": "google_news",
+    "sentiment": 0.3182,
+    "date": "2026-12-26",
+    "districts": [
+      "Srinagar"
+    ],
+    "keywords": [
+      "Prominent",
+      "Prof. Tayib Kamili"
+    ],
+    "source_count": 1,
+    "also_reported_by": []
+  },
+  {
+    "title": "Horticulture Dept Issues Advisory to Orchardists on Protecting Trees, Infrastructure",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZGpHT0Y3bWlRc2FpXzl6MjBkSFJyV2JrWnpFRVk0OHd1aFl3QmJUZ1NuaTRxckhxRTNDWEM4NkdMZzA3N1cxX0dGbW5rcmQ1WVFFYi1GR3BzR0FKaDBmSGoyb09sMXVzbzg2T2JsZ0JDTHAyaWtqcTl3RXhINmpWb3ozQUFtM2tyem40eV8tZ1ZBYkhsNXlGbWRDbjZNRDlQS0s5ZC1zLS1vYXJTYnV5MTRXamRDdw?oc=5",
+    "domain": "Kashmir Life",
+    "seendate": "Sat, 26 Dec 2026 16:56:47 GMT",
+    "source": "google_news",
+    "sentiment": 0.0,
+    "date": "2026-12-26",
+    "districts": [],
+    "keywords": [
+      "Horticulture Dept Issues Advisory",
+      "Orchardists",
+      "Protecting Trees",
+      "Infrastructure"
+    ],
+    "source_count": 1,
+    "also_reported_by": []
+  },
+  {
     "title": "Fresh Avalanche Hits Tulail, Rescue Operation Underway",
     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUDRaUHZ5aWlUWTFvZ25zVmlNMzlXYXBxN2tEbFpaMUNmbFo2WWk0LXhJYjVRc3dja3pncGJzRjN2aldFZmdjNDlDZk80Slk0R19qRVl4cU5sTzROeFRFRkVBZlVRaGZKR2lpa0U4dlpRdG9JQTNJYk9QVFp3VUNKU3JEampBU1QzQ0k5TTdn?oc=5",
     "domain": "Kashmir Life",
@@ -3359,6 +3674,79 @@
     "keywords": [
       "Fresh Avalanche Hits Tulail",
       "Rescue Operation Underway"
+    ],
+    "source_count": 1,
+    "also_reported_by": []
+  },
+  {
+    "title": "Hundreds of Ladakhi Passengers Stranded in Srinagar and Jammu Due to Closure of Zojila Pass; Around 80 Taxis Also Stuck",
+    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPSHNjNnViT3M0cGVGTE5TdTZWVVc4MHBGZ29QYmtuczlOUXk5N0swZlFnTGowamczTHltYTVkUV9lc0VwZ2pUakhyckhMVEZMUjJRUThoYlFEN3B6alFwZFpYdW9iZXdrYWFKX3lEcTBEWUZpdHFmblYzdnpXbU9OODA4dE1ETG45QXBwVGhpX19tMER2UlV4UFMwQkJkb1FUZ3dtMVNHcmF5N3NWZHJsQ1BxS0oybHZseFU5M1hlVVQxaDZwa1R2UERydFhwem8tYXVGOFBvUl9LT203TVpXclVmc1Y1N1E?oc=5",
+    "domain": "Voice of Ladakh",
+    "seendate": "Sat, 26 Dec 2026 05:04:55 GMT",
+    "source": "google_news",
+    "sentiment": -0.25,
+    "date": "2026-12-26",
+    "districts": [
+      "Srinagar",
+      "Jammu"
+    ],
+    "keywords": [
+      "Hundreds",
+      "Ladakhi Passengers Stranded",
+      "Jammu Due",
+      "Closure",
+      "Zojila Pass",
+      "Around",
+      "Taxis Also Stuck"
+    ],
+    "source_count": 1,
+    "also_reported_by": []
+  },
+  {
+    "title": "‘Sonamarg, Other Areas Witnessed Unexpectedly Heavy Snowfall’: CM Omar Abdullah",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVkpjaVlWZVYzdFM4RkNjbi1lakQtRi00azR0cHNySnJKdE1iWHZmQkhLcWVjMGx1NldYRUthRlpRN1JRTXE1N3NrSUNhUjU5QUg3Q0loaU1hRzNKTlYxRXNOOG5zMGEtY2JLUENuVTBGRXB6X1c4T2t3VFJ2ZXA0anBMRzV6TlU4QU9Gcm50OWFCNXpNSkRKTjBWT3dDM0c5MTNuS3dNVzY4MzA?oc=5",
+    "domain": "Kashmir Life",
+    "seendate": "Sat, 26 Dec 2026 14:57:39 GMT",
+    "source": "google_news",
+    "sentiment": 0.0,
+    "date": "2026-12-26",
+    "districts": [],
+    "keywords": [
+      "Sonamarg",
+      "Other Areas Witnessed Unexpectedly",
+      "Heavy Snowfall",
+      "CM Omar Abdullah"
+    ],
+    "source_count": 1,
+    "also_reported_by": []
+  },
+  {
+    "title": "Why Did Thunderstorms Strike Kashmir During Chillai Kalan?",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMExpdmxENWcyM3RIcjFmMVBOYmlUXzZlYkN0LUZhSURWX0lkSjhESnIyWGhmRnpWRUhKM1JhQ0x3QmdNX0pjVG9yM2V0bFdkM3dKazJia2FfRWlBQ1RDM0V1NlVqc1o3ZU0tQklydk5KSUFkeExobmNqZ1Bpc2xxeENSZVhBbnFiRnd1aE03cw?oc=5",
+    "domain": "Kashmir Convener",
+    "seendate": "Sat, 26 Dec 2026 16:46:28 GMT",
+    "source": "google_news",
+    "sentiment": -0.25,
+    "date": "2026-12-26",
+    "districts": [],
+    "keywords": [
+      "Why Did Thunderstorms Strike",
+      "Kashmir During Chillai Kalan"
+    ],
+    "source_count": 1,
+    "also_reported_by": []
+  },
+  {
+    "title": "No flood alert yet, Jhelum flows within safe limits: I&FC",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSkV2c2NoYl9KTWVCWld1QjJ6MzF3Vm9zVXgzQ3VnQ2h5ZG5pT0RrM3hTVnRoQkJWcEpFUzZRcVpzRGFKZVF2WjZSTUEzaG5fSUV6LVA5cDJ4aVdHdWhOTjlSMmg4akJ4Z0x6dXNBbzlpenZUUjg3Zlh5Sno0VEJUUURNVmNFMWR2ODVzNWVIQVpSbXJvQ2pmd25nTUEwYi1zNUw4ONIBqgFBVV95cUxQcUloelR2WW92UV9ZU2hxTnQxRmVzRFV4ZVZ4VGFOcmFHWU16QTFMa1dySDNWSnlrbDB3ZU0zbFg2cE5NRjJjNU1IMFRWRlJOeXZrdHdyRmotSG55UF9IWlVEeVJMTDF1N2Q4bUx5Z0Fhd3hxRV9CemFtbjdqVXJXTGtDcGFxN3VBRDg1dVV2MEVPTlpyWEthU0kwb0VFYmI2elRJYXNuczNPdw?oc=5",
+    "domain": "Greater Kashmir",
+    "seendate": "Sat, 26 Dec 2026 17:23:34 GMT",
+    "source": "google_news",
+    "sentiment": 0.5411,
+    "date": "2026-12-26",
+    "districts": [],
+    "keywords": [
+      "Jhelum"
     ],
     "source_count": 1,
     "also_reported_by": []
@@ -3397,30 +3785,6 @@
     "also_reported_by": []
   },
   {
-    "title": "Hundreds of Ladakhi Passengers Stranded in Srinagar and Jammu Due to Closure of Zojila Pass; Around 80 Taxis Also Stuck",
-    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPSHNjNnViT3M0cGVGTE5TdTZWVVc4MHBGZ29QYmtuczlOUXk5N0swZlFnTGowamczTHltYTVkUV9lc0VwZ2pUakhyckhMVEZMUjJRUThoYlFEN3B6alFwZFpYdW9iZXdrYWFKX3lEcTBEWUZpdHFmblYzdnpXbU9OODA4dE1ETG45QXBwVGhpX19tMER2UlV4UFMwQkJkb1FUZ3dtMVNHcmF5N3NWZHJsQ1BxS0oybHZseFU5M1hlVVQxaDZwa1R2UERydFhwem8tYXVGOFBvUl9LT203TVpXclVmc1Y1N1E?oc=5",
-    "domain": "Voice of Ladakh",
-    "seendate": "Sat, 26 Dec 2026 05:04:55 GMT",
-    "source": "google_news",
-    "sentiment": -0.25,
-    "date": "2026-12-26",
-    "districts": [
-      "Srinagar",
-      "Jammu"
-    ],
-    "keywords": [
-      "Hundreds",
-      "Ladakhi Passengers Stranded",
-      "Jammu Due",
-      "Closure",
-      "Zojila Pass",
-      "Around",
-      "Taxis Also Stuck"
-    ],
-    "source_count": 1,
-    "also_reported_by": []
-  },
-  {
     "title": "NHAI Plans Rs 695-Cr Parallel Service-Road Network Between Pampore and Qazigund",
     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNREhGSnUxTEdKS0hYU094MHZtUGtsUG5Ud2t1RWFJSFV2cF9zYjlqU0NvY293QkF0WmJpRUIxMkJGSXdYX3J3dzd6MS1acXVmQmpPUjR0R25aeV9pcDRZclk3REJjcE1aWXBJMXAyaGRIZGMxeW9xTnc1LVhzUjdydGJGSk1QdG9PbmJFTjdYWFdBcWJDNHZtY25KWDByb20xcVRBcWpERFdZYTByQnhtdQ?oc=5",
     "domain": "Kashmir Life",
@@ -3434,6 +3798,21 @@
       "Cr Parallel Service",
       "Road Network Between Pampore",
       "Qazigund"
+    ],
+    "source_count": 1,
+    "also_reported_by": []
+  },
+  {
+    "title": "EMPLOYMENT (26-12-2026)",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1Jck9Hc3hDc2V6dlZUWXNXdlhzTVhPVE1wMEFSMXV4VEw2Ujl5VWxLRVUtTEptWkE0RE5kQUZwQzFFbzVFSEpuekpIMWkwOGNvRmxsMmhGcEM4YWRqLTdzR3VZUdIBZ0FVX3lxTE5DeTNyX3FGZmQyRU5kMEIyLWRaZ3hBQXZQdmxXaHFYSnRXS1RtNWVVdGRib3JHNHpCU3JYd0FHZGpaY0pNcVozRTU4Qmh3NE5NLXYwSEJMRVpHVWZCYk13bXZXZ1R4ZlE?oc=5",
+    "domain": "Daily Excelsior",
+    "seendate": "Sat, 26 Dec 2026 06:24:45 GMT",
+    "source": "google_news",
+    "sentiment": 0.4466,
+    "date": "2026-12-26",
+    "districts": [],
+    "keywords": [
+      "EMPLOYMENT"
     ],
     "source_count": 1,
     "also_reported_by": []
@@ -3461,16 +3840,57 @@
     "also_reported_by": []
   },
   {
-    "title": "EMPLOYMENT (26-12-2026)",
-    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1Jck9Hc3hDc2V6dlZUWXNXdlhzTVhPVE1wMEFSMXV4VEw2Ujl5VWxLRVUtTEptWkE0RE5kQUZwQzFFbzVFSEpuekpIMWkwOGNvRmxsMmhGcEM4YWRqLTdzR3VZUdIBZ0FVX3lxTE5DeTNyX3FGZmQyRU5kMEIyLWRaZ3hBQXZQdmxXaHFYSnRXS1RtNWVVdGRib3JHNHpCU3JYd0FHZGpaY0pNcVozRTU4Qmh3NE5NLXYwSEJMRVpHVWZCYk13bXZXZ1R4ZlE?oc=5",
-    "domain": "Daily Excelsior",
-    "seendate": "Sat, 26 Dec 2026 06:24:45 GMT",
+    "title": "Assam Rifles celebrates Christmas in Doda",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5TaDNsa3poQlRkdzRhelpaMHFncUdCcTkxTnh5Vy0yWTZJSkRIT0QtUUZzUHlZV3FtTUVVUGNyWFcwS2wteFM0dHJlYkVPclNPb2ZEbkVoajBRRjJpSXhrcDVnY0Y0dExMQklzdjNiOTVpMkFMenpZZQ?oc=5",
+    "domain": "Brighter Kashmir",
+    "seendate": "Sat, 26 Dec 2026 20:07:32 GMT",
     "source": "google_news",
-    "sentiment": 0.4466,
+    "sentiment": 0.5719,
+    "date": "2026-12-26",
+    "districts": [
+      "Doda"
+    ],
+    "keywords": [
+      "Assam Rifles",
+      "Christmas"
+    ],
+    "source_count": 1,
+    "also_reported_by": []
+  },
+  {
+    "title": "Moderate mag. 4.6 earthquake - 50 km northeast of Chamba, Chamba, Himachal Pradesh, India, on Saturday, Dec 26, 2026, at 02:26 pm (Kolkata time)",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRnV6d0tJa1NUcktPMW9jS0JXdUtwYzVnbnU0WkpZSDJoT2NYUFVvVDEwV0RhSnJfZkdmS1czSm9fck5xTnhfemx6QXFIbXZ4MWMtSllWUUw0RkZydzE0TnpWeXJycGE1NGpERXF2SEJ5b2cxYTVYOUJvdDdDMjBGQkZyWjFMU1VPTEd3X3NwMkFqdWZ2NXI5WU94QkdpUkhlTTI0TUxESGt4VmhmcmlqT0IwR24?oc=5",
+    "domain": "Volcano Discovery",
+    "seendate": "Sat, 26 Dec 2026 09:15:42 GMT",
+    "source": "google_news",
+    "sentiment": 0.0,
     "date": "2026-12-26",
     "districts": [],
     "keywords": [
-      "EMPLOYMENT"
+      "Moderate",
+      "Chamba",
+      "Himachal Pradesh",
+      "India",
+      "Saturday",
+      "Kolkata"
+    ],
+    "source_count": 1,
+    "also_reported_by": []
+  },
+  {
+    "title": "GMC Jammu reshuffles Neurology department",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUmcxeWgzWC1CU0xGWUtJLVRzRjg3dWc1YTJUc2ZDMk9UNVBiTHY3Ul96UV9qRU5JSmUwS2NHWnJhT0NJU1dmZ3p6andKM0RlZC1aVmVzNk13UjBOeHF0N3M0VFI1dmxLbXNSSkhoYXN6emZ4VFhOTXVvbElsbkROTW5OSTMzRXg5blZZ?oc=5",
+    "domain": "Rising Kashmir",
+    "seendate": "Sat, 26 Dec 2026 19:57:37 GMT",
+    "source": "google_news",
+    "sentiment": 0.0,
+    "date": "2026-12-26",
+    "districts": [
+      "Jammu"
+    ],
+    "keywords": [
+      "GMC Jammu",
+      "Neurology"
     ],
     "source_count": 1,
     "also_reported_by": []
@@ -3512,6 +3932,27 @@
     "also_reported_by": []
   },
   {
+    "title": "Jammus Fourth Tawi Bridge Safe, Minor Sliding Due To Ongoing Restoration Work: Dy CM",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMk5lNzVXbTk1M19BcnBDYm5ONXdFd09iRGdENTV6dE1RRk9EWE9UeWhROU9CY0x6THJrbl9PYVAwWnVEcmRvbGRlNzJTczlVSnVQNjgtMVczSlFDQmpfMF9QekNlR2xta3o5WnVYaEdoUmRmZkltUzAxZUV2UXhPWXBPYUpMYmlaelRYaU9vZERWVjRoc2lWOVkyU1dET0pwQXRQa25EVkhfSVlpUDNQZ1o1emLSAbgBQVVfeXFMTkVYdHNyZWNIUXk0ZHN6MGpBQVozUUZDbDM3ZHU1WHIyalk0OFBpajM3Sjk4NzlqMDlwUVNuQXNIa1RqYmlKaUxYQ2tYcVRDSjRMeXlWbVZaRlBQU3lFM0hzZW44cE1lWEx6cE1EWURVYXZKZDZyU3NSSmRHN2tmN21RVjlYOVZ1Um93YVVUb21NbXg3Y2p5MEw5TDA4cEtpcUlBZmJTdE1yNVpoclJaOEJkYmRvMGdCdA?oc=5",
+    "domain": "Daily Excelsior",
+    "seendate": "Sat, 26 Dec 2026 14:23:50 GMT",
+    "source": "google_news",
+    "sentiment": 0.4404,
+    "date": "2026-12-26",
+    "districts": [
+      "Jammu"
+    ],
+    "keywords": [
+      "Jammus Fourth Tawi Bridge",
+      "Safe",
+      "Minor Sliding Due",
+      "Ongoing Restoration Work",
+      "Dy CM"
+    ],
+    "source_count": 1,
+    "also_reported_by": []
+  },
+  {
     "title": "Jammu Kashmir Avalanche : बर्फ से ढका कश्मीर, बिगड़े हालात, सड़कें बंद! | Kashmir Winter Storm",
     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOblJ1QmJmdkVXcEtiWTFZbXBLUUhMN1ZiSV9Ja0ZzZGtFUmxITG1HT0hXaWQyOUV0TlpSaVI5WGNLWUJpWGlyZVB6MG42YnpyNHFGWGVETk1MUUJESzFYOW9ENl8ySDlsVXI3WlFlYi1EZE4xcnViYWJZVHl3UzNYUzZBNlpHZDZWUl9IR1FTZHVwQdIBlwFBVV95cUxOOVUzMC1ySU1mdVZwV1ZLYUFYS0NYT0xWNEFTQU9Sc1BXV0NhZEJTM1pTNGlFMm1iQ0x3QTFWLUFrRmVvQW1XV0lvb0RxM253cEhsV2xiX1paWU1TTHkwdUhBNjJnUHd1TE1CMlJtanNFbGZFUnJyNm5qSjJmUk8yQ3hYN01tMWh6Sm5nNjZWYzhtaUREcks0?oc=5",
     "domain": "ABP News",
@@ -3525,6 +3966,21 @@
     "keywords": [
       "Jammu Kashmir Avalanche",
       "Kashmir Winter Storm"
+    ],
+    "source_count": 1,
+    "also_reported_by": []
+  },
+  {
+    "title": "Career Abacus holds programme",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE95dk1NVU9PeTl5NE5WSkQ2bmtUcFJxMWZ3b2NSTXZ0VmlIZzdYcG9fTTlucy1jcEhWb1FsaXlBUHdiNTdUczQxcDk2a3RYNUxiVFp3UU1wSE9FaVdNb2s3MVFJSHBuRE92YVFPd2lFTDDSAXRBVV95cUxNai1jam4zWFlvRG5vTnRCckJVTmt2SEFGMkpCa1o3bFB0VFRyaEpKQkVGODBOdEh5LVhPS0ExdHNDRTNSRi1MeWIwd1FGVGV3azNpNkNnWmpyb3A1dzZyY3VKLTZiYVNBSTlkTVJ2SXJoajVnbg?oc=5",
+    "domain": "Daily Excelsior",
+    "seendate": "Sat, 26 Dec 2026 22:50:52 GMT",
+    "source": "google_news",
+    "sentiment": 0.0,
+    "date": "2026-12-26",
+    "districts": [],
+    "keywords": [
+      "Career Abacus"
     ],
     "source_count": 1,
     "also_reported_by": []
@@ -3549,6 +4005,41 @@
     "also_reported_by": []
   },
   {
+    "title": "MLA for inclusion of Devnagri as alternative script for Kashmiri",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdVQ0RDhReXpLdkM4OWF5aTk2MFJUbUpVZ2kxYUd3TmgzYjdNLTZJZUpDMkFhTFJNOUdWRG1vVW5zcUFJeHNRVDB6Z2pTZGJJemtJU0NyOWRON2xyU2pWS3E2dmhUR0JROEhrY25MZjhOZElhcUFidEtTRUVLd043OTJSVU9SVjZDbTlhNGxMY1RZVVRENGkwb3BGNHDSAaABQVVfeXFMUHB4UGtKaUtIX0JTcnJRTWRXWGsyMkJvWGs4c2tNUkZjTTRrQ2tjcEhhYm5MZUN2MFR6ckRuV2ludDFhazRRZk1UcmZndWhmYWdaSFktQVRVWjVUZkZFU05VekdvYUJEWGVMUTktMlVnZkpPbVpIX2hRazJkOUZYbzg0S0NrbWFaam5ZVTJaZElISXk5UmE3U2xrZlNkeW5GMQ?oc=5",
+    "domain": "Daily Excelsior",
+    "seendate": "Sat, 26 Dec 2026 23:10:54 GMT",
+    "source": "google_news",
+    "sentiment": 0.0,
+    "date": "2026-12-26",
+    "districts": [],
+    "keywords": [
+      "Devnagri",
+      "Kashmiri"
+    ],
+    "source_count": 1,
+    "also_reported_by": []
+  },
+  {
+    "title": "Undertrial prisoner escapes from Jammu hospital during treatment, guards suspended, search launched",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYXNiYWJEYTlKQl9XWDgyY3dHWDVLUzF1TGg5SVBXVEJXN2VxSWM5eHNJa1lObWJhcGJUYjcwemVVYllvWGd1cTdWbGd4RlQ2MmlDWUVDak9YUHQ3X1VCUU1qMm04N1oyd3FwbFlWR0N4REZZdGZ2SllXMXNPNVJxRy13UnJENU5Zd3E0TUI4WjZuVHB3ME5YbWxaSnlpMzltLS16NUVad2xEM3RtbWRQSmd1bFF4Y1VQTnZFdURRRQ?oc=5",
+    "domain": "Kashmir Independent Media Service",
+    "seendate": "Sat, 26 Dec 2026 14:13:00 GMT",
+    "source": "google_news",
+    "sentiment": -0.276,
+    "date": "2026-12-26",
+    "districts": [
+      "Jammu"
+    ],
+    "keywords": [
+      "Undertrial"
+    ],
+    "source_count": 2,
+    "also_reported_by": [
+      "The Week"
+    ]
+  },
+  {
     "title": "Divisional Commissioner Jammu reviews Draft Five-Year District Vision Plan of Reasi, stresses measurable targets and time-bound implementation",
     "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQV0ZDelVYUjdDQU4xUmZtQ2JpVzduY2JGbm9SajdfNWpJWl9aekstSG1FRVVXaEx3c1pHTzhhdEpWTVoydGdRY1NNQUNScko2M3BIWnQ5V1FGVEs1N0Y3SWItZlBHclVLWTNIZGZTNTRHREE5TGJMeWNiRXJrenVwYVlCdHU2cTF0RkN3bUs5SUxwMFlZZ2RSa09CLTFVcUZhQ1l1U1JCRktzelBrNElYaGY5LXlQUDdBU1JjMFpTeHlXM0JlcmhrMmpTX3o4b2NZOWV6eFFTWW91TVNCUEZjQ2o0SmlOclJoT2VyREpCSnRybTdmR0RIdDNST0g3QQ?oc=5",
     "domain": "Bold News",
@@ -3569,54 +4060,49 @@
     "also_reported_by": []
   },
   {
-    "title": "Undertrial prisoner escapes from Jammu hospital during treatment, guards suspended, search launched",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYXNiYWJEYTlKQl9XWDgyY3dHWDVLUzF1TGg5SVBXVEJXN2VxSWM5eHNJa1lObWJhcGJUYjcwemVVYllvWGd1cTdWbGd4RlQ2MmlDWUVDak9YUHQ3X1VCUU1qMm04N1oyd3FwbFlWR0N4REZZdGZ2SllXMXNPNVJxRy13UnJENU5Zd3E0TUI4WjZuVHB3ME5YbWxaSnlpMzltLS16NUVad2xEM3RtbWRQSmd1bFF4Y1VQTnZFdURRRQ?oc=5",
-    "domain": "kimskashmir.com",
-    "seendate": "Sat, 26 Dec 2026 14:13:00 GMT",
+    "title": "SMVDNSH successfully implants tiny pacemaker directly inside heart",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTE9Xbng5VEllQ0g3STVLMHpfT3ZNZFJLLUgza0huMU5Hell3ZUtTLUY4ekpVQ0d6Vy10RVNvQkZDYUszcjBXOHBBVFRLV3ZNWWFGLURNcEJqQU9RRE9PdFZsaHdpb29NbzdMLTh0X1Z1c1JSMUIwelI2TWhDQjU1WXlrQVJuTlRETFRfcDJ5Y0JWbWtFdjlCTERXRmxPUTjSAaMBQVVfeXFMUGd0UEtCOHhYMzJSSlZ1d0lyOV9NUnNYempweDc2eDcwR2RWMEkzQWNJdjMwX2pwU3BXakVDRjFwMkxZWHNVR3RxSUFZZWNlMFY0RzU2Q09yRTJRUGJzaEtNMVFOcldFQjBmMjQtV2duMnk4SjBhRXByNm9ZaVdWNVNIeVVrT0syZ0l1TEVxRnYzLWJCWlQ3UjVKNkhLTEFUSjI2VQ?oc=5",
+    "domain": "Daily Excelsior",
+    "seendate": "Sat, 26 Dec 2026 23:15:28 GMT",
     "source": "google_news",
-    "sentiment": -0.6808,
+    "sentiment": 0.8126,
     "date": "2026-12-26",
-    "districts": [
-      "Jammu"
-    ],
+    "districts": [],
     "keywords": [
-      "Undertrial"
+      "SMVDNSH"
     ],
     "source_count": 1,
     "also_reported_by": []
   },
   {
-    "title": "IIM Jammu Launches Advanced Data Analytics Certificate Programme, Apply By February 11",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaUpkMFRjOFg4VkhqWVR3MklNQzNDYWlDWjhNSHlYb0xySmtxUl9WcktMZ0laZUdRTnZScmpscjdrNTVIRmdQWUZHbmJIY0JLbzlMNV9QWlNHN21PU2NNVm5PcUZPY2gwSEtxUGdibUJvMUpyY1haQVRabEJiV29pUmdiUnJaMzNXZ1NWMlhwMW9VWFBsMVgxU21ZZEQtSjVybE9NTFI5VjZiTmpQQzRYRjRCV0xWZ1lvSmdJa2MxcktqNWPSAcsBQVVfeXFMUGVfVXcyN0pxV2w0NEJ2MUw4RG9lWlFCejZVSncwcWxKMEtlV0hHNVhGM05BbExrWWIyNk56U3BUM25HYnZUZzRtc1VkNVVjbnlqdFM3OW1adHRXdFNwVWZDWk1vTUNxTmNPeXMxQkh5NlZxZ1dHektNVmdyQmQtOXBnWFFza1lsaVA5TUV5QWF2d3RyTU5MLUlKdkhfWDVrYUhqRFluSGtrRUxZcWh5bHppWmxfd1ZLUXIyM0UzNDdrcmY5WU9xTVp0UFU?oc=5",
-    "domain": "NDTV",
-    "seendate": "Sat, 26 Dec 2026 09:19:07 GMT",
+    "title": "Snowfall, rain in J-K, Ladakh and HP; north Indias minimum temperatures rise",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZlBjWGg2eVdwYVhXb3dtVjBaaHdLX19tOElsQ2M3OWFJbnUtanBydDE3RWlDYTFMWUxZYXFIdFAzUEhWbHBnUGhUZmcwTWt0N2RDRTR0MnB0TEJqX1VFMlNVUHVnU3NFZnBKSlBpeEZ0cWxXZHVicGJjLUlBazJTTzd0NUxPdm00MEprZTVaTkVNRzhyNHhvb0tEcnRLa0VTdVB4YkRkSjXSAawBQVVfeXFMTVBQazBSSlFnbXUwY25LSUZzNXNma2pxZ2dCV1N3MURaZWdlNDE2a2FZV2ZkbDdNRHdEdUJ6LXBuTUhpeUJSSEwybTFPZVJZOUtUeHZJNnhVdl9pUU5nWnRnbnBHYzNoNk5WbEVQS1ZDY1RMUFRWeEgtUTVGbzgwd3BqVzlBek44MmZuTk1aNEdDdW5idjZkeVRHcnFZYUU0Q0hhbUw3bDk3VVEzSw?oc=5",
+    "domain": "Daily Excelsior",
+    "seendate": "Sat, 26 Dec 2026 22:53:31 GMT",
     "source": "google_news",
-    "sentiment": 0.25,
+    "sentiment": 0.0,
     "date": "2026-12-26",
-    "districts": [
-      "Jammu"
-    ],
+    "districts": [],
     "keywords": [
-      "IIM Jammu Launches Advanced",
-      "Data Analytics Certificate Programme",
-      "Apply February"
+      "Snowfall",
+      "Ladakh",
+      "Indias"
     ],
     "source_count": 1,
     "also_reported_by": []
   },
   {
-    "title": "Christmas celebrated with fervour in Jammu",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQb0VuRlhjQkYtU2FjZG9FYnV0NkFocmdtRUhSX0xDRTJRZks2aWNZTFVLQnppenVZV2ZXOXFwc0IySVIyQ0NLbWJXbDV0MV9FUlVYX2FnN0pLV2FzTy15OVpvVnVIUkxib2M4b3FKUWxJaEt2SVROdHdOR2ZBdHpvb2V6MWg0UGJEenZtLWtxaUpvQdIBlwFBVV95cUxOcGtPaGxQZERJa0tyS0xkMXJ5V1ppRmtlNENYdWpLZDZlWTZxNkRERTlxem1LUlRyTGhRZU5HWFBMUkFBd093a29xTEVoWG1adV81a2swbVBzMFF3bFVtbHZmMldBS210X1cyTVM0T2ZPOExsTTc2aUE2U1lEYXo2YnRDaWxCUVpJb1d5VEJkVHZYQzVvTnFJ?oc=5",
-    "domain": "Greater Kashmir",
-    "seendate": "Sat, 26 Dec 2026 02:53:52 GMT",
+    "title": "Bhartiya Shiksha Kender holds ‘Utsav Bal Mela 2026’",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRnYzek1kSFBtaGR0OUU1cGxMNXIwZVhhQjRIbU94YVAtV1gxSGNsV0c1X29CZEExUVNCNTYyb2J5UFFUUVhaSEd6S3Ywd1FrN1ZtcUd0NmpDanY0dE9OSDR3clRNaUhtaUs5VTBtUFhtT3lGZjlDRC1SeFBDUWY3Q3JReS1pd0xW0gGMAUFVX3lxTE9vXzNQd2RJdEUycm50alJva1NZMTA2WUhwY3dtZ2RWQ0Ezd2NQX1BYN1NseEk4REFtYWlYbHQ3ejhvNmNDejBQaWlHYXg4Sy1RN2RKR2FPUXVoanVaN3Q3Zkw3VVZIWV9HVVVGbVV0dzVVVWNIQVNnakVEQkVxNjVyYnRhNmphVVVSSjlk?oc=5",
+    "domain": "Daily Excelsior",
+    "seendate": "Sat, 26 Dec 2026 22:50:32 GMT",
     "source": "google_news",
-    "sentiment": 0.5719,
+    "sentiment": 0.0,
     "date": "2026-12-26",
-    "districts": [
-      "Jammu"
-    ],
+    "districts": [],
     "keywords": [
-      "Christmas"
+      "Bhartiya Shiksha Kender",
+      "Utsav Bal Mela"
     ],
     "source_count": 1,
     "also_reported_by": []
@@ -3640,19 +4126,18 @@
     "also_reported_by": []
   },
   {
-    "title": "J&K Govt sanctioned AAA for development of new Industrial Estate in Kathua",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQV3J2bGlaV3pBbUNXUFdCaFE4eDlDempfWjFTQ0h4c0lVVFZSNldFc3JZTlhUckJsMnRGMGx0am5kMGxKZ1Bsak9lOEphRk9ndTNoTDV1eU9QMTN6dUVLQURnUS1DUHlhYWE2XzlFRjBtcDdnNTVLN3VkSnJRbEVXZmtlSWhMV1E5T2hXTzk4Rm8xUV92LWoxbmpnMWdtUGtNZWV1OUF5Njg3TG1sMFhZYU4waXZtZU9oWS04?oc=5",
-    "domain": "Cross Town News",
-    "seendate": "Sat, 26 Dec 2026 02:23:47 GMT",
+    "title": "Protest at five new GMCs deferred till Jan 31 after Health Minister’s assurance",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNy1TdWVseXROeFNrOHh4TUZNNHhzY1FuSm1DZ0MwVFdHREc5Ul90am8ydFV5bUFidjRBcnctMDNseFo3ZFBtMy0wTVpoZXhiSTY0cUxtdUVKRWN5SFZuM1VKUElyckRtamhGS3RJYTdha29MQWVMZFhMdzZDT1VPekEzckpUYzRodXZQd1NiWkg3Wk5XWXRfb1hDRTBDXzZKTzJhTDBkRFFVV3A4YUxBSEl1VEw2NjBldW55LUdvZGs4Ujlfd3RmQ2ROcDRpZHctWTFrXw?oc=5",
+    "domain": "Kashmir News Observer",
+    "seendate": "Sat, 26 Dec 2026 16:25:02 GMT",
     "source": "google_news",
-    "sentiment": 0.296,
+    "sentiment": -0.0258,
     "date": "2026-12-26",
-    "districts": [
-      "Kathua"
-    ],
+    "districts": [],
     "keywords": [
-      "Govt",
-      "Industrial Estate"
+      "Protest",
+      "GMCs",
+      "Health Minister"
     ],
     "source_count": 1,
     "also_reported_by": []
@@ -3677,6 +4162,24 @@
     "also_reported_by": []
   },
   {
+    "title": "J&K Govt sanctioned AAA for development of new Industrial Estate in Kathua",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQV3J2bGlaV3pBbUNXUFdCaFE4eDlDempfWjFTQ0h4c0lVVFZSNldFc3JZTlhUckJsMnRGMGx0am5kMGxKZ1Bsak9lOEphRk9ndTNoTDV1eU9QMTN6dUVLQURnUS1DUHlhYWE2XzlFRjBtcDdnNTVLN3VkSnJRbEVXZmtlSWhMV1E5T2hXTzk4Rm8xUV92LWoxbmpnMWdtUGtNZWV1OUF5Njg3TG1sMFhZYU4waXZtZU9oWS04?oc=5",
+    "domain": "Cross Town News",
+    "seendate": "Sat, 26 Dec 2026 02:23:47 GMT",
+    "source": "google_news",
+    "sentiment": 0.296,
+    "date": "2026-12-26",
+    "districts": [
+      "Kathua"
+    ],
+    "keywords": [
+      "Govt",
+      "Industrial Estate"
+    ],
+    "source_count": 1,
+    "also_reported_by": []
+  },
+  {
     "title": "SHD Kishtwar organises demonstration-cum-awareness camp",
     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNG1xTklQWnRjNG9DU19qX0dQalBvT080Q3ZWREJmQWJ3XzRZUEpKcGdMbklBdFVfVFhGOWtHUExCSDZQQ1JhdmRjRkhsNnJqT0RMSTFScGRKSVE3Yng0MS1lSWVBbFlpZXRFMGE1bWNQOHBxaXU4Sjg3WklVOWpxTkFKbC0?oc=5",
     "domain": "Early Times",
@@ -3694,16 +4197,16 @@
     "also_reported_by": []
   },
   {
-    "title": "Good Governance across J&K",
-    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4zT3htRUVNTzdGbTNlcTJtZ0lZTXludmwyczZNcjVkeHVNZERaYzlkUnNUSU9IZXBKeHZqSUYwUzRqN0U0NHBZRW5hWGhPSC12SEhuNEhWUzFFUXhVN0d5UV9PUQ?oc=5",
-    "domain": "Bold News",
-    "seendate": "Sat, 26 Dec 2026 18:46:54 GMT",
+    "title": "Centre hikes monthly honorarium of J&K special police officers by Rs 3,000",
+    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNQzRzZGVwU1d5OXY4RGVIYVJzR3dTLUhjZG0yOWFrT0NPS29ITkVfNmRTbEtnUFc0MjBUU3JwRl8zMU9aUzdfbHdsQmZtcFNxdkt6WG9kYTFzc09tSndyMlBkM05PWFowajNuTHMxWG5raUNKN3VhVl9IUWlXWkdvNi1ldWFpc2I4RHJqVlNlT0oyZWx4QTVfNE9kLXhka1d6NkRVcGJLcW9RQzkzT1ctR0RFdmFsOEVkREI5bGpLUklINzJZMVVxQ3hsVHRFdEVtUW9zeE1iaU4xNlFKYy01aUpKam9RRkVHS2ZrdDRpY1lsb2h0?oc=5",
+    "domain": "Dailyhunt",
+    "seendate": "Sat, 26 Dec 2026 04:41:19 GMT",
     "source": "google_news",
-    "sentiment": 0.4404,
+    "sentiment": 0.5267,
     "date": "2026-12-26",
     "districts": [],
     "keywords": [
-      "Good Governance"
+      "Centre"
     ],
     "source_count": 1,
     "also_reported_by": []
@@ -3853,42 +4356,6 @@
     "also_reported_by": []
   },
   {
-    "title": "Avalanche kills 2, 19 rescued in Ladakh's Drass district as fresh snowfall raises concerns",
-    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPODQtZTdvX3pGQUcxOEZrbzR4N0FZR2gtX3pkdmJ4aDBYTVV3RnV3TGlvaFVQS25FQjh3RkRYMmYzeU1RS1BockNGS2JyUWROMnB4X1g4T3dDVGJaRm01MlNaaURhX0JTdTJPa1RqLWRULWdYckNmOHZKMzgwbVZjSjFLdnFkMi1oaE1WV1ljWERKeFBDdmhNRFQyQnVHSWZ2dzh1MDloTU43T1JlRDc5Zl9iOXYwVjZHVHhBU1Yyem5rZGZFZHBEenU2dE1meUw5TmdvRXUxRDFWYlB0LWVrYms3dzFoUW9J0gHuAUFVX3lxTE8xcWkxeXByMG1xTGlKTWxxN3JsQk5oWWVuTWVWYUpEZHF1b2tjdU9QM3cyZ05saXVHN3pZYkxSN1BDUHZ4NU05WC0ya1hlWDBmX3FObGxGa1dRbk1oV1plWlJEN2FQOE5WNkQtckNPU1NUNUpxN2lXU1RZc1J1S25DdXRDZG5BNjZuTlphdHhjQ3pMM3N0MHBJdW50NTVPNE5rbG0wT29iRk1xVkwxanUyRmxTWmt3Yi1iTi1VOGZCbkRRM2ZIYk9FM25iSjZXQ0JZNVRrclEzNzQ0dEhDc1BWYXFXcTBEWm5hdUpoQ0E?oc=5",
-    "domain": "The Economic Times",
-    "seendate": "Sat, 26 Dec 2026 07:42:17 GMT",
-    "source": "google_news",
-    "sentiment": -0.3818,
-    "date": "2026-12-26",
-    "districts": [],
-    "keywords": [
-      "Avalanche",
-      "Ladakh",
-      "Drass"
-    ],
-    "source_count": 1,
-    "also_reported_by": []
-  },
-  {
-    "title": "From boxing ring to Rashtrapati Bhavan: Rajouri’s Yasser receives Bal Puraskar",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYmhqZ1FiVW9mNmZYV1F0SVNSUnZpU0l1WkdXUkhaVWJZRmMybGV4TFNzUU5ZcjZ2RXdSMmFyc2ZnTmc5LWtmcWUtZk1OQmJFc0tYLWN5R0JMYVFnaEh5YjVzVEZsLUVhWVp2X2c0TjdwSnVsSlIzTXdJa3JOcGZDb0d4NXQwQTRONWlWWGpCMVY0ZTNTUVlMMXlYQVZENm02bUIySHV3?oc=5",
-    "domain": "KashmirPEN",
-    "seendate": "Sat, 26 Dec 2026 15:30:45 GMT",
-    "source": "google_news",
-    "sentiment": 0.0,
-    "date": "2026-12-26",
-    "districts": [
-      "Rajouri"
-    ],
-    "keywords": [
-      "Rashtrapati Bhavan",
-      "Yasser",
-      "Bal Puraskar"
-    ],
-    "source_count": 1,
-    "also_reported_by": []
-  },
-  {
     "title": "𝗙𝗿𝗼𝗺 𝗥𝗮𝗷𝗼𝘂𝗿𝗶 𝘁𝗼 𝗥𝗮𝘀𝗵𝘁𝗿𝗮𝗽𝗮𝘁𝗶 𝗕𝗵𝗮𝘃𝗮𝗻: 𝟭𝟰-𝗬𝗲𝗮𝗿-𝗢𝗹𝗱 𝗕𝗼𝘅𝗲𝗿 𝗠𝗼𝗵𝗱 𝗬𝗮𝘀𝘀𝗲𝗿 𝗖𝗼𝗻𝗳𝗲𝗿𝗿𝗲𝗱 𝘁𝗵𝗲 𝗣𝗿𝗮𝗱𝗵𝗮𝗻 𝗠𝗮𝗻𝘁𝗿𝗶 𝗥𝗮𝘀𝗵𝘁𝗿𝗶𝘆𝗮 𝗕𝗮𝗹 𝗣𝘂𝗿𝗮𝘀𝗸𝗮𝗿 𝟮𝟬𝟮𝟲",
     "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxNbFRhTm5mdU45VDQ4b3ZjamtEaVR2bm5tLTlJVXZNMWp6aElDQ3pDMVB2UVRXbGNOeU9CNWlUak01MEFVY0VvWGl4cmQ4STlSTFZadUp6RmlyRUgxOHlwandldHhsWGd0ZXF3MGVWTi1pc3A1eW9POEc5WllhZ2ExZE1tNFJReWdCQ1Y2Q3NveXhnY1paRjFBQ0ZhazR4RVMtWkxSbTV1UzJERGFqVlBVcldzYlh0MmQ2eURVNy0xbXZ2UDVkSFZOYWxJZDhEVHFnYmE0WFZvaER2NVY3VHE1ZGd6MWxfcktwOExVQWtNWmFqaFFpYS1PV3hOb3kyWUF6YUlQNThpbmZiT2k0WTFrYjVydUQtMmp5bG52REtBUFJWYi1NNGxKZ0dTQWd5cWVnVWFuUk9jQW5haE5UN2owNloweVhaZXk0ZnVFdWdPWWJBNGs?oc=5",
     "domain": "roshankashmir.net",
@@ -3917,6 +4384,21 @@
       "Mohd Yasser Receiving",
       "PM Rashtriya Bal Puraskar"
     ],
+    "source_count": 1,
+    "also_reported_by": []
+  },
+  {
+    "title": "LG condoles Ramban accident deaths",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRnhzZzVYenBsZHJXSXpBLTlTeWkzbGpjU1Q5VjhxeTRXbDRLU3dkRjJsSDk0dlIyRGJ0TFhhbHB1Y283SlNnVzZQMGxpeGtJVHVtd3g5MlJ0R0ZfZEhKMjZwWmU2TWd1NUVlVDdMMW1HRzU0bnFyaW1IVjdfX1QzbDZB?oc=5",
+    "domain": "The Kashmir Horizon",
+    "seendate": "Sat, 26 Dec 2026 22:16:47 GMT",
+    "source": "google_news",
+    "sentiment": -0.4767,
+    "date": "2026-12-26",
+    "districts": [
+      "Ramban"
+    ],
+    "keywords": [],
     "source_count": 1,
     "also_reported_by": []
   },
@@ -3960,21 +4442,6 @@
     "also_reported_by": []
   },
   {
-    "title": "Ramban class 10 results throw up sharp contrasts",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZXZIYTNYSlR0UHV4N01GdkNJRjRER1JEcDI0OTlQLWpZcEJ5QTVIOFllbjMyNTB6aENBWmg5dVFUc0tFMU9fdTg2cm9uRDFFVDM1ME1ZMlFpSkNJVU9ickU1R3k2b0Q5WFdKU0xDSmRDQ3JreWtIR3lwNHV6MkZYWHlFOHY3Vmhqcl83VmZ3Q2wzbDBLV2VQTGZFMzXSAaIBQVVfeXFMT0pNTXNIOFZpSlNmc1h2LXVnNVVER3ZtUWdBM21xOEs4VlZwS1hxdE5kazdhT3RZbFVjVVdsTFlpRUExa2oxdGZjU3c5Ui1ITUk0R1RKTWFOcnl3OVFyN2V1c25wMXdPenNIY3VrS1c0VFUxbU04d3dVVWdDNFZNZ1JXSzNPZXM1ZnZfcHpPU293b3M5RTYyVmR1M1VFZ1FFUGdB?oc=5",
-    "domain": "Greater Kashmir",
-    "seendate": "Sat, 26 Dec 2026 02:49:41 GMT",
-    "source": "google_news",
-    "sentiment": 0.0,
-    "date": "2026-12-26",
-    "districts": [
-      "Ramban"
-    ],
-    "keywords": [],
-    "source_count": 1,
-    "also_reported_by": []
-  },
-  {
     "title": "Good Governance Week 2026 : Prashasan Gaon Ki Ore campaign culminates in Ramban",
     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOWWFSb1hDczZLWTRHbUdfSHJxYlAydDRHcVN6cnh6dG5sX1hKNnF1RFo3VnpzMWVtX3N2a05NNE5FVVJKYVI4VGhILXVQQ3d1cmlVemF0NW5sQ1p3dG81bEtSVEl6N1pMbkJlTFR3V2dBNmFxTndPY0RPM0l2WElBTUpxYUg1bDBwQnZCdmc4ZFp4alozLUs2M3JncmxYc280MkdQcXppVlZ4ZVI1N0xHeE4td3VFeThYd1hweDg1aG1vakoySGNVR2VEOHhyRXBnUG9FOGNCWmx4SUU?oc=5",
     "domain": "Rising Kashmir",
@@ -3993,6 +4460,21 @@
     "also_reported_by": []
   },
   {
+    "title": "Ramban class 10 results throw up sharp contrasts",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZXZIYTNYSlR0UHV4N01GdkNJRjRER1JEcDI0OTlQLWpZcEJ5QTVIOFllbjMyNTB6aENBWmg5dVFUc0tFMU9fdTg2cm9uRDFFVDM1ME1ZMlFpSkNJVU9ickU1R3k2b0Q5WFdKU0xDSmRDQ3JreWtIR3lwNHV6MkZYWHlFOHY3Vmhqcl83VmZ3Q2wzbDBLV2VQTGZFMzXSAaIBQVVfeXFMT0pNTXNIOFZpSlNmc1h2LXVnNVVER3ZtUWdBM21xOEs4VlZwS1hxdE5kazdhT3RZbFVjVVdsTFlpRUExa2oxdGZjU3c5Ui1ITUk0R1RKTWFOcnl3OVFyN2V1c25wMXdPenNIY3VrS1c0VFUxbU04d3dVVWdDNFZNZ1JXSzNPZXM1ZnZfcHpPU293b3M5RTYyVmR1M1VFZ1FFUGdB?oc=5",
+    "domain": "Greater Kashmir",
+    "seendate": "Sat, 26 Dec 2026 02:49:41 GMT",
+    "source": "google_news",
+    "sentiment": 0.0,
+    "date": "2026-12-26",
+    "districts": [
+      "Ramban"
+    ],
+    "keywords": [],
+    "source_count": 1,
+    "also_reported_by": []
+  },
+  {
     "title": "Landslides, Shooting Stones Disrupt NH-44 as Heavy Rain Batters Ramban",
     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNV0hwQnJKTHZYUUg3b2tDbDg3U19KYkF0R094bEhDNE5nLWQ5Q3R2VkkxTUhtYVJiOHg3VXVLTVYwR2tFLW5neU5WQndHLTd1VldSR3JhcFd5bHQ5bjJpdm5vOHR4Z0dORzhkVDVrcmwtVjFwVDVYY2dPMWprUjZHNVdBb3luSTZqYWpRZ3hFRk50SDlVTl81YWlkMnEwLVFIZTIw?oc=5",
     "domain": "Jammu Links News",
@@ -4007,6 +4489,45 @@
       "Landslides",
       "Shooting Stones Disrupt NH",
       "Heavy Rain Batters Ramban"
+    ],
+    "source_count": 1,
+    "also_reported_by": []
+  },
+  {
+    "title": "Heavy Rains Trigger Landslides and Snowfall Across Jammu and Kashmir",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbkNwV0xLS2R6WDgzMUNFSFlnRVZoZEpzZ0xHZWZfMHV1bjJVd3pRVWxLdVFUY1lNSlAzMFpWelNhVEJtdk50c3o4QnlqSG5NSldRU0pQdDZRQTRBN29qbXpNMW5TVmkxVXRncWF1cXVCTUJRV2lVUHN0UHF0a1NTZTdCeGJ3WGRaSnZpWkIzQk9ZOXBtemFYRUNsa1RwNTE5dC1fM2wtdlQtRFdGSzBqMFpIN1VUNnh2Y0FWRVhMWHFzODk0dFHSAcsBQVVfeXFMTWRuUkxCNFZkRFg2UXYwTGdpNzh5WW44RG1JeTlROEVza1BvV3NvamJrNTVIb3ZmN0hrRFFvLVVwY002Zjd4cWlzMGxqdUYzSm5jZGZWUW5hMmF0MXZNaWpna0VxeFpCYk9IY3ZjdWxfWVFKendIQnVmWl9TNVUwb212bWl1UWlQS3lYSlQ4dzVvRVhGQUxTbVI2dEszd3lKelZoRlNDQnBVWnpHSnM1X0JycmlyaGJZUV9Zczc4LTg3ZXIxbHEyTVBzSlk?oc=5",
+    "domain": "Asianet Newsable",
+    "seendate": "Sat, 26 Dec 2026 20:00:03 GMT",
+    "source": "google_news",
+    "sentiment": 0.0,
+    "date": "2026-12-26",
+    "districts": [
+      "Jammu"
+    ],
+    "keywords": [
+      "Heavy Rains Trigger Landslides",
+      "Snowfall Across Jammu"
+    ],
+    "source_count": 1,
+    "also_reported_by": []
+  },
+  {
+    "title": "Massive Rock Falls On Moving Innova On Jammu-Srinagar Highway, Four Passengers Killed",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNeDRrVmZjYm9STmtpbDZzMk1qLXNfN1FObjYyUkR3Wmowb2RqazMwb092eTZoMGdmb2YtS2lPNWVUV29tYzAyOWRpMGFqeHJ4UHdDSklXcXVWQmE2Q0FjU0htUFczcjJhNDN6R2ZWejZ0aTQyUUtBbmZaUUM2RGcyX2RsQ3pjTFl3M1d1ZUFGc2JJOWF1WFR0ZlZLR19UajY0S093U0ZDaHFHNUNHMHZBQnBSdnFnLWp1a0g1ZWpNSGJneU5IalRr?oc=5",
+    "domain": "Oneindia",
+    "seendate": "Sat, 26 Dec 2026 02:57:22 GMT",
+    "source": "google_news",
+    "sentiment": -0.6369,
+    "date": "2026-12-26",
+    "districts": [
+      "Srinagar",
+      "Jammu"
+    ],
+    "keywords": [
+      "Massive Rock Falls",
+      "Moving Innova Jammu",
+      "Srinagar Highway",
+      "Four Passengers Killed"
     ],
     "source_count": 1,
     "also_reported_by": []
@@ -4045,27 +4566,6 @@
     "keywords": [
       "DC Ramban",
       "District Hospital"
-    ],
-    "source_count": 1,
-    "also_reported_by": []
-  },
-  {
-    "title": "Massive Rock Falls On Moving Innova On Jammu-Srinagar Highway, Four Passengers Killed",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNeDRrVmZjYm9STmtpbDZzMk1qLXNfN1FObjYyUkR3Wmowb2RqazMwb092eTZoMGdmb2YtS2lPNWVUV29tYzAyOWRpMGFqeHJ4UHdDSklXcXVWQmE2Q0FjU0htUFczcjJhNDN6R2ZWejZ0aTQyUUtBbmZaUUM2RGcyX2RsQ3pjTFl3M1d1ZUFGc2JJOWF1WFR0ZlZLR19UajY0S093U0ZDaHFHNUNHMHZBQnBSdnFnLWp1a0g1ZWpNSGJneU5IalRr?oc=5",
-    "domain": "Oneindia",
-    "seendate": "Sat, 26 Dec 2026 02:57:22 GMT",
-    "source": "google_news",
-    "sentiment": -0.6369,
-    "date": "2026-12-26",
-    "districts": [
-      "Srinagar",
-      "Jammu"
-    ],
-    "keywords": [
-      "Massive Rock Falls",
-      "Moving Innova Jammu",
-      "Srinagar Highway",
-      "Four Passengers Killed"
     ],
     "source_count": 1,
     "also_reported_by": []
@@ -4144,230 +4644,6 @@
     "keywords": [
       "DC Udhampur",
       "AgriStack"
-    ],
-    "source_count": 1,
-    "also_reported_by": []
-  },
-  {
-    "title": "Heavy snowfall cuts Kashmir off; traffic on NH-44, flights, trains suspended; avalanche warning issued",
-    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPS2FxWXhaa3A1eXhIeS1USV9tZUx1c1VWNVpFZVlFV2tqbWxOanVaWklwNDhQRFhGdmNuX283Z1FLODR5VlNxMlRMMWxTbExndGhtbkRaV0tycExwLUFLVmtvX3dacVhFNXpORGljUnNPLXdNMW9fNUFCbjM1dEhta1B4WlVONU5YcHI3bTZJaDBNbHV3Y3doYzJVTVhPY1NMY0F2SlBNYmRrNXRVVEliTlFpeGRJREdiVnFtWVdIRkw5Q3lfbUxMNDhR0gHOAUFVX3lxTE15d0Nyc3h1SkxZUlZxSm9Cc1AyUldEdzdEN3FLRnZJcno1V0ZHak1zOEdtNlN5LUplVkp5TVR1VmRCdldXWkFmSW92TjJOSWFRZkZzeDZTNFR0c001MU1ITlVobFNXSTViWi15UE1NV2phcUE5Rk50SGZEMENQaXV1c3A3a3BxY3RNbDE1N3F4M2xlY1dyTFRBUFpBak40TmtPSVBSTEtBb1BleEF5Wkt1VVBNdHp1NDd2UGNEM0NxdU1EY0FjOWtHMDZXcHVn?oc=5",
-    "domain": "Daily Excelsior",
-    "seendate": "Fri, 25 Dec 2026 23:00:32 GMT",
-    "source": "google_news",
-    "sentiment": -0.436,
-    "date": "2026-12-25",
-    "districts": [],
-    "keywords": [
-      "Heavy"
-    ],
-    "source_count": 2,
-    "also_reported_by": [
-      "Brighter Kashmir"
-    ]
-  },
-  {
-    "title": "Cold day conditions predicted over J&K, Ladakh, Himachal Pradesh, UP and Bihar",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTXU2UVJCX2I3eDVERjlyOF9TektiWVBPTFBSRjl6SjI4NHphU0NVNXNDWjRhZkNLZjNVZllIdEt6d3pvNHVtbEw5Sk5QeUtRRXF0b1hMRkptTHBlNXdiSUZBRXdjVF9zcUpSN1QzcDdMTmdqRERwb1BBWWdhR0R5MGNDZWJOc01CYVphZUZJcWFxazZQODBySUlUVTBDblU2UXBQcnVSTQ?oc=5",
-    "domain": "News On AIR",
-    "seendate": "Fri, 25 Dec 2026 20:32:58 GMT",
-    "source": "google_news",
-    "sentiment": 0.0,
-    "date": "2026-12-25",
-    "districts": [],
-    "keywords": [
-      "Cold",
-      "Ladakh",
-      "Himachal Pradesh",
-      "Bihar"
-    ],
-    "source_count": 1,
-    "also_reported_by": []
-  },
-  {
-    "title": "Financial distress could be behind 33.5% decline in Muslim enrolment in educational institutions in J&K: Mirwaiz",
-    "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOM1FrcllXbURWZ1ExdW5YMWxoUmF3UFAzU3NLN1R1clptRkZWZ1FWVVNuV1pMR05McWR0OW1ROE1nYnF6UFphWEVjMFNlMzRfbE8tVWF2bWxyM1RmWjAyYmxNeUJ6WW5wMnA0T2lsbkswLW04Sy1NZVppcnVKNWtLX190OVFfdHZXWnNHZ19hVGF5V19hWnVxV1ZWdFpmVjRhSmRTS1ZnU0FhbU1kSXI1QWdoNGRWNWFBLTVIb3pFdlFhMzlnT3U4SGUzN1N1UlRESE5LTnZLWWd2NUtRZlpFYmhnNGhaZThPS0tlWVpSMlRmTDN2cGtIMDgzUnIwSmpDR1dsSTBGb2ZhMFlmcU1pTlFvRdIBmgJBVV95cUxPUWwteE1rZkZDd21FSTRxNTJYZk1XZEpuZEJZQkhNSXhVenNzUU1Bcl9sakU2aUV4TS1nQjZYOHNDT05zT1R0NzdDR3U1QVlrNjRGalFDQnRhYk54RzJ0UmtZZm54U21oMTJlOGlHR2k4Z1dnT0tCYXIyTVBVSU9PYkd5d05ITndWSGsxNEdpcFNjUnByZHNwMm5ZbnFrMjMxYWEyUm9hMEdHR0RrVDJJbmxCZmNCZ1E3VTJLZ0FhcDYyNHd3alRhcE00SXlCRGhZdzNfdXp4MlpERVVCRVMxQy1LQVk5bzFBUWY0RWlseU5Ra3lBZXg3OFgxZVdRNERCdE01WFlfaGpOQTE3U2pkTjd2aG9pTGc0Y3c?oc=5",
-    "domain": "The Hindu",
-    "seendate": "Fri, 25 Dec 2026 21:50:00 GMT",
-    "source": "google_news",
-    "sentiment": -0.5267,
-    "date": "2026-12-25",
-    "districts": [],
-    "keywords": [
-      "Financial",
-      "Muslim",
-      "Mirwaiz"
-    ],
-    "source_count": 1,
-    "also_reported_by": []
-  },
-  {
-    "title": "Two Tral girls represent J&K in NSG hockey",
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0xbzhhWXZrVWFNd2lpVlhqSUI5Tnd0SWhXVzdpRS12YzhlWE9DWjQybXd0V3JYRElQNkFoNzBrbnhYOTdBZE9GZlNORWpQdnU3aGd4ZTNudmtQb3ZScmh1dFBrcnlQRkpmV243b3RwWmpLUVF4QXBuY0EzOXhLUdIBggFBVV95cUxPUVBGT2xvdm53TlV5UjZqWlJrMkxyOVBjOFBmaTE2d2M3cXVKY05RZGJvQkw3QW02QnJlY0pEc05DYW44eDF1T20xNXV1MkRJcXctcmN2Tnlnd29QOHhsQVRFb1dsQ0s5UzhaVjQzelBoWHBrMERTZkk5RnI5c3RZcXNB?oc=5",
-    "domain": "Daily Excelsior",
-    "seendate": "Fri, 25 Dec 2026 22:56:42 GMT",
-    "source": "google_news",
-    "sentiment": 0.0,
-    "date": "2026-12-25",
-    "districts": [],
-    "keywords": [
-      "Two Tral"
-    ],
-    "source_count": 1,
-    "also_reported_by": []
-  },
-  {
-    "title": "From Degrees to Dignity: Empowering J&Ks youth",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTUlaTXRLRjZrREt6eE1tWlhvWkE5OUw2ZG5nZTZpWWxZTUNlSkhHWkh6bEtSV0gzQzRhOU9POWNvMDZMLWJTMmE0OGRGenpCX1RHdWJSd1RBVlNXTWJjc3lxVk9feWl2MjhRNmVsWXB3UHFBT1BEU0psVkV3aElKYUVB0gGGAUFVX3lxTFBHVkZHYWthSEJ4NVZzMmZxRmtWTzBwejdpSW5sYXVqX3d6SE5SYVI3eEtJRExuWlRrYWRsMUwyeEJmN0lyYlJ6ODNLQ3loOWpDbURmQ1k2aExGX2pWbkVZNG1tU2JYQzYzSkxTMFJ2cU9vcndmTDkzcThicVpfLTg2d0ZNb1hB?oc=5",
-    "domain": "Daily Excelsior",
-    "seendate": "Fri, 25 Dec 2026 23:29:40 GMT",
-    "source": "google_news",
-    "sentiment": 0.4019,
-    "date": "2026-12-25",
-    "districts": [],
-    "keywords": [
-      "Degrees",
-      "Dignity",
-      "Empowering"
-    ],
-    "source_count": 1,
-    "also_reported_by": []
-  },
-  {
-    "title": "Sagar conducts extensive tour of South Kashmir areas, reviews power scenario",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNenpEdGpKRjBfcFQtVXZULWtNT045VTEwY0F0aklSN0J6Z2tXam9hZTV5QXJ2bUVvbkNxNkdFaC1ybTBrVFRaeWhoamZSQjZXXzFrX2tzTzZDOEVsRDBvU09xdWxKTGowLWY3ZnBuTXE4YXgtcVppRTF6Rzl0YXEyQXRoZ011S0dGa21tczA0d191Ulk3U3o4SGlRYVRUSDkzYnBCc20xNnpCY0HSAa8BQVVfeXFMT0hhemtkNU1YbU5ES0NxbkpVNVpDdE9CRDJyZEg1R194cUk5bXV1bk1PUjNYMGpiUk9BZjRoWEEyVGRKU1ZPMlZ5SUN3ajd6STkycEhyNXBueXJCek53SVl6djhmWldaYzhHOEZHTk1ob2ZBUU1kcWFCb2o0anlnMnNWS2FVcnNXUENVVWFhbWVReXVqbzR5cTFER29Rel9leHkxQUQ0dHlHZHd0SFEtYw?oc=5",
-    "domain": "Daily Excelsior",
-    "seendate": "Fri, 25 Dec 2026 22:59:34 GMT",
-    "source": "google_news",
-    "sentiment": 0.0,
-    "date": "2026-12-25",
-    "districts": [],
-    "keywords": [
-      "Sagar",
-      "South Kashmir"
-    ],
-    "source_count": 1,
-    "also_reported_by": []
-  },
-  {
-    "title": "J&K connectivity gets a major boost",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9qV1VSU09zbTVQMU5HU3NMQnpmdFliVGNuRm1fQUU3YnVoX1VlNXFpV1lFanJIUTdNaDBqdVh2cUY4ajZHd1NkaXJGUm5HZ2RaRHpxT0VCWFR3QkF5ZFlZMmVpaXZIc1N5Z3F3Ums4UQ?oc=5",
-    "domain": "Brighter Kashmir",
-    "seendate": "Fri, 25 Dec 2026 22:06:45 GMT",
-    "source": "google_news",
-    "sentiment": 0.3804,
-    "date": "2026-12-25",
-    "districts": [],
-    "keywords": [],
-    "source_count": 1,
-    "also_reported_by": []
-  },
-  {
-    "title": "Sakina takes stock of Pulwama hospital",
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOS1k0M3BfRXJUY3ljbmZKckdBYk12UmtVVE0wMlNNeTNmSWRxYXhxQXl3UWlSZXNhTWNoVkx1dm14TjV4TU5aWXJldVRRdVNDem81Mm0tTUwzdlIwLVRySW9ZN20tRk51QkZ2cjR1aW1UTjVqVVNybVZWOVF5N1lPZGdCWGVMdFNoamc?oc=5",
-    "domain": "Rising Kashmir",
-    "seendate": "Fri, 25 Dec 2026 19:57:37 GMT",
-    "source": "google_news",
-    "sentiment": 0.0,
-    "date": "2026-12-25",
-    "districts": [
-      "Pulwama"
-    ],
-    "keywords": [
-      "Sakina"
-    ],
-    "source_count": 1,
-    "also_reported_by": []
-  },
-  {
-    "title": "Sakeena reviews healthcare preparedness across Kashmir in view of inclement weather",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOemlCS3JZeHJYdklXcWVCRHZCbW1RdkF5RmNUYm1HOUZRTEJ2YURBeTdrdWhNX0FwbTk3WEV0bk5uV2lGUUJDMnpCalFvU2k2MjdKMWw2TmdaVUNFUnFzZUpYUmxGY09OdnI1WDM0LVBmUWIwQW40SXlzaDY1SktDR3QzZXllU0Z6VXdxRWtLaV9sTjJaMHJoa19Eay1mZk5BUWVkVV9nMXlLZG9YTnlLbklScl8wZ9IBugFBVV95cUxPYlp6Nk91ZmlqZ184WU9kMDlUQ2FBUjlIY1hCQ1FwVUdaZEZYM1hrRmd2UlF5UFM5NG9hb1d4UWFDbzZjMkxKSndkNWlyYjVBZktJQTBBU0xzeEd0Sld6WDJicFVjTC1DenprWkVVOWpaZEk0MTlKOFFKbzlNaWZjTnJ0X1FFcWZkdlZBYUN5U0w5NVNqbFAwU3JjU3AyUnJkTVEyVWZLaWtCTTVXaDB1RlJsVUJwaHRybEE?oc=5",
-    "domain": "Daily Excelsior",
-    "seendate": "Fri, 25 Dec 2026 22:45:11 GMT",
-    "source": "google_news",
-    "sentiment": 0.0,
-    "date": "2026-12-25",
-    "districts": [],
-    "keywords": [
-      "Sakeena"
-    ],
-    "source_count": 1,
-    "also_reported_by": []
-  },
-  {
-    "title": "AIIMS Jammu rolls out series of free medical checkup camps",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOb2tBM3BjcHZMdkVlYVMtbmJhdnU4d3NSRnJGRFVSVXZvMGpPaVpRamF3emhyUVFBRUVHckxsaWZxVlFULWxtdTVKZWNfeUxjcXhnbS1pcDBPRi1HcU04TzVBYWN2T2c3cXMyZGIxNmV1UDdSWHFUWUk3U2o0RTNpczZXZXp5N1RDVXVjYmtRckRDRHhW0gGYAUFVX3lxTE5iMmhtTUlzUkN0UEdTOEFnRUdOai1JaEtETHpNQ1Nib1FvdXpDVkFUM0MwZm03N2U5UnBSWVNjcFB4dGg5azA4a0dONUZYY0ZKVUlHNzZZMkVYTURiS01KT09CVUk0QVFiTE9nb0FmbUNUMl9kXzUzQ2pza21IYUwtem1heHc1ZnI2VVJzWkdQbFM3VzlsaXdE?oc=5",
-    "domain": "Daily Excelsior",
-    "seendate": "Fri, 25 Dec 2026 22:30:45 GMT",
-    "source": "google_news",
-    "sentiment": 0.5106,
-    "date": "2026-12-25",
-    "districts": [
-      "Jammu"
-    ],
-    "keywords": [
-      "AIIMS Jammu"
-    ],
-    "source_count": 1,
-    "also_reported_by": []
-  },
-  {
-    "title": "Manjit raises public issues, slams Govt over mounting hardships",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQXRGRmRvRko1X3ByRzZGand1RTlpQkhPenRkaV9QZnRoZUVScnVYejBFVUpwWXZKWlJLY0hLX1dJR2EzVW50UWdIRjVRTFFiZDM0UTVhazY4TTVKclFEQ3QzbmFpTTJtbWNDX1lwWXR4eC1rLTAySmxfb3VsSkxSTDhHRnNIUkFNeFdEaVZxT210SW9iNG9VRWJB0gGeAUFVX3lxTE9CMWtDeEhrZ2FmSms3MG1JQ0ZUNFNKMWlmeG5jSkNJTkZfYWVHR0VPaTFWa28yWUJFaTlCdFFaNXZDVGNRTVBxV3RZM0Q1Sm1sQzduWENxdWhFdmd3dUNuUXVmR2ZOQi0xekJmVTJ0Z1VxNTVGTGE3UDgxbl9pNmJwTVYwQnBhaUE5MVhVc19TSEV6ZkRXYlYtVzZKV2R3?oc=5",
-    "domain": "Daily Excelsior",
-    "seendate": "Fri, 25 Dec 2026 22:30:46 GMT",
-    "source": "google_news",
-    "sentiment": 0.0,
-    "date": "2026-12-25",
-    "districts": [],
-    "keywords": [
-      "Manjit",
-      "Govt"
-    ],
-    "source_count": 1,
-    "also_reported_by": []
-  },
-  {
-    "title": "Bodies of mother, daughter duo handed over to relatives after autopsy",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSFRTMkZzdkVYbjdqaDhJNlpYNWgxVzJTNVZRRjhXdGIxY3BGZnFSNVA5WWlOSkRuazBPUzhOVWd6c29EUUZqQmpWYU9RZUd2VjNzOFlUazhLVFExLVgxSmxMNmNTYkxxQ1dWUE5Ld1RpTW5BekFLYWFkeVpRQ19ZMW9GaFNjYWQyR1RpN2xibUlacFlQalI4RnN0eHY3T1pURnfSAaYBQVVfeXFMT3NHR2FQVzBTSjdMakVBaUxCay05YVVuMUUzQ0hiQmtIdkxlS2IwRHkybjN4WUVfbGNXSVJKNkx3czVYT3NBWl8xWjhPNlZKd2ppRUpjSm11Q3JjN2JDdEVjZ01fX0k2TXExTU9fcGkwWGFqNUJsQjhtcU1sd2tyd25ySjVhUndCWlpGNHJhcWVZUUtKOE5FYnFNWUhJX0VGMVpiNzBTdw?oc=5",
-    "domain": "Daily Excelsior",
-    "seendate": "Fri, 25 Dec 2026 22:30:04 GMT",
-    "source": "google_news",
-    "sentiment": 0.0,
-    "date": "2026-12-25",
-    "districts": [],
-    "keywords": [
-      "Bodies"
-    ],
-    "source_count": 1,
-    "also_reported_by": []
-  },
-  {
-    "title": "Christmas celebrated with religious fervor, gaiety across J&K",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMnJyTG03S3YwNFM1MC1NUlBvZl9xN2dPR1o5elNTR0ZpVXFoSkdTRURCT1V3eldsTG9aQ2tkbkpETVQ4WlF0RFQ3LUtXOWVUdFkyZEFKbUIzakJiMENOMjI4WGgxajQ0RzFRX3lFQ1NxZ3hWV2Zidkhpc1c3bklQTXhJbUtScmhVdGpLMnFjNEQ0SUdqUEHSAZoBQVVfeXFMTmF6TXhXMWx1TmVWbnRSMkJra3JWdExJOHFVWXdUTTdTMDBFWkI5NGo2cjVpZ2dSb3ZtRUlpX2hFWmFoZjVvYzdnQzZDZHNpM1gwMFhyWkN1ekt1YU9CVDYyR2R6ZE9rNnJMbGNpaVdBUzZXSWdQRTZCc3I3ZzRTbFY4VlhjMkdmcGU1VmZ6Sm1US2ZSUnJ5eWVFZw?oc=5",
-    "domain": "Daily Excelsior",
-    "seendate": "Fri, 25 Dec 2026 22:55:25 GMT",
-    "source": "google_news",
-    "sentiment": 0.5719,
-    "date": "2026-12-25",
-    "districts": [],
-    "keywords": [
-      "Christmas"
-    ],
-    "source_count": 1,
-    "also_reported_by": []
-  },
-  {
-    "title": "Free medical camp organized at Suchani",
-    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ZNmt3Rm1Gb2xJSGlIQW5KSjNOUkFFNXVqZkFHQm5oWjVxZzRIVzQ1MW1KR1hnU2hkRXFLdTExS253akZoRDgzdXQ5RjhqbHF5eDBNTU9xczBsdE83N3IycTRyQk1teG1YazYzYmc2dzBzY3l5M1dKNThn0gF-QVVfeXFMT2oxY0p3bXZVQ3R3Vmg0dXFfejAtT0FRWXNET3lkdjg3ek8tTHZvbTNtRGhRVlRGOUV6aFpybnRjSnAwT3hjeXJzV2xVbGpsQVNmTnBWbmVObDJtUE1ERkJUOHNvTmpmZkZiWHVEWnd3V2RuYS1pZGMwV1hkcWFR?oc=5",
-    "domain": "Daily Excelsior",
-    "seendate": "Fri, 25 Dec 2026 22:30:45 GMT",
-    "source": "google_news",
-    "sentiment": 0.5106,
-    "date": "2026-12-25",
-    "districts": [],
-    "keywords": [
-      "Free",
-      "Suchani"
     ],
     "source_count": 1,
     "also_reported_by": []
