@@ -1,438 +1,440 @@
 {
-  "generated_at": "2026-12-28T04:35:56.956651+00:00",
+  "generated_at": "2026-12-28T18:29:04.101657+00:00",
   "date": "2026-12-28",
   "region": "Jammu & Kashmir",
   "area_label": "district",
   "collection_window": "6hours",
   "overall_mood": {
-    "score": -0.052,
+    "score": -0.026,
     "label": "mixed / neutral",
-    "positive_pct": 29.3,
-    "neutral_pct": 32.9,
-    "negative_pct": 37.8,
-    "sample_size": 304
+    "positive_pct": 34.9,
+    "neutral_pct": 30.6,
+    "negative_pct": 34.5,
+    "sample_size": 278
   },
   "india_tone": null,
   "top_keywords": [
     {
-      "term": "Ladakh",
-      "mentions": 9,
-      "sentiment": -0.136
+      "term": "Jammu Kashmir",
+      "mentions": 10,
+      "sentiment": -0.041
     },
     {
-      "term": "December",
-      "mentions": 7,
-      "sentiment": 0.161
+      "term": "Snow",
+      "mentions": 6,
+      "sentiment": -0.047
+    },
+    {
+      "term": "Centre",
+      "mentions": 6,
+      "sentiment": -0.004
+    },
+    {
+      "term": "Days",
+      "mentions": 6,
+      "sentiment": -0.039
+    },
+    {
+      "term": "Ladakh",
+      "mentions": 5,
+      "sentiment": -0.164
     },
     {
       "term": "India",
-      "mentions": 7,
-      "sentiment": 0.078
+      "mentions": 5,
+      "sentiment": -0.023
     },
     {
-      "term": "Heavy Snowfall",
-      "mentions": 7,
-      "sentiment": 0.011
-    },
-    {
-      "term": "Rain",
-      "mentions": 6,
-      "sentiment": -0.105
-    },
-    {
-      "term": "Year",
-      "mentions": 6,
-      "sentiment": -0.048
+      "term": "Sonamarg",
+      "mentions": 5,
+      "sentiment": 0.211
     },
     {
       "term": "Videos",
       "mentions": 5,
-      "sentiment": -0.241
-    },
-    {
-      "term": "Snowfall",
-      "mentions": 5,
-      "sentiment": -0.12
-    },
-    {
-      "term": "Video",
-      "mentions": 5,
-      "sentiment": 0.023
-    },
-    {
-      "term": "Snow",
-      "mentions": 4,
-      "sentiment": -0.146
-    },
-    {
-      "term": "Flights",
-      "mentions": 4,
-      "sentiment": -0.256
-    },
-    {
-      "term": "Srinagar Airport",
-      "mentions": 4,
-      "sentiment": 0.019
-    },
-    {
-      "term": "Ashwini Vaishnaw",
-      "mentions": 3,
-      "sentiment": 0.216
-    },
-    {
-      "term": "Inclement Weather",
-      "mentions": 3,
-      "sentiment": -0.012
+      "sentiment": 0.002
     },
     {
       "term": "Katra",
-      "mentions": 3,
-      "sentiment": 0.156
+      "mentions": 5,
+      "sentiment": 0.169
+    },
+    {
+      "term": "Flights",
+      "mentions": 5,
+      "sentiment": -0.341
+    },
+    {
+      "term": "Gallery",
+      "mentions": 5,
+      "sentiment": 0.029
+    },
+    {
+      "term": "Per Cent",
+      "mentions": 4,
+      "sentiment": -0.166
+    },
+    {
+      "term": "January",
+      "mentions": 4,
+      "sentiment": 0.38
     },
     {
       "term": "Police",
-      "mentions": 3,
-      "sentiment": -0.009
+      "mentions": 4,
+      "sentiment": -0.213
     },
     {
-      "term": "Dead",
-      "mentions": 3,
-      "sentiment": -0.779
+      "term": "Weather",
+      "mentions": 4,
+      "sentiment": -0.032
     },
     {
-      "term": "Watch",
-      "mentions": 3,
-      "sentiment": -0.034
+      "term": "Avalanche",
+      "mentions": 4,
+      "sentiment": 0.037
     },
     {
-      "term": "Sunday",
-      "mentions": 3,
-      "sentiment": -0.147
+      "term": "District",
+      "mentions": 4,
+      "sentiment": 0.206
     },
     {
-      "term": "Five",
+      "term": "Rain",
       "mentions": 3,
-      "sentiment": -0.073
+      "sentiment": -0.183
+    },
+    {
+      "term": "LG Sinha",
+      "mentions": 3,
+      "sentiment": 0.187
+    },
+    {
+      "term": "Vaishnaw",
+      "mentions": 3,
+      "sentiment": 0.402
     }
   ],
   "emerging": [
     {
-      "term": "Srinagar Airport",
-      "mentions_now": 4,
-      "baseline_avg": 1.2,
-      "zscore": 7.0,
-      "reason": "spike"
-    },
-    {
-      "term": "Rain",
+      "term": "Days",
       "mentions_now": 6,
-      "baseline_avg": 2,
-      "zscore": 4.32,
+      "baseline_avg": 1.5,
+      "zscore": 9.0,
       "reason": "spike"
     },
     {
-      "term": "Sunday",
-      "mentions_now": 3,
-      "baseline_avg": 1.6,
-      "zscore": 2.86,
-      "reason": "spike"
-    },
-    {
-      "term": "India",
-      "mentions_now": 7,
-      "baseline_avg": 2.38,
-      "zscore": 2.66,
-      "reason": "spike"
-    },
-    {
-      "term": "Videos",
+      "term": "Gallery",
       "mentions_now": 5,
-      "baseline_avg": 2,
-      "zscore": 2.6,
+      "baseline_avg": 1.4,
+      "zscore": 7.35,
       "reason": "spike"
     },
     {
-      "term": "Five",
+      "term": "Weather",
+      "mentions_now": 4,
+      "baseline_avg": 1.33,
+      "zscore": 5.66,
+      "reason": "spike"
+    },
+    {
+      "term": "LG Sinha",
       "mentions_now": 3,
-      "baseline_avg": 1.42,
-      "zscore": 2.47,
+      "baseline_avg": 1.17,
+      "zscore": 4.92,
       "reason": "spike"
     },
     {
-      "term": "Heavy Snowfall",
-      "mentions_now": 7,
-      "baseline_avg": 2.85,
-      "zscore": 2.12,
+      "term": "Vaishnaw",
+      "mentions_now": 3,
+      "baseline_avg": 1,
+      "zscore": 4.0,
       "reason": "spike"
     },
     {
-      "term": "Year",
+      "term": "District",
+      "mentions_now": 4,
+      "baseline_avg": 1.75,
+      "zscore": 3.4,
+      "reason": "spike"
+    },
+    {
+      "term": "Katra",
+      "mentions_now": 5,
+      "baseline_avg": 2.86,
+      "zscore": 2.57,
+      "reason": "spike"
+    },
+    {
+      "term": "Sonamarg",
+      "mentions_now": 5,
+      "baseline_avg": 2.18,
+      "zscore": 2.36,
+      "reason": "spike"
+    },
+    {
+      "term": "Police",
+      "mentions_now": 4,
+      "baseline_avg": 1.93,
+      "zscore": 2.16,
+      "reason": "spike"
+    },
+    {
+      "term": "Flights",
+      "mentions_now": 5,
+      "baseline_avg": 2.5,
+      "zscore": 1.89,
+      "reason": "spike"
+    },
+    {
+      "term": "Snow",
       "mentions_now": 6,
-      "baseline_avg": 2.75,
-      "zscore": 1.98,
+      "baseline_avg": 2.77,
+      "zscore": 1.88,
       "reason": "spike"
     }
   ],
   "areas": {
     "Anantnag": {
-      "mentions": 5,
-      "sentiment": 0.0,
+      "mentions": 6,
+      "sentiment": 0.063,
       "top_terms": [
         "DC Anantnag",
-        "Rain",
-        "Waterlogging",
-        "Late",
-        "Night"
+        "Altaf Wani",
+        "Gold Rate Today",
+        "Priority",
+        "Snowfall Disrupts Normal Life"
       ]
     },
     "Bandipora": {
-      "mentions": 9,
-      "sentiment": -0.202,
+      "mentions": 7,
+      "sentiment": 0.003,
       "top_terms": [
-        "DC Bandipora",
-        "Newly",
-        "Bandipora Police Evacuate Three",
-        "Pregnant Women",
-        "Rescue Two Injured"
+        "Sumbal Bridge",
+        "Bandipora Police Assist Commuters",
+        "Help Clear Roads",
+        "Heavy Snowfall",
+        "Sumbal Bridge Shut"
       ]
     },
     "Baramulla": {
-      "mentions": 12,
-      "sentiment": -0.216,
+      "mentions": 7,
+      "sentiment": -0.287,
       "top_terms": [
-        "DC Hamid",
-        "Intervention Leads",
-        "Rescheduling",
-        "CSIR",
-        "UGC NET Exam"
+        "CSIR UGC NET",
+        "Heavy Snowfall",
+        "Wagoora Administration Speeds Up",
+        "Restoration",
+        "Roads"
       ]
     },
     "Budgam": {
       "mentions": 3,
-      "sentiment": 0.0,
+      "sentiment": 0.204,
       "top_terms": [
-        "Budgam SHOs",
-        "Sangaldan Train Extended",
-        "Katra Heavy Passenger",
-        "Rush",
-        "DC Budgam"
+        "DC Budgam",
+        "NABARD",
+        "RIDF Projects",
+        "Nowgam Railway Station",
+        "Reviews Operations"
       ]
     },
     "Ganderbal": {
-      "mentions": 3,
-      "sentiment": 0.083,
+      "mentions": 7,
+      "sentiment": 0.15,
       "top_terms": [
-        "Snow Clearance Operations",
-        "Connectivity",
-        "Key Areas",
-        "Govt",
-        "Assistant Professor"
+        "Govt Launches Time",
+        "Bound Probe GCOPE",
+        "Ganderbal Hall Collapse",
+        "Sumbal Bridge Shut",
+        "Safety Concerns"
       ]
     },
     "Kulgam": {
       "mentions": 2,
-      "sentiment": 0.375,
+      "sentiment": -0.054,
       "top_terms": [
-        "SDRF",
-        "KulgamFlood",
-        "JammuKashmir",
-        "FloodAlert",
-        "RescueOperation"
+        "District Admin Kulgam",
+        "Avalanche",
+        "Pahalgam"
       ]
     },
     "Kupwara": {
-      "mentions": 8,
-      "sentiment": 0.138,
+      "mentions": 7,
+      "sentiment": -0.46,
       "top_terms": [
-        "DC Kupwara",
-        "Snowfall",
-        "North Kashmir Bears Brunt",
-        "Power Outages",
-        "Kupwara Feeders Down"
+        "Soldiers Killed Avalanche",
+        "Hits Army Post",
+        "Three Soldiers",
+        "Bodies Recovered Avalanche",
+        "Search Underway"
       ]
     },
     "Pulwama": {
-      "mentions": 2,
-      "sentiment": 0.125,
+      "mentions": 1,
+      "sentiment": 0.25,
       "top_terms": [
-        "Sakeena Itoo",
-        "Altaf Wani",
         "Mega Stakeholder Consultation",
         "District Vision Document",
-        "Five"
+        "Five",
+        "Year Perspective Plan"
       ]
     },
     "Shopian": {
-      "mentions": 5,
-      "sentiment": -0.133,
+      "mentions": 4,
+      "sentiment": -0.139,
       "top_terms": [
-        "DC Shopian",
-        "Newborn",
+        "Pahalgam",
+        "Rock",
+        "MC Shopian",
         "Sakeena Itoo",
-        "Altaf Wani",
-        "Power"
+        "Altaf Ahmad Wani"
       ]
     },
     "Srinagar": {
-      "mentions": 36,
-      "sentiment": -0.088,
+      "mentions": 35,
+      "sentiment": 0.157,
       "top_terms": [
-        "Srinagar Airport",
-        "Video",
+        "Days",
+        "Videos",
         "Snow",
-        "Srinagar National Highway",
-        "Videos"
+        "Srinagar Airport",
+        "Srinagar Bypass"
       ]
     },
     "Doda": {
-      "mentions": 4,
-      "sentiment": 0.107,
+      "mentions": 3,
+      "sentiment": 0.183,
       "top_terms": [
-        "Mild Earthquake Hits",
-        "Ks Doda",
-        "No Damage Reported",
-        "DODA POLICE EXTENDS TIMELY",
-        "ASSISTANCE TO STRANDED COMMUTERS"
+        "Doda Landslides Trap Vehicles",
+        "Tourists Rescued Stranded",
+        "Cars",
+        "Jammu Kashmir Snowfall",
+        "Bhlessa"
       ]
     },
     "Jammu": {
-      "mentions": 62,
-      "sentiment": -0.018,
+      "mentions": 72,
+      "sentiment": -0.045,
       "top_terms": [
-        "December",
-        "India",
+        "Jammu Kashmir",
+        "Centre",
         "Ladakh",
-        "Videos",
-        "Jammu Tawi"
+        "Snow",
+        "Per Cent"
       ]
     },
     "Kathua": {
       "mentions": 6,
-      "sentiment": -0.296,
+      "sentiment": -0.188,
       "top_terms": [
-        "Tragedy",
-        "Nine",
-        "Year",
-        "Old Boy Loses Life",
-        "Lightning Strike"
+        "Lightning",
+        "Bilawar",
+        "Hindustan Times",
+        "Azizpur",
+        "Bhaderwah"
       ]
     },
     "Kishtwar": {
-      "mentions": 7,
-      "sentiment": -0.151,
+      "mentions": 3,
+      "sentiment": -0.31,
       "top_terms": [
-        "Ladakh",
-        "India",
-        "Sunday",
-        "Police",
-        "Moderate"
+        "Airtel",
+        "Evacuated",
+        "Avalanche",
+        "Threatened Kishtwar Village",
+        "Tourists Rescued"
       ]
     },
     "Poonch": {
-      "mentions": 4,
-      "sentiment": 0.35,
+      "mentions": 2,
+      "sentiment": 0.148,
       "top_terms": [
         "DDC Poonch",
-        "Four Army",
-        "Helicopter",
         "Five",
         "Year Development Plan"
       ]
     },
     "Rajouri": {
-      "mentions": 4,
-      "sentiment": -0.266,
+      "mentions": 5,
+      "sentiment": -0.178,
       "top_terms": [
-        "Terror",
-        "DDC Rajouri",
-        "Androlla Bridge",
-        "Renovation",
-        "Emergency Ward"
+        "DC Rajouri",
+        "Four Injured Eco",
+        "WagonR Collide Rajouri",
+        "Tributes",
+        "DySP Ghanshyam Khajuria"
       ]
     },
     "Ramban": {
-      "mentions": 5,
-      "sentiment": -0.087,
+      "mentions": 6,
+      "sentiment": 0.161,
       "top_terms": [
-        "Jammu Kashmir",
-        "Heavy Rain Triggers Landslide",
-        "Houses Damaged Ramban",
-        "Police",
-        "NHAI Facilitate Movement"
+        "Videos",
+        "Srinagar NH",
+        "Fresh Snowfall Blankets Higher",
+        "Reaches Ramban",
+        "Jammu Kashmir"
       ]
     },
     "Reasi": {
-      "mentions": 4,
-      "sentiment": 0.062,
+      "mentions": 1,
+      "sentiment": 0.402,
       "top_terms": [
-        "Watch",
-        "Salal Dam Opens Gates",
-        "Following Heavy Rainfall",
-        "Catchment Area",
-        "Videos"
+        "District",
+        "Delhi"
       ]
     },
     "Samba": {
-      "mentions": 3,
+      "mentions": 4,
       "sentiment": 0.0,
       "top_terms": [
-        "District"
+        "DC Samba",
+        "District",
+        "Level NCORD",
+        "Purmandal",
+        "People Shop Woollen"
       ]
     },
     "Udhampur": {
-      "mentions": 4,
-      "sentiment": -0.127,
+      "mentions": 5,
+      "sentiment": 0.065,
       "top_terms": [
-        "Highway Remains Closed Due",
-        "Landslides",
-        "Udhampur Police Rescue",
-        "Stranded Travellers",
-        "Including Newborn"
+        "Baramulla Rail Link",
+        "USBRL",
+        "Srinagar Highway Remains Closed",
+        "ADDC Udhampur",
+        "PMAY"
       ]
     }
   },
   "sources_used": [
+    "gdelt",
     "google_news"
   ],
   "source_breakdown": [
     {
+      "domain": "Kashmir Life",
+      "count": 47
+    },
+    {
       "domain": "Daily Excelsior",
-      "count": 35
+      "count": 23
     },
     {
       "domain": "Greater Kashmir",
-      "count": 21
-    },
-    {
-      "domain": "Kashmir Life",
-      "count": 18
-    },
-    {
-      "domain": "Rising Kashmir",
-      "count": 18
+      "count": 15
     },
     {
       "domain": "Jammu Links News",
-      "count": 10
+      "count": 15
     },
     {
-      "domain": "5 Dariya News",
-      "count": 10
-    },
-    {
-      "domain": "NDTV",
+      "domain": "Rising Kashmir",
       "count": 9
     },
     {
-      "domain": "Hindustan Times",
-      "count": 8
-    },
-    {
-      "domain": "Kashmir Observer",
-      "count": 8
-    },
-    {
-      "domain": "AIMA Media",
+      "domain": "The Hindu",
       "count": 7
     },
     {
@@ -440,45 +442,61 @@
       "count": 7
     },
     {
-      "domain": "Kashmir Convener",
+      "domain": "The Global Kashmir",
       "count": 6
-    },
-    {
-      "domain": "Brighter Kashmir",
-      "count": 6
-    },
-    {
-      "domain": "News On AIR",
-      "count": 5
-    },
-    {
-      "domain": "The Times of India",
-      "count": 5
-    },
-    {
-      "domain": "Hindusthan Samachar English",
-      "count": 5
-    },
-    {
-      "domain": "Kashmir Indepth",
-      "count": 5
     },
     {
       "domain": "Kashmir News Observer",
+      "count": 6
+    },
+    {
+      "domain": "5 Dariya News",
+      "count": 6
+    },
+    {
+      "domain": "Hindustan Times",
       "count": 5
     },
     {
-      "domain": "The Hindu",
+      "domain": "Kashmir Observer",
+      "count": 5
+    },
+    {
+      "domain": "Social News XYZ",
+      "count": 5
+    },
+    {
+      "domain": "NDTV",
       "count": 4
     },
     {
-      "domain": "The Kashmir Images Newspaper",
+      "domain": "ETV Bharat",
       "count": 4
+    },
+    {
+      "domain": "Kashmir Convener",
+      "count": 4
+    },
+    {
+      "domain": "India Today",
+      "count": 3
+    },
+    {
+      "domain": "News On AIR",
+      "count": 3
+    },
+    {
+      "domain": "Rediff.com",
+      "count": 3
+    },
+    {
+      "domain": "Kashmir Indepth",
+      "count": 3
     }
   ],
   "run_stats": {
-    "articles_fetched": 304,
-    "raw_articles_before_dedup": 464,
+    "articles_fetched": 278,
+    "raw_articles_before_dedup": 445,
     "errors": []
   },
   "methodology_note": "Article tone (not necessarily public mood) is scored automatically from headlines using a lexicon-based model tuned for this region's news idiom. District-level figures depend on district names appearing in coverage and are best-effort, not exhaustive. Near-duplicate coverage of the same story (many outlets running one wire story near-verbatim) is merged into a single entry before mood/mention figures are computed, so one heavily republished story doesn't count as if that many separate things happened - the Search/By-area drilldowns note how many outlets carried a merged story. A headline reporting security forces killing/eliminating terrorists or militants is scored as a successful operation (neutral-to-positive), not automatically negative just because those words appear - unless the same headline also reports a security-personnel or civilian casualty, which stays negative. Sources: GDELT + Google News (always-on, no key needed), Reddit (best-effort, may be unavailable), YouTube (only if a free API key is configured). X/Twitter and Instagram/Facebook are not included - neither offers a free public search API as of 2026."
