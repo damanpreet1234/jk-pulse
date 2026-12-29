@@ -1,312 +1,309 @@
 {
-  "generated_at": "2026-12-29T02:45:40.314655+00:00",
+  "generated_at": "2026-12-29T11:59:42.800526+00:00",
   "date": "2026-12-29",
   "region": "Pakistan",
   "area_label": "province",
   "collection_window": "6hours",
   "overall_mood": {
-    "score": -0.076,
+    "score": -0.071,
     "label": "mixed / neutral",
-    "positive_pct": 22.8,
-    "neutral_pct": 43.9,
-    "negative_pct": 33.3,
-    "sample_size": 360
+    "positive_pct": 26.3,
+    "neutral_pct": 39.3,
+    "negative_pct": 34.3,
+    "sample_size": 338
   },
   "india_tone": {
-    "score": -0.231,
+    "score": -0.227,
     "label": "negative",
-    "positive_pct": 20.0,
-    "neutral_pct": 20.0,
-    "negative_pct": 60.0,
-    "sample_size": 20
+    "positive_pct": 26.7,
+    "neutral_pct": 26.7,
+    "negative_pct": 46.7,
+    "sample_size": 15
   },
   "top_keywords": [
     {
-      "term": "India",
+      "term": "December",
       "mentions": 6,
-      "sentiment": -0.271
-    },
-    {
-      "term": "China",
-      "mentions": 4,
-      "sentiment": 0.178
+      "sentiment": 0.0
     },
     {
       "term": "Gilgit",
-      "mentions": 4,
-      "sentiment": -0.138
-    },
-    {
-      "term": "Bangladesh",
-      "mentions": 3,
-      "sentiment": 0.181
-    },
-    {
-      "term": "Karachi",
-      "mentions": 3,
-      "sentiment": -0.147
-    },
-    {
-      "term": "Kohat",
-      "mentions": 3,
-      "sentiment": -0.82
-    },
-    {
-      "term": "Dhaka",
-      "mentions": 3,
-      "sentiment": 0.225
+      "mentions": 5,
+      "sentiment": 0.007
     },
     {
       "term": "Baltistan",
-      "mentions": 3,
-      "sentiment": -0.149
+      "mentions": 5,
+      "sentiment": 0.007
     },
     {
-      "term": "January",
-      "mentions": 3,
-      "sentiment": 0.113
+      "term": "Pakistani",
+      "mentions": 5,
+      "sentiment": -0.185
     },
     {
       "term": "Bilawal",
-      "mentions": 3,
-      "sentiment": -0.101
+      "mentions": 5,
+      "sentiment": -0.039
     },
     {
-      "term": "Bilawal Bhutto",
-      "mentions": 3,
-      "sentiment": -0.311
+      "term": "Karachi",
+      "mentions": 4,
+      "sentiment": 0.205
     },
     {
-      "term": "Sindh Games",
+      "term": "Al Jazeera",
+      "mentions": 4,
+      "sentiment": 0.221
+    },
+    {
+      "term": "Taliban",
       "mentions": 3,
+      "sentiment": -0.382
+    },
+    {
+      "term": "Jinnah",
+      "mentions": 3,
+      "sentiment": 0.204
+    },
+    {
+      "term": "Iran",
+      "mentions": 3,
+      "sentiment": -0.24
+    },
+    {
+      "term": "Gold",
+      "mentions": 3,
+      "sentiment": -0.165
+    },
+    {
+      "term": "China",
+      "mentions": 3,
+      "sentiment": 0.097
+    },
+    {
+      "term": "Afghanistan",
+      "mentions": 3,
+      "sentiment": 0.338
+    },
+    {
+      "term": "Provinces",
+      "mentions": 3,
+      "sentiment": 0.12
+    },
+    {
+      "term": "Talks",
+      "mentions": 2,
+      "sentiment": -0.318
+    },
+    {
+      "term": "India",
+      "mentions": 2,
+      "sentiment": -0.465
+    },
+    {
+      "term": "Bangladesh",
+      "mentions": 2,
+      "sentiment": 0.355
+    },
+    {
+      "term": "Cuba",
+      "mentions": 2,
+      "sentiment": -0.448
+    },
+    {
+      "term": "Final",
+      "mentions": 2,
       "sentiment": 0.0
     },
     {
-      "term": "University",
-      "mentions": 3,
-      "sentiment": -0.176
-    },
-    {
-      "term": "WATCH",
-      "mentions": 3,
-      "sentiment": -0.371
-    },
-    {
-      "term": "Kabul",
+      "term": "Five",
       "mentions": 2,
-      "sentiment": -0.042
-    },
-    {
-      "term": "Afghan FM",
-      "mentions": 2,
-      "sentiment": 0.215
-    },
-    {
-      "term": "Japan",
-      "mentions": 2,
-      "sentiment": 0.0
-    },
-    {
-      "term": "Saudi Arabia",
-      "mentions": 2,
-      "sentiment": 0.064
-    },
-    {
-      "term": "Gulf",
-      "mentions": 2,
-      "sentiment": 0.0
-    },
-    {
-      "term": "Larkana",
-      "mentions": 2,
-      "sentiment": 0.025
+      "sentiment": -0.138
     }
   ],
   "emerging": [
     {
-      "term": "Sindh Games",
+      "term": "Gold",
       "mentions_now": 3,
-      "baseline_avg": 1.25,
-      "zscore": 4.04,
+      "baseline_avg": 1.12,
+      "zscore": 5.67,
       "reason": "spike"
     },
     {
-      "term": "Bilawal Bhutto",
-      "mentions_now": 3,
-      "baseline_avg": 1.71,
-      "zscore": 2.85,
+      "term": "Pakistani",
+      "mentions_now": 5,
+      "baseline_avg": 1.92,
+      "zscore": 3.09,
       "reason": "spike"
     },
     {
-      "term": "Bangladesh",
+      "term": "Provinces",
       "mentions_now": 3,
-      "baseline_avg": 1.43,
-      "zscore": 2.16,
+      "baseline_avg": 1.56,
+      "zscore": 2.11,
       "reason": "spike"
     }
   ],
   "areas": {
     "Punjab": {
-      "mentions": 33,
-      "sentiment": -0.068,
+      "mentions": 42,
+      "sentiment": -0.075,
       "top_terms": [
+        "Year",
         "Punjab Police",
         "January",
-        "Punjab CM",
-        "Punjab PA",
-        "Statue Raja Porus"
+        "Punjab Assembly",
+        "Three"
       ]
     },
     "Sindh": {
-      "mentions": 47,
-      "sentiment": -0.052,
+      "mentions": 49,
+      "sentiment": -0.017,
       "top_terms": [
-        "Sindh Games",
-        "Ranikot Fort",
-        "Zardari",
+        "Bilawal Bhutto Zardari",
+        "Provinces",
         "Bilawal Bhutto",
-        "Sindh CM"
+        "Rural Sindh",
+        "Sindh Games"
       ]
     },
     "Khyber Pakhtunkhwa": {
-      "mentions": 5,
-      "sentiment": -0.187,
+      "mentions": 2,
+      "sentiment": -0.805,
       "top_terms": [
-        "Pakistan Arrests",
-        "Deports",
-        "Afghans",
-        "Security Forces",
-        "Istehkam"
+        "Policeman",
+        "Kohat",
+        "Thousands"
       ]
     },
     "Balochistan": {
-      "mentions": 23,
-      "sentiment": -0.321,
+      "mentions": 36,
+      "sentiment": -0.28,
       "top_terms": [
         "Kalat",
-        "Temperature",
-        "Ziarat",
-        "Imperial Trap",
-        "Severe"
+        "Cooking Oil Smuggling Fuels",
+        "Rising Prices",
+        "Tonne Supply Gap",
+        "Balochistan Slipping Away"
       ]
     },
     "Gilgit-Baltistan": {
-      "mentions": 4,
-      "sentiment": -0.138,
+      "mentions": 5,
+      "sentiment": 0.007,
       "top_terms": [
         "Gilgit",
         "Baltistan",
-        "Three",
         "Shehbaz",
-        "NHA Continues Snow"
+        "Snow Clearance",
+        "Restoration Operations Continue Across"
       ]
     },
     "Azad Kashmir": {
-      "mentions": 1,
-      "sentiment": -0.542,
+      "mentions": 2,
+      "sentiment": -0.101,
       "top_terms": []
     },
     "Islamabad": {
-      "mentions": 20,
-      "sentiment": 0.001,
+      "mentions": 22,
+      "sentiment": 0.038,
       "top_terms": [
-        "Rawalpindi",
-        "Islamabad Expressway Road",
-        "ICCI",
-        "SIFC",
-        "Islamabad Model SEZ"
+        "Islamabad United",
+        "Islamabad CTD",
+        "Islamabad Police Rescue Three",
+        "Missing Girls",
+        "Arrest Suspects"
       ]
     }
   },
   "sources_used": [
-    "gdelt",
     "google_news"
   ],
   "source_breakdown": [
     {
       "domain": "UrduPoint",
-      "count": 35
-    },
-    {
-      "domain": "Business Recorder",
-      "count": 34
-    },
-    {
-      "domain": "Times of Islamabad",
       "count": 33
     },
     {
       "domain": "Dawn",
-      "count": 15
-    },
-    {
-      "domain": "The Express Tribune",
-      "count": 15
+      "count": 20
     },
     {
       "domain": "Balochistan Pulse",
-      "count": 14
+      "count": 20
     },
     {
-      "domain": "| Associated Press Of Pakistan",
-      "count": 12
+      "domain": "Times of Islamabad",
+      "count": 18
     },
     {
       "domain": "Arab News PK",
+      "count": 15
+    },
+    {
+      "domain": "Aaj English TV",
+      "count": 14
+    },
+    {
+      "domain": "The Express Tribune",
+      "count": 13
+    },
+    {
+      "domain": "Business Recorder",
       "count": 11
     },
     {
-      "domain": "The News Pakistan",
+      "domain": "Independent News Pakistan",
       "count": 9
     },
     {
-      "domain": "The Nation (Pakistan )",
+      "domain": "Daily Independent",
       "count": 8
-    },
-    {
-      "domain": "jang.com.pk",
-      "count": 7
     },
     {
       "domain": "Pakistan Observer",
       "count": 7
     },
     {
-      "domain": "Daily Independent",
+      "domain": "ARYnews.tv",
       "count": 7
     },
     {
-      "domain": "Pakistan Today",
+      "domain": "Bloom Pakistan",
       "count": 6
     },
     {
+      "domain": "| Associated Press Of Pakistan",
+      "count": 5
+    },
+    {
+      "domain": "Minute Mirror",
+      "count": 5
+    },
+    {
+      "domain": "24 News HD",
+      "count": 5
+    },
+    {
+      "domain": "ProPakistani",
+      "count": 5
+    },
+    {
+      "domain": "The News Pakistan",
+      "count": 5
+    },
+    {
+      "domain": "Dialogue Pakistan",
+      "count": 4
+    },
+    {
       "domain": "Dunya News",
-      "count": 5
-    },
-    {
-      "domain": "The Friday Times",
-      "count": 5
-    },
-    {
-      "domain": "javedch.com",
-      "count": 4
-    },
-    {
-      "domain": "tribune.com.pk",
-      "count": 4
-    },
-    {
-      "domain": "Aaj English TV",
-      "count": 4
-    },
-    {
-      "domain": "ARYnews.tv",
       "count": 4
     }
   ],
   "run_stats": {
-    "articles_fetched": 360,
-    "raw_articles_before_dedup": 497,
+    "articles_fetched": 338,
+    "raw_articles_before_dedup": 438,
     "errors": []
   },
   "methodology_note": "Article tone (not necessarily public mood) is scored automatically from headlines using a lexicon-based model tuned for this region's news idiom. Province-level figures depend on province names appearing in coverage and are best-effort, not exhaustive. Near-duplicate coverage of the same story (many outlets running one wire story near-verbatim) is merged into a single entry before mood/mention figures are computed, so one heavily republished story doesn't count as if that many separate things happened - the Search/By-area drilldowns note how many outlets carried a merged story. A headline reporting security forces killing/eliminating terrorists or militants is scored as a successful operation (neutral-to-positive), not automatically negative just because those words appear - unless the same headline also reports a security-personnel or civilian casualty, which stays negative. Sources: GDELT + Google News (always-on, no key needed), Reddit (best-effort, may be unavailable), YouTube (only if a free API key is configured). X/Twitter and Instagram/Facebook are not included - neither offers a free public search API as of 2026. Coverage is restricted to Pakistani-based outlets (GDELT sourcecountry filter + Google News' Pakistan edition), so this reflects what is circulating in Pakistani media specifically. \"Tone toward India\" is a separate score computed only from the subset of that coverage which mentions India/Modi/New Delhi/Kashmir - it is not the same number as the region's general tone."
