@@ -1,83 +1,68 @@
 {
-  "generated_at": "2026-12-31T19:28:00.815670+00:00",
-  "date": "2026-12-31",
+  "generated_at": "2027-01-01T01:10:09.753659+00:00",
+  "date": "2027-01-01",
   "region": "Jammu & Kashmir",
   "area_label": "district",
   "collection_window": "6hours",
   "overall_mood": {
-    "score": -0.115,
-    "label": "negative",
-    "positive_pct": 26.4,
-    "neutral_pct": 32.1,
-    "negative_pct": 41.6,
-    "sample_size": 296
+    "score": -0.092,
+    "label": "mixed / neutral",
+    "positive_pct": 28.2,
+    "neutral_pct": 33.5,
+    "negative_pct": 38.3,
+    "sample_size": 316
   },
   "india_tone": null,
   "top_keywords": [
     {
       "term": "Gurez",
-      "mentions": 21,
-      "sentiment": -0.374
-    },
-    {
-      "term": "Centre",
-      "mentions": 7,
-      "sentiment": 0.039
-    },
-    {
-      "term": "Avalanche",
-      "mentions": 6,
-      "sentiment": -0.746
+      "mentions": 13,
+      "sentiment": -0.605
     },
     {
       "term": "Year",
+      "mentions": 7,
+      "sentiment": -0.119
+    },
+    {
+      "term": "Avalanche",
+      "mentions": 7,
+      "sentiment": -0.673
+    },
+    {
+      "term": "Centre",
       "mentions": 6,
-      "sentiment": 0.036
+      "sentiment": -0.078
     },
     {
       "term": "Gurez Avalanche",
-      "mentions": 6,
-      "sentiment": -0.606
-    },
-    {
-      "term": "Ladakh",
       "mentions": 5,
-      "sentiment": -0.353
+      "sentiment": -0.453
     },
     {
-      "term": "India",
+      "term": "Indian",
       "mentions": 4,
-      "sentiment": -0.214
-    },
-    {
-      "term": "January",
-      "mentions": 4,
-      "sentiment": 0.302
+      "sentiment": -0.84
     },
     {
       "term": "Major",
       "mentions": 4,
-      "sentiment": -0.022
+      "sentiment": -0.035
     },
     {
-      "term": "Avalanches",
+      "term": "Govt",
       "mentions": 4,
-      "sentiment": -0.068
+      "sentiment": -0.032
     },
     {
-      "term": "Sonamarg",
+      "term": "Omar",
       "mentions": 4,
-      "sentiment": -0.026
+      "sentiment": 0.3
     },
     {
-      "term": "Army",
-      "mentions": 3,
-      "sentiment": 0.044
-    },
-    {
-      "term": "Omar Abdullah",
-      "mentions": 3,
-      "sentiment": 0.057
+      "term": "PM Modi",
+      "mentions": 4,
+      "sentiment": 0.05
     },
     {
       "term": "Tulail",
@@ -85,9 +70,29 @@
       "sentiment": 0.113
     },
     {
+      "term": "Jammu Kashmir",
+      "mentions": 3,
+      "sentiment": -0.022
+    },
+    {
+      "term": "January",
+      "mentions": 3,
+      "sentiment": 0.205
+    },
+    {
       "term": "Gurez Valley",
       "mentions": 3,
-      "sentiment": -0.166
+      "sentiment": -0.298
+    },
+    {
+      "term": "Avalanches",
+      "mentions": 3,
+      "sentiment": -0.091
+    },
+    {
+      "term": "India Today",
+      "mentions": 3,
+      "sentiment": -0.501
     },
     {
       "term": "Snowfall",
@@ -95,86 +100,102 @@
       "sentiment": 0.12
     },
     {
-      "term": "Govt",
-      "mentions": 3,
-      "sentiment": -0.082
-    },
-    {
       "term": "People",
       "mentions": 3,
       "sentiment": 0.247
     },
     {
-      "term": "Four",
+      "term": "Sonamarg",
       "mentions": 3,
-      "sentiment": -0.314
+      "sentiment": -0.065
     },
     {
-      "term": "Days",
+      "term": "DC Kupwara",
       "mentions": 3,
-      "sentiment": -0.328
+      "sentiment": -0.239
     }
   ],
   "emerging": [
     {
-      "term": "Gurez",
-      "mentions_now": 21,
-      "baseline_avg": 2.69,
-      "zscore": 18.47,
+      "term": "Indian",
+      "mentions_now": 4,
+      "baseline_avg": 1.2,
+      "zscore": 7.0,
       "reason": "spike"
     },
     {
-      "term": "Major",
+      "term": "Omar",
       "mentions_now": 4,
       "baseline_avg": 1,
       "zscore": 6.0,
       "reason": "spike"
     },
     {
-      "term": "Avalanches",
-      "mentions_now": 4,
-      "baseline_avg": 1.57,
-      "zscore": 4.91,
-      "reason": "spike"
-    },
-    {
-      "term": "People",
+      "term": "India Today",
       "mentions_now": 3,
-      "baseline_avg": 1,
-      "zscore": 4.0,
+      "baseline_avg": 1.3,
+      "zscore": 3.71,
       "reason": "spike"
     },
     {
       "term": "Avalanche",
-      "mentions_now": 6,
+      "mentions_now": 7,
+      "baseline_avg": 2.08,
+      "zscore": 3.17,
+      "reason": "spike"
+    },
+    {
+      "term": "PM Modi",
+      "mentions_now": 4,
       "baseline_avg": 1.83,
-      "zscore": 3.9,
+      "zscore": 3.15,
+      "reason": "spike"
+    },
+    {
+      "term": "Govt",
+      "mentions_now": 4,
+      "baseline_avg": 1.91,
+      "zscore": 2.64,
+      "reason": "spike"
+    },
+    {
+      "term": "Major",
+      "mentions_now": 4,
+      "baseline_avg": 1.43,
+      "zscore": 2.45,
       "reason": "spike"
     },
     {
       "term": "DC Kupwara",
       "mentions_now": 3,
-      "baseline_avg": 1.38,
-      "zscore": 3.32,
+      "baseline_avg": 1.54,
+      "zscore": 2.3,
       "reason": "spike"
     },
     {
-      "term": "Omar Abdullah",
+      "term": "People",
       "mentions_now": 3,
-      "baseline_avg": 1.22,
-      "zscore": 2.83,
+      "baseline_avg": 1.4,
+      "zscore": 2.0,
       "reason": "spike"
     },
     {
-      "term": "Tulail",
+      "term": "GMC Jammu",
       "mentions_now": 3,
-      "baseline_avg": 1.5,
-      "zscore": 1.86,
+      "baseline_avg": 2,
+      "zscore": 2.0,
+      "reason": "spike"
+    },
+    {
+      "term": "Year",
+      "mentions_now": 7,
+      "baseline_avg": 3.55,
+      "zscore": 1.89,
       "reason": "spike"
     },
     {
       "term": "Gurez Avalanche",
-      "mentions_now": 6,
+      "mentions_now": 5,
       "baseline_avg": 0.0,
       "zscore": null,
       "reason": "new_topic"
@@ -182,46 +203,49 @@
   ],
   "areas": {
     "Anantnag": {
-      "mentions": 2,
-      "sentiment": 0.0,
+      "mentions": 4,
+      "sentiment": -0.221,
       "top_terms": [
         "Gold Rate Today",
-        "DC Anantnag",
-        "DLTC Meeting",
-        "Scale",
-        "Finance"
+        "Bajaj Pulsar",
+        "January",
+        "Pulsar",
+        "Year"
       ]
     },
     "Bandipora": {
-      "mentions": 13,
-      "sentiment": -0.239,
+      "mentions": 17,
+      "sentiment": -0.335,
       "top_terms": [
         "Gurez",
-        "Kashmir Avalanche",
-        "Reported Dead",
-        "Missing",
-        "Snow Buries Village"
+        "Massive",
+        "Gund Gul Sheikh",
+        "GG Sheikh",
+        "Gund Sheikh"
       ]
     },
     "Baramulla": {
-      "mentions": 11,
-      "sentiment": -0.127,
+      "mentions": 12,
+      "sentiment": -0.061,
       "top_terms": [
         "Two Injured",
         "Accumulated Snow Falls",
         "Rooftop",
-        "Dhurandhar",
-        "Hamza"
+        "Baramulla Cyclist",
+        "National Bronze"
       ]
     },
     "Budgam": {
-      "mentions": 0,
-      "sentiment": null,
-      "top_terms": []
+      "mentions": 2,
+      "sentiment": 0.095,
+      "top_terms": [
+        "Inter",
+        "District UT"
+      ]
     },
     "Ganderbal": {
-      "mentions": 3,
-      "sentiment": -0.099,
+      "mentions": 2,
+      "sentiment": 0.0,
       "top_terms": [
         "Govt",
         "Assistant Professor",
@@ -232,7 +256,7 @@
     },
     "Kulgam": {
       "mentions": 5,
-      "sentiment": -0.006,
+      "sentiment": 0.102,
       "top_terms": [
         "CIK Conducts Search Operation",
         "Residential House",
@@ -242,8 +266,8 @@
       ]
     },
     "Kupwara": {
-      "mentions": 8,
-      "sentiment": -0.04,
+      "mentions": 9,
+      "sentiment": -0.118,
       "top_terms": [
         "DC Kupwara",
         "Avalanche Alert",
@@ -275,19 +299,19 @@
       ]
     },
     "Srinagar": {
-      "mentions": 19,
-      "sentiment": -0.09,
+      "mentions": 18,
+      "sentiment": -0.073,
       "top_terms": [
-        "SSP Srinagar",
         "Year",
         "Blaze Damages Auditorium",
         "Jammu Kashmir Bank Headquarters",
-        "Fire Breaks Out"
+        "Snow Everywhere",
+        "Except Pantha Chowk"
       ]
     },
     "Doda": {
-      "mentions": 5,
-      "sentiment": -0.152,
+      "mentions": 6,
+      "sentiment": -0.06,
       "top_terms": [
         "Four Injured",
         "Road Accident",
@@ -297,19 +321,19 @@
       ]
     },
     "Jammu": {
-      "mentions": 46,
-      "sentiment": -0.127,
+      "mentions": 54,
+      "sentiment": -0.087,
       "top_terms": [
         "Gurez",
-        "Year",
         "Jammu Kashmir",
-        "Gurez Valley",
-        "Centre"
+        "GMC Jammu",
+        "Centre",
+        "Gurez Valley"
       ]
     },
     "Kathua": {
-      "mentions": 3,
-      "sentiment": 0.241,
+      "mentions": 2,
+      "sentiment": 0.18,
       "top_terms": [
         "Two Railway Lines",
         "Proposed",
@@ -319,14 +343,12 @@
       ]
     },
     "Kishtwar": {
-      "mentions": 3,
-      "sentiment": -0.216,
+      "mentions": 1,
+      "sentiment": -0.494,
       "top_terms": [
         "DC Kishtwar",
         "Pakal Dul HEPP Dam",
-        "Site",
-        "Landslide",
-        "Paddar"
+        "Site"
       ]
     },
     "Poonch": {
@@ -352,7 +374,7 @@
       ]
     },
     "Ramban": {
-      "mentions": 1,
+      "mentions": 2,
       "sentiment": 0.0,
       "top_terms": [
         "IGP Jammu"
@@ -370,20 +392,22 @@
       ]
     },
     "Samba": {
-      "mentions": 5,
-      "sentiment": -0.002,
+      "mentions": 3,
+      "sentiment": 0.196,
       "top_terms": [
         "Sakeena Itoo Virtually Inaugurates",
         "Dialysis Units CHCs",
         "Kathua Districts Jammu",
         "Division",
-        "Director AA"
+        "Villages"
       ]
     },
     "Udhampur": {
-      "mentions": 0,
-      "sentiment": null,
-      "top_terms": []
+      "mentions": 1,
+      "sentiment": 0.0,
+      "top_terms": [
+        "Bajaj Chetak Price"
+      ]
     }
   },
   "sources_used": [
@@ -392,19 +416,23 @@
   ],
   "source_breakdown": [
     {
-      "domain": "Kashmir Life",
-      "count": 21
-    },
-    {
       "domain": "Daily Excelsior",
-      "count": 18
+      "count": 36
     },
     {
-      "domain": "Jammu Links News",
-      "count": 16
+      "domain": "Kashmir Life",
+      "count": 20
     },
     {
       "domain": "Rising Kashmir",
+      "count": 17
+    },
+    {
+      "domain": "Jammu Links News",
+      "count": 15
+    },
+    {
+      "domain": "dailyexcelsior.com",
       "count": 15
     },
     {
@@ -412,35 +440,23 @@
       "count": 13
     },
     {
+      "domain": "Brighter Kashmir",
+      "count": 12
+    },
+    {
       "domain": "Kashmir News Observer",
       "count": 11
     },
     {
       "domain": "Kashmir Convener",
-      "count": 9
-    },
-    {
-      "domain": "pakistantelegraph.com",
-      "count": 7
-    },
-    {
-      "domain": "thekashmirimages.com",
-      "count": 7
-    },
-    {
-      "domain": "AIMA Media",
-      "count": 6
-    },
-    {
-      "domain": "Brighter Kashmir",
-      "count": 6
-    },
-    {
-      "domain": "Deccan Herald",
-      "count": 5
+      "count": 8
     },
     {
       "domain": "News On AIR",
+      "count": 5
+    },
+    {
+      "domain": "The Hindu",
       "count": 5
     },
     {
@@ -448,33 +464,41 @@
       "count": 5
     },
     {
-      "domain": "Early Times",
+      "domain": "pakistantelegraph.com",
+      "count": 5
+    },
+    {
+      "domain": "Kashmir Observer",
       "count": 5
     },
     {
       "domain": "KNS – Kashmir News Service",
-      "count": 5
-    },
-    {
-      "domain": "The Hindu",
       "count": 4
     },
     {
-      "domain": "thenorthlines.com",
+      "domain": "Early Times",
+      "count": 4
+    },
+    {
+      "domain": "AIMA Media",
+      "count": 4
+    },
+    {
+      "domain": "5 Dariya News",
+      "count": 4
+    },
+    {
+      "domain": "Deccan Herald",
       "count": 3
     },
     {
-      "domain": "The Indian Express",
-      "count": 3
-    },
-    {
-      "domain": "The Global Kashmir",
+      "domain": "Dynamite News",
       "count": 3
     }
   ],
   "run_stats": {
-    "articles_fetched": 296,
-    "raw_articles_before_dedup": 602,
+    "articles_fetched": 316,
+    "raw_articles_before_dedup": 579,
     "errors": []
   },
   "methodology_note": "Article tone (not necessarily public mood) is scored automatically from headlines using a lexicon-based model tuned for this region's news idiom. District-level figures depend on district names appearing in coverage and are best-effort, not exhaustive. Near-duplicate coverage of the same story (many outlets running one wire story near-verbatim) is merged into a single entry before mood/mention figures are computed, so one heavily republished story doesn't count as if that many separate things happened - the Search/By-area drilldowns note how many outlets carried a merged story. A headline reporting security forces killing/eliminating terrorists or militants is scored as a successful operation (neutral-to-positive), not automatically negative just because those words appear - unless the same headline also reports a security-personnel or civilian casualty, which stays negative. Sources: GDELT + Google News (always-on, no key needed), Reddit (best-effort, may be unavailable), YouTube (only if a free API key is configured). X/Twitter and Instagram/Facebook are not included - neither offers a free public search API as of 2026."

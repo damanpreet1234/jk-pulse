@@ -1,44 +1,54 @@
 {
-  "generated_at": "2026-12-31T19:29:20.771256+00:00",
-  "date": "2026-12-31",
+  "generated_at": "2027-01-01T01:11:38.866945+00:00",
+  "date": "2027-01-01",
   "region": "Pakistan",
   "area_label": "province",
   "collection_window": "6hours",
   "overall_mood": {
-    "score": -0.05,
+    "score": -0.036,
     "label": "mixed / neutral",
-    "positive_pct": 30.5,
-    "neutral_pct": 36.5,
-    "negative_pct": 33.0,
-    "sample_size": 348
+    "positive_pct": 29.4,
+    "neutral_pct": 39.9,
+    "negative_pct": 30.7,
+    "sample_size": 391
   },
   "india_tone": {
-    "score": -0.175,
-    "label": "negative",
-    "positive_pct": 15.0,
-    "neutral_pct": 40.0,
-    "negative_pct": 45.0,
-    "sample_size": 20
+    "score": -0.077,
+    "label": "mixed / neutral",
+    "positive_pct": 13.6,
+    "neutral_pct": 54.5,
+    "negative_pct": 31.8,
+    "sample_size": 22
   },
   "top_keywords": [
     {
-      "term": "India",
-      "mentions": 10,
-      "sentiment": -0.185
-    },
-    {
       "term": "Year",
       "mentions": 9,
-      "sentiment": -0.261
+      "sentiment": -0.164
     },
     {
       "term": "Karachi",
-      "mentions": 9,
-      "sentiment": -0.053
+      "mentions": 8,
+      "sentiment": 0.031
+    },
+    {
+      "term": "India",
+      "mentions": 8,
+      "sentiment": -0.041
+    },
+    {
+      "term": "Pakistani",
+      "mentions": 5,
+      "sentiment": -0.073
+    },
+    {
+      "term": "Sindh Games",
+      "mentions": 5,
+      "sentiment": 0.008
     },
     {
       "term": "December",
-      "mentions": 5,
+      "mentions": 4,
       "sentiment": 0.0
     },
     {
@@ -47,170 +57,167 @@
       "sentiment": 0.337
     },
     {
-      "term": "Asim Munir",
-      "mentions": 4,
-      "sentiment": -0.059
-    },
-    {
-      "term": "Lahore",
-      "mentions": 4,
-      "sentiment": 0.0
-    },
-    {
       "term": "Zardari",
       "mentions": 4,
       "sentiment": -0.129
     },
     {
-      "term": "Saudi Arabia",
+      "term": "Youth",
       "mentions": 3,
-      "sentiment": 0.062
+      "sentiment": 0.267
     },
     {
-      "term": "CPEC",
+      "term": "Rain",
       "mentions": 3,
-      "sentiment": 0.142
+      "sentiment": 0.17
     },
     {
-      "term": "Rubaru Shaukat Piracha",
+      "term": "Snowfall",
       "mentions": 3,
-      "sentiment": 0.208
+      "sentiment": -0.23
     },
     {
       "term": "Fireworks",
       "mentions": 3,
-      "sentiment": 0.042
-    },
-    {
-      "term": "Sindh Games",
-      "mentions": 3,
-      "sentiment": -0.306
-    },
-    {
-      "term": "Khuzdar",
-      "mentions": 3,
-      "sentiment": 0.184
-    },
-    {
-      "term": "Quaid",
-      "mentions": 2,
-      "sentiment": 0.402
+      "sentiment": 0.305
     },
     {
       "term": "Indian",
-      "mentions": 2,
-      "sentiment": -0.436
+      "mentions": 3,
+      "sentiment": -0.193
     },
     {
-      "term": "Kashmir",
-      "mentions": 2,
-      "sentiment": -0.842
+      "term": "Saudi Arabia",
+      "mentions": 3,
+      "sentiment": 0.366
     },
     {
-      "term": "Pakistani",
-      "mentions": 2,
-      "sentiment": -0.565
+      "term": "CPEC",
+      "mentions": 3,
+      "sentiment": 0.081
     },
     {
-      "term": "Police",
-      "mentions": 2,
-      "sentiment": -0.365
+      "term": "Lahore",
+      "mentions": 3,
+      "sentiment": 0.0
     },
     {
-      "term": "IIOJK",
+      "term": "Asim Munir",
+      "mentions": 3,
+      "sentiment": -0.147
+    },
+    {
+      "term": "Nine",
       "mentions": 2,
-      "sentiment": -0.663
+      "sentiment": 0.0
+    },
+    {
+      "term": "Winter Fog",
+      "mentions": 2,
+      "sentiment": -0.052
+    },
+    {
+      "term": "Pakistan Exposes Environmental Challenges",
+      "mentions": 2,
+      "sentiment": -0.052
     }
   ],
   "emerging": [
     {
+      "term": "Sindh Games",
+      "mentions_now": 5,
+      "baseline_avg": 1.78,
+      "zscore": 4.1,
+      "reason": "spike"
+    },
+    {
+      "term": "Indian",
+      "mentions_now": 3,
+      "baseline_avg": 1.5,
+      "zscore": 3.0,
+      "reason": "spike"
+    },
+    {
+      "term": "Pakistani",
+      "mentions_now": 5,
+      "baseline_avg": 2.08,
+      "zscore": 2.62,
+      "reason": "spike"
+    },
+    {
       "term": "CPEC",
       "mentions_now": 3,
-      "baseline_avg": 1.14,
-      "zscore": 5.31,
+      "baseline_avg": 1.38,
+      "zscore": 2.33,
       "reason": "spike"
     },
     {
       "term": "Year",
       "mentions_now": 9,
-      "baseline_avg": 2.7,
-      "zscore": 3.76,
+      "baseline_avg": 3.5,
+      "zscore": 2.27,
       "reason": "spike"
     },
     {
-      "term": "Lahore",
-      "mentions_now": 4,
-      "baseline_avg": 1.6,
-      "zscore": 3.0,
-      "reason": "spike"
-    },
-    {
-      "term": "Karachi",
-      "mentions_now": 9,
-      "baseline_avg": 4,
-      "zscore": 2.76,
-      "reason": "spike"
-    },
-    {
-      "term": "Sindh Games",
+      "term": "Snowfall",
       "mentions_now": 3,
-      "baseline_avg": 1.62,
-      "zscore": 1.98,
+      "baseline_avg": 1.58,
+      "zscore": 1.87,
       "reason": "spike"
     }
   ],
   "areas": {
     "Punjab": {
-      "mentions": 44,
-      "sentiment": 0.04,
+      "mentions": 43,
+      "sentiment": 0.016,
       "top_terms": [
-        "Maryam Nawaz",
-        "Fireworks",
-        "Lahore",
+        "Maryam",
         "January",
-        "CM Punjab"
+        "Lahore",
+        "Punjab PA",
+        "Azma"
       ]
     },
     "Sindh": {
-      "mentions": 43,
-      "sentiment": -0.062,
+      "mentions": 46,
+      "sentiment": -0.031,
       "top_terms": [
         "Karachi",
-        "Zardari",
         "Sindh Games",
+        "Zardari",
         "Asim Munir",
-        "Sukkur"
+        "Zardari Draws Red Line"
       ]
     },
     "Khyber Pakhtunkhwa": {
-      "mentions": 5,
-      "sentiment": -0.095,
+      "mentions": 6,
+      "sentiment": -0.116,
       "top_terms": [
-        "Deadliest Year",
-        "Farzana Ali VLOG",
-        "Condition Set",
-        "Govern Khyber Pakhtunkhwa Again",
-        "Talal Chaudhry"
+        "Pakistani",
+        "How Many Terrorism Incidents",
+        "Occurred",
+        "Police Release Annual Report",
+        "President"
       ]
     },
     "Balochistan": {
-      "mentions": 25,
-      "sentiment": 0.04,
+      "mentions": 27,
+      "sentiment": -0.151,
       "top_terms": [
+        "Pakistani",
         "CPEC",
-        "Development",
         "Chinese Consul General",
-        "Balochistan Braces",
-        "Rain"
+        "Pakistan Army",
+        "Balochistan Braces"
       ]
     },
     "Gilgit-Baltistan": {
-      "mentions": 1,
-      "sentiment": -0.382,
+      "mentions": 2,
+      "sentiment": -0.043,
       "top_terms": [
+        "Gilgit",
         "GBDMA Launches Snow Emergency",
         "Dashboard",
-        "Gilgit",
         "Baltistan Road",
         "Weather Updates"
       ]
@@ -223,105 +230,106 @@
       ]
     },
     "Islamabad": {
-      "mentions": 32,
-      "sentiment": -0.144,
+      "mentions": 25,
+      "sentiment": -0.099,
       "top_terms": [
-        "Lahore",
         "Year",
-        "December",
-        "Islamabad International Airport",
-        "History"
+        "Saudi",
+        "Pakistan Defense Pact",
+        "Nuclear Question Riyadh",
+        "Islamabad Leave Open"
       ]
     }
   },
   "sources_used": [
+    "gdelt",
     "google_news"
   ],
   "source_breakdown": [
     {
       "domain": "UrduPoint",
-      "count": 66
+      "count": 54
     },
     {
       "domain": "Times of Islamabad",
-      "count": 23
+      "count": 37
+    },
+    {
+      "domain": "Business Recorder",
+      "count": 26
     },
     {
       "domain": "The Express Tribune",
-      "count": 14
-    },
-    {
-      "domain": "Arab News PK",
-      "count": 13
-    },
-    {
-      "domain": "Pakistan Today",
-      "count": 12
-    },
-    {
-      "domain": "| Associated Press Of Pakistan",
       "count": 12
     },
     {
       "domain": "Dawn",
+      "count": 11
+    },
+    {
+      "domain": "Arab News PK",
+      "count": 11
+    },
+    {
+      "domain": "express.pk",
       "count": 10
     },
     {
-      "domain": "Business Recorder",
+      "domain": "Pakistan Observer",
+      "count": 10
+    },
+    {
+      "domain": "tribune.com.pk",
       "count": 9
     },
     {
-      "domain": "Pakistan Observer",
+      "domain": "Pakistan Today",
+      "count": 9
+    },
+    {
+      "domain": "| Associated Press Of Pakistan",
+      "count": 8
+    },
+    {
+      "domain": "pakistantoday.com.pk",
       "count": 7
-    },
-    {
-      "domain": "Daily Times",
-      "count": 7
-    },
-    {
-      "domain": "Aaj English TV",
-      "count": 6
-    },
-    {
-      "domain": "The Nation (Pakistan )",
-      "count": 6
-    },
-    {
-      "domain": "The Friday Times",
-      "count": 5
-    },
-    {
-      "domain": "Aaj TV",
-      "count": 5
-    },
-    {
-      "domain": "ProPakistani",
-      "count": 5
-    },
-    {
-      "domain": "Dunya News",
-      "count": 5
     },
     {
       "domain": "WE News English",
+      "count": 6
+    },
+    {
+      "domain": "en.dailypakistan.com.pk",
       "count": 5
     },
     {
       "domain": "Investify",
+      "count": 5
+    },
+    {
+      "domain": "Aaj English TV",
+      "count": 5
+    },
+    {
+      "domain": "The Nation (Pakistan )",
+      "count": 5
+    },
+    {
+      "domain": "jang.com.pk",
       "count": 4
     },
     {
-      "domain": "Daily Pakistan",
+      "domain": "pakistantelegraph.com",
       "count": 4
     },
     {
-      "domain": "Howl.Link",
+      "domain": "Dunya News",
       "count": 4
     }
   ],
   "run_stats": {
-    "articles_fetched": 348,
-    "raw_articles_before_dedup": 488,
+    "articles_fetched": 391,
+    "raw_articles_before_dedup": 562,
     "errors": []
   },
   "methodology_note": "Article tone (not necessarily public mood) is scored automatically from headlines using a lexicon-based model tuned for this region's news idiom. Province-level figures depend on province names appearing in coverage and are best-effort, not exhaustive. Near-duplicate coverage of the same story (many outlets running one wire story near-verbatim) is merged into a single entry before mood/mention figures are computed, so one heavily republished story doesn't count as if that many separate things happened - the Search/By-area drilldowns note how many outlets carried a merged story. A headline reporting security forces killing/eliminating terrorists or militants is scored as a successful operation (neutral-to-positive), not automatically negative just because those words appear - unless the same headline also reports a security-personnel or civilian casualty, which stays negative. Sources: GDELT + Google News (always-on, no key needed), Reddit (best-effort, may be unavailable), YouTube (only if a free API key is configured). X/Twitter and Instagram/Facebook are not included - neither offers a free public search API as of 2026. Coverage is restricted to Pakistani-based outlets (GDELT sourcecountry filter + Google News' Pakistan edition), so this reflects what is circulating in Pakistani media specifically. \"Tone toward India\" is a separate score computed only from the subset of that coverage which mentions India/Modi/New Delhi/Kashmir - it is not the same number as the region's general tone."
