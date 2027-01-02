@@ -1,75 +1,75 @@
 {
-  "generated_at": "2027-01-01T21:57:36.230739+00:00",
-  "date": "2027-01-01",
+  "generated_at": "2027-01-02T04:45:16.301515+00:00",
+  "date": "2027-01-02",
   "region": "Pakistan",
   "area_label": "province",
   "collection_window": "6hours",
   "overall_mood": {
-    "score": -0.06,
+    "score": -0.063,
     "label": "mixed / neutral",
-    "positive_pct": 29.6,
-    "neutral_pct": 37.8,
-    "negative_pct": 32.6,
-    "sample_size": 307
+    "positive_pct": 29.8,
+    "neutral_pct": 38.0,
+    "negative_pct": 32.2,
+    "sample_size": 332
   },
   "india_tone": {
-    "score": -0.279,
+    "score": -0.249,
     "label": "negative",
-    "positive_pct": 16.7,
-    "neutral_pct": 27.8,
-    "negative_pct": 55.6,
-    "sample_size": 18
+    "positive_pct": 19.2,
+    "neutral_pct": 23.1,
+    "negative_pct": 57.7,
+    "sample_size": 26
   },
   "top_keywords": [
     {
       "term": "India",
-      "mentions": 8,
-      "sentiment": -0.447
-    },
-    {
-      "term": "Karachi",
-      "mentions": 8,
-      "sentiment": 0.152
+      "mentions": 12,
+      "sentiment": -0.312
     },
     {
       "term": "Year",
-      "mentions": 7,
-      "sentiment": 0.127
+      "mentions": 9,
+      "sentiment": 0.152
     },
     {
-      "term": "January",
+      "term": "Karachi",
       "mentions": 5,
-      "sentiment": 0.035
+      "sentiment": 0.475
     },
     {
       "term": "Gilgit",
-      "mentions": 4,
-      "sentiment": -0.086
+      "mentions": 5,
+      "sentiment": -0.128
     },
     {
       "term": "Baloch",
-      "mentions": 3,
-      "sentiment": -0.394
+      "mentions": 4,
+      "sentiment": -0.514
     },
     {
       "term": "Afghanistan",
-      "mentions": 3,
-      "sentiment": -0.119
+      "mentions": 4,
+      "sentiment": -0.247
     },
     {
-      "term": "Militants",
-      "mentions": 3,
-      "sentiment": -0.147
+      "term": "Iran",
+      "mentions": 4,
+      "sentiment": -0.163
+    },
+    {
+      "term": "January",
+      "mentions": 4,
+      "sentiment": 0.055
+    },
+    {
+      "term": "Astore",
+      "mentions": 4,
+      "sentiment": 0.042
     },
     {
       "term": "Violence",
       "mentions": 3,
-      "sentiment": -0.66
-    },
-    {
-      "term": "DG ISPR",
-      "mentions": 3,
-      "sentiment": -0.519
+      "sentiment": -0.593
     },
     {
       "term": "Women",
@@ -79,17 +79,12 @@
     {
       "term": "Report",
       "mentions": 3,
-      "sentiment": -0.362
+      "sentiment": -0.418
     },
     {
-      "term": "Rain",
+      "term": "Baltistan",
       "mentions": 3,
-      "sentiment": 0.129
-    },
-    {
-      "term": "Astore",
-      "mentions": 3,
-      "sentiment": -0.003
+      "sentiment": -0.357
     },
     {
       "term": "President Zardari",
@@ -97,87 +92,92 @@
       "sentiment": 0.0
     },
     {
-      "term": "Iran",
+      "term": "December",
       "mentions": 2,
-      "sentiment": 0.085
+      "sentiment": 0.137
+    },
+    {
+      "term": "China",
+      "mentions": 2,
+      "sentiment": -0.123
+    },
+    {
+      "term": "Saudi Arabia",
+      "mentions": 2,
+      "sentiment": -0.031
+    },
+    {
+      "term": "CPEC",
+      "mentions": 2,
+      "sentiment": 0.029
     },
     {
       "term": "Indian",
       "mentions": 2,
-      "sentiment": -0.198
+      "sentiment": -0.584
     },
     {
-      "term": "Talks",
+      "term": "Militants",
       "mentions": 2,
-      "sentiment": -0.026
-    },
-    {
-      "term": "HEADLINES",
-      "mentions": 2,
-      "sentiment": 0.175
-    },
-    {
-      "term": "Rubaroo",
-      "mentions": 2,
-      "sentiment": 0.125
+      "sentiment": 0.188
     }
   ],
   "emerging": [
     {
-      "term": "Militants",
-      "mentions_now": 3,
-      "baseline_avg": 1.12,
-      "zscore": 5.67,
+      "term": "Baloch",
+      "mentions_now": 4,
+      "baseline_avg": 1.62,
+      "zscore": 3.41,
+      "reason": "spike"
+    },
+    {
+      "term": "Astore",
+      "mentions_now": 4,
+      "baseline_avg": 1.6,
+      "zscore": 3.0,
+      "reason": "spike"
+    },
+    {
+      "term": "Afghanistan",
+      "mentions_now": 4,
+      "baseline_avg": 2,
+      "zscore": 2.83,
       "reason": "spike"
     },
     {
       "term": "Violence",
       "mentions_now": 3,
-      "baseline_avg": 1,
-      "zscore": 4.0,
-      "reason": "spike"
-    },
-    {
-      "term": "Astore",
-      "mentions_now": 3,
       "baseline_avg": 1.4,
-      "zscore": 3.27,
-      "reason": "spike"
-    },
-    {
-      "term": "Baloch",
-      "mentions_now": 3,
-      "baseline_avg": 1.62,
-      "zscore": 1.98,
+      "zscore": 2.0,
       "reason": "spike"
     }
   ],
   "areas": {
     "Punjab": {
-      "mentions": 34,
-      "sentiment": 0.068,
+      "mentions": 40,
+      "sentiment": 0.052,
       "top_terms": [
         "Bank",
         "Punjab Government",
-        "Flour",
-        "ISI Terror Trail",
-        "Another Arrest Punjab"
+        "Year",
+        "Azma",
+        "Flour"
       ]
     },
     "Sindh": {
-      "mentions": 28,
-      "sentiment": 0.085,
+      "mentions": 25,
+      "sentiment": 0.032,
       "top_terms": [
-        "Karachi",
         "Women",
         "Sindh Games",
         "If Sindh Not",
-        "Divided"
+        "Divided",
+        "Punjab Won"
       ]
     },
     "Khyber Pakhtunkhwa": {
-      "mentions": 8,
-      "sentiment": -0.171,
+      "mentions": 7,
+      "sentiment": -0.122,
       "top_terms": [
         "Pakistan Security Crisis",
         "Flour",
@@ -187,25 +187,25 @@
       ]
     },
     "Balochistan": {
-      "mentions": 33,
-      "sentiment": -0.195,
+      "mentions": 32,
+      "sentiment": -0.134,
       "top_terms": [
         "Violence",
+        "Baloch",
         "Balochistan Reports",
         "Report",
-        "Militant Group Kills",
-        "Pakistani Soldiers"
+        "Militant Group Kills"
       ]
     },
     "Gilgit-Baltistan": {
-      "mentions": 4,
-      "sentiment": -0.086,
+      "mentions": 5,
+      "sentiment": -0.128,
       "top_terms": [
         "Gilgit",
         "Astore",
+        "Baltistan",
         "Baltistan CM",
-        "Government",
-        "Baltistan Support Disaster"
+        "Government"
       ]
     },
     "Azad Kashmir": {
@@ -218,8 +218,8 @@
       ]
     },
     "Islamabad": {
-      "mentions": 20,
-      "sentiment": 0.022,
+      "mentions": 18,
+      "sentiment": 0.014,
       "top_terms": [
         "Iran Islamabad MoU",
         "Islamabad Shivers",
@@ -230,48 +230,55 @@
     }
   },
   "sources_used": [
-    "gdelt",
     "google_news"
   ],
   "source_breakdown": [
     {
       "domain": "UrduPoint",
-      "count": 50
+      "count": 46
     },
     {
       "domain": "Times of Islamabad",
-      "count": 23
+      "count": 26
     },
     {
       "domain": "Business Recorder",
-      "count": 15
-    },
-    {
-      "domain": "Dawn",
-      "count": 14
-    },
-    {
-      "domain": "Arab News PK",
-      "count": 12
-    },
-    {
-      "domain": "The Express Tribune",
-      "count": 11
+      "count": 22
     },
     {
       "domain": "The Nation (Pakistan )",
-      "count": 8
+      "count": 17
     },
     {
-      "domain": "Pakistan Today",
-      "count": 8
+      "domain": "Arab News PK",
+      "count": 13
+    },
+    {
+      "domain": "The Express Tribune",
+      "count": 12
     },
     {
       "domain": "Daily Times",
+      "count": 11
+    },
+    {
+      "domain": "Dawn",
+      "count": 10
+    },
+    {
+      "domain": "Pakistan Observer",
       "count": 8
     },
     {
-      "domain": "| Associated Press Of Pakistan",
+      "domain": "The News Pakistan",
+      "count": 7
+    },
+    {
+      "domain": "Daily Independent",
+      "count": 7
+    },
+    {
+      "domain": "Balochistan Pulse",
       "count": 7
     },
     {
@@ -279,27 +286,23 @@
       "count": 7
     },
     {
-      "domain": "Aaj TV",
-      "count": 6
-    },
-    {
-      "domain": "Pakistan Observer",
+      "domain": "Pakistan Today",
       "count": 5
     },
     {
-      "domain": "Daily Independent",
+      "domain": "TechJuice",
       "count": 5
     },
     {
-      "domain": "Balochistan Pulse",
+      "domain": "| Associated Press Of Pakistan",
       "count": 5
     },
     {
-      "domain": "Aaj English TV",
-      "count": 4
+      "domain": "www.dailyindependent.com.pk",
+      "count": 5
     },
     {
-      "domain": "Dunya News",
+      "domain": "Investify",
       "count": 4
     },
     {
@@ -309,15 +312,11 @@
     {
       "domain": "24NewsHD",
       "count": 4
-    },
-    {
-      "domain": "https://quettavoice.com/",
-      "count": 4
     }
   ],
   "run_stats": {
-    "articles_fetched": 307,
-    "raw_articles_before_dedup": 448,
+    "articles_fetched": 332,
+    "raw_articles_before_dedup": 440,
     "errors": []
   },
   "methodology_note": "Article tone (not necessarily public mood) is scored automatically from headlines using a lexicon-based model tuned for this region's news idiom. Province-level figures depend on province names appearing in coverage and are best-effort, not exhaustive. Near-duplicate coverage of the same story (many outlets running one wire story near-verbatim) is merged into a single entry before mood/mention figures are computed, so one heavily republished story doesn't count as if that many separate things happened - the Search/By-area drilldowns note how many outlets carried a merged story. A headline reporting security forces killing/eliminating terrorists or militants is scored as a successful operation (neutral-to-positive), not automatically negative just because those words appear - unless the same headline also reports a security-personnel or civilian casualty, which stays negative. Sources: GDELT + Google News (always-on, no key needed), Reddit (best-effort, may be unavailable), YouTube (only if a free API key is configured). X/Twitter and Instagram/Facebook are not included - neither offers a free public search API as of 2026. Coverage is restricted to Pakistani-based outlets (GDELT sourcecountry filter + Google News' Pakistan edition), so this reflects what is circulating in Pakistani media specifically. \"Tone toward India\" is a separate score computed only from the subset of that coverage which mentions India/Modi/New Delhi/Kashmir - it is not the same number as the region's general tone."
